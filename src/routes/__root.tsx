@@ -95,6 +95,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   head: () => ({
     meta: [
       { charSet: "utf-8" },
+      { name: "google-site-verification", content: "OvegrRrv7UT8aKYqmMOQAcjG8MOIvughh7HSyub8vZM" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Trackdub · Dub videos without giving up control" },
       {
