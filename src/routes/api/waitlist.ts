@@ -154,12 +154,13 @@ export const Route = createFileRoute("/api/waitlist")({
           );
         }
 
+        // Unverified callers may only add new rows; an existing signup is never
+        // rewritten because the caller has not proven control of the address.
         try {
           await db
             .prepare(
               `INSERT INTO waitlist_emails (email, interest) VALUES (?, ?)
-               ON CONFLICT(email) DO UPDATE SET interest = excluded.interest
-               WHERE excluded.interest IS NOT NULL`,
+               ON CONFLICT(email) DO NOTHING`,
             )
             .bind(email.toLowerCase(), interest ?? null)
             .run();
