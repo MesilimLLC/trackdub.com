@@ -115,7 +115,7 @@ export const Route = createFileRoute("/")({
           "@type": "WebSite",
           name: "Trackdub",
           url: "https://trackdub.com",
-          description: "Local-first Windows desktop workstation for AI video dubbing.",
+          description: "Local-first desktop workstation for AI video dubbing on Windows, macOS, and Linux.",
         }),
       },
       {
