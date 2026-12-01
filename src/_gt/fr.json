@@ -51,6 +51,7 @@
   "1584b0c446fbcc0e": "État enregistré dans SQLite et manifestes, dans un dossier que vous contrôlez.",
   "166661f94b300f5b": "Terminé",
   "1674f14493cf7bc1": "Importer",
+  "16fe64c5bf428e81": "Chargement de Trackdub en cours",
   "1756a7226ae6678d": "Autres plateformes · informations provisoires jusqu’à la sortie des versions correspondantes",
   "17b186b90b83e27a": "La station de travail",
   "19f3a5477f99b4ad": "Trackdub sur GitHub",
@@ -183,6 +184,7 @@
   "39cd68e1989a9831": "Musique",
   "3ae00309ad6dc21c": "Manifeste des modèles ouvert",
   "3ae66c47b75ec1bf": "Manifeste",
+  "3b23c25dd8478683": "Un problème est survenu de notre côté. Vous pouvez actualiser la page ou retourner à l’accueil.",
   "3b28878accf137fb": "Entreprise",
   "3b33014636983282": "Vos projets, médias sources et fichiers générés sont stockés dans les dossiers que vous avez choisis et y restent jusqu’à ce que vous les supprimiez. Le répertoire de données de l’application (cache des modèles, préférences et journaux) peut être supprimé pendant la désinstallation ou manuellement à l’emplacement %LOCALAPPDATA%\\Trackdub.",
   "3ba5a300a6a271ce": "Utilisées uniquement pour le projet concerné. Jamais utilisées pour entraîner un modèle partagé.",
@@ -398,6 +400,7 @@
   "67262047483e8e87": "regroupement par locuteur",
   "67b29e3aace8a557": "Trackdub répertorie chaque modèle inclus dans un manifeste : source, somme de contrôle, catégorie de licence. Le même principe s’applique ici au produit lui-même : tout ce qu’il contient, en détail.",
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · processeur, GPU ou NPU Intel pris en charge",
+  "6825c3e780614781": "La page que vous recherchez n’existe pas ou a été déplacée.",
   "68c537cb4a6497af": "Installation via le catalogue de fournisseurs d’exécution Windows ML ; utilisation limitée aux étapes compatibles.",
   "69fc026b1720d5c2": "Impossible d’enregistrer l’adresse e-mail",
   "6a48fd0a37e725a1": "Mentions légales",
@@ -614,6 +617,7 @@
     }
   ],
   "7ff7a969724b475b": "Transcriptions et traductions",
+  "80cc0620efcaa841": "Chargement de la station de travail",
   "81167a8df84034bb": {
     "c": [
       {
@@ -792,12 +796,14 @@
   "a549e57a361efcfd": "Mixage",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Performances maximales sur le matériel pris en charge",
+  "a76e3ae104cb075e": "Retour à l’accueil",
   "a98bc616cbb633ad": "Fig. 06  ·  Le plan de données par défaut. Rien ne franchit la réplique pointillée sans que vous l’y dirigiez, étape par étape.",
   "a9e01b356234a1aa": "Alignez, atténuez la musique, multiplexez le fichier final.",
   "aa0f9aa9f2d322af": "Jamais envoyés en ligne. Le décodage, l’analyse et l’exportation se font en local.",
   "aa458fa097023a4e": "Scripts modifiables, glossaires et tables de correspondance des locuteurs.",
   "aa6aa0776d2eb78f": "Enregistrés dans le dossier de sortie de votre projet. Ils vous appartiennent et restent sous votre contrôle.",
   "aa78882e870cf9b2": "Ce qui reste de ce côté de la réplique",
+  "ab1bcbb3e6db2d7e": "Le chargement prend plus de temps que d’habitude. Le site est peut-être en cours de redémarrage. Essayez de recharger la page : il devrait être disponible dans un instant.",
   "ab8d96b4c819d710": "Ai-je besoin d’un GPU ?",
   "abbc11b9a760ec1f": "SSD NVMe · 100 Go disponibles",
   "ac59b9f0267c0eb3": "Cache des modèles",
@@ -830,6 +836,7 @@
   "bcc9a4b1c42d2680": "Début",
   "bdc029076778ded6": "L’option prise en charge la plus rapide",
   "bdc544fff8b0161e": "Système d’exploitation",
+  "be1da3273ffdb5bd": "Réessayer",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -853,6 +860,7 @@
   "c98f874c1ffe70ad": "Analyse du média",
   "c9a29a4982e8f839": "Oui. La CLI est incluse dans toutes les offres, y compris Free. Le pipeline utilisé par l’application est pilotable par script pour la localisation par lots, l’intégration continue ou un service de traitement REST sur site via le SDK.",
   "ca080a1d56d4716a": "Courts extraits audio des locuteurs utilisés pour le clonage vocal.",
+  "cac3c75ae7f88025": "Cette page n’a pas pu se charger",
   "ce083b4711793d10": "Windows ou Linux · NVIDIA RTX séries 30 / 40 / 50",
   "cec3c8e41a4ec977": "De l’autre côté de la réplique · uniquement avec votre accord",
   "cf10d7f3d4f07e94": "Analyse des médias. Détection des scènes, des silences et de la parole.",
@@ -915,6 +923,7 @@
   "dbfe36d2b6baf944": "Trackdub regroupe les voix, puis vous permet de les nommer, de les fusionner ou de les séparer. Chaque locuteur dispose d’un court extrait de référence sur lequel s’appuie la génération vocale pour reproduire sa voix : un clone par personne, et non une seule voix pour toute la vidéo.",
   "dc5d1e290a042f6d": "Sélectionné lorsque le modèle et l’environnement d’exécution RTX sont compatibles",
   "dcd404de1af2eff3": "Tout le pipeline peut-il fonctionner hors ligne ?",
+  "dd2308e4e235db4b": "Recharger la page",
   "dd2f9d599b88a0e8": "Fonctionne en local",
   "dd3f019dd4a099fb": "Questions",
   "dea5973142beab92": "Tout processeur 64 bits x64 ou ARM64",
@@ -963,6 +972,7 @@
   "f02b226d6de5f1f0": "Un parcours clair et vérifiable, des médias sources au mixage final. Rien n’est caché.",
   "f043b2c5d1f95e56": "transcription modifiable",
   "f07aff8d64b7e77b": "La compatibilité du modèle détermine si une étape s’exécute via CoreML ou utilise le processeur comme solution de repli.",
+  "f08afb1daf7281d0": "Page introuvable",
   "f2cfd211a6a09388": "Indiquez un fichier ou un dossier à Trackdub. Il lit le conteneur, extrait l’audio, détecte les changements de plan et l’activité vocale, créant ainsi le cadre de référence de toutes les étapes suivantes.",
   "f2e393e1419f8c99": "Documentation",
   "f310f1406a3ff9ff": [

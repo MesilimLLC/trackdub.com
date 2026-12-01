@@ -51,6 +51,7 @@
   "1584b0c446fbcc0e": "Tillståndsdata i SQLite och manifest i en mapp som du styr över.",
   "166661f94b300f5b": "Klart",
   "1674f14493cf7bc1": "Importera",
+  "16fe64c5bf428e81": "Trackdub laddas",
   "1756a7226ae6678d": "Andra plattformar · preliminära uppgifter tills versionerna släpps",
   "17b186b90b83e27a": "Arbetsstationen",
   "19f3a5477f99b4ad": "Trackdub på GitHub",
@@ -183,6 +184,7 @@
   "39cd68e1989a9831": "Musik",
   "3ae00309ad6dc21c": "Öppet modellmanifest",
   "3ae66c47b75ec1bf": "Manifest",
+  "3b23c25dd8478683": "Något gick fel hos oss. Prova att ladda om sidan eller gå tillbaka till startsidan.",
   "3b28878accf137fb": "Företag",
   "3b33014636983282": "Dina projekt, källmedier och genererade filer ligger i mappar som du själv har valt och stannar där tills du tar bort dem. Appens datamapp (modellcache, inställningar och loggar) kan tas bort vid avinstallationen eller manuellt från %LOCALAPPDATA%\\Trackdub.",
   "3ba5a300a6a271ce": "Endast för det enskilda projektet. Används aldrig för att träna en gemensam modell.",
@@ -398,6 +400,7 @@
   "67262047483e8e87": "talarklustring",
   "67b29e3aace8a557": "Trackdub redovisar varje medföljande modell i ett manifest: källa, kontrollsumma, licenskategori. Här använder vi samma princip för själva produkten: allt som ingår, punkt för punkt.",
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · Intel-CPU, -GPU eller -NPU som stöds",
+  "6825c3e780614781": "Sidan du letar efter finns inte eller har flyttats.",
   "68c537cb4a6497af": "Installeras via Windows ML:s leverantörskatalog och används endast för kompatibla steg.",
   "69fc026b1720d5c2": "Det gick inte att spara e-postadressen",
   "6a48fd0a37e725a1": "Juridisk information",
@@ -614,6 +617,7 @@
     }
   ],
   "7ff7a969724b475b": "Transkriptioner och översättningar",
+  "80cc0620efcaa841": "Laddar arbetsstationen",
   "81167a8df84034bb": {
     "c": [
       {
@@ -780,12 +784,14 @@
   "a549e57a361efcfd": "Mixa",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Snabbast på maskinvara som stöds",
+  "a76e3ae104cb075e": "Till startsidan",
   "a98bc616cbb633ad": "Fig. 06  ·  Dataflödet som standard. Ingenting passerar den streckade linjen om du inte aktivt skickar det dit, ett steg i taget.",
   "a9e01b356234a1aa": "Justera tajmningen, sänk musiken och muxa slutfilen.",
   "aa0f9aa9f2d322af": "Laddas aldrig upp. Avkodning, analys och export sker lokalt.",
   "aa458fa097023a4e": "Redigerbara manusdokument, ordlistor och talarkopplingar.",
   "aa6aa0776d2eb78f": "Sparas i projektets utdatamapp. Du äger dem och har full kontroll över dem.",
   "aa78882e870cf9b2": "Stannar på den här sidan av gränsen",
+  "ab1bcbb3e6db2d7e": "Det här tar längre tid än vanligt. Webbplatsen kanske håller på att startas om. Prova att ladda om sidan – den bör vara klar om en liten stund.",
   "ab8d96b4c819d710": "Behöver jag en GPU?",
   "abbc11b9a760ec1f": "NVMe-SSD · 100 GB ledigt",
   "ac59b9f0267c0eb3": "Modellcache",
@@ -818,6 +824,7 @@
   "bcc9a4b1c42d2680": "Start",
   "bdc029076778ded6": "Snabbaste nivån som stöds",
   "bdc544fff8b0161e": "Operativsystem",
+  "be1da3273ffdb5bd": "Försök igen",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -841,6 +848,7 @@
   "c98f874c1ffe70ad": "Medieanalys",
   "c9a29a4982e8f839": "Ja. CLI ingår på alla nivåer, även Free. Samma arbetsflöde som appen kör kan styras med skript för batchlokalisering, CI eller en REST-worker i egen drift via SDK.",
   "ca080a1d56d4716a": "Korta ljudklipp med talarnas röster som används för röstkloning.",
+  "cac3c75ae7f88025": "Sidan kunde inte laddas",
   "ce083b4711793d10": "Windows eller Linux · NVIDIA RTX 30 / 40 / 50-serien",
   "cec3c8e41a4ec977": "På andra sidan gränsen · endast efter aktivt val",
   "cf10d7f3d4f07e94": "Analysera medier. Identifiera scener, tystnad och tal.",
@@ -903,6 +911,7 @@
   "dbfe36d2b6baf944": "Trackdub grupperar röster och låter dig sedan namnge, slå ihop eller dela upp dem. Varje talare får ett kort referensklipp som röstgenereringssteget ska efterlikna: en klon per person, inte en enda röst för hela videon.",
   "dc5d1e290a042f6d": "Väljs när modellen och RTX-körmiljön är kompatibla",
   "dcd404de1af2eff3": "Kan hela arbetsflödet köras utan internet?",
+  "dd2308e4e235db4b": "Ladda om sidan",
   "dd2f9d599b88a0e8": "Körs lokalt",
   "dd3f019dd4a099fb": "Frågor",
   "dea5973142beab92": "Valfri 64-bitarsprocessor med x64 eller ARM64",
@@ -951,6 +960,7 @@
   "f02b226d6de5f1f0": "En tydlig väg från källmedier till slutmix där allt kan granskas. Inget är dolt.",
   "f043b2c5d1f95e56": "redigerbar transkription",
   "f07aff8d64b7e77b": "Modellkompatibiliteten avgör om ett steg fortsätter att använda CoreML eller använder CPU som reservlösning.",
+  "f08afb1daf7281d0": "Sidan hittades inte",
   "f2cfd211a6a09388": "Välj en fil eller mapp i Trackdub. Programmet läser containerformatet, extraherar ljud, identifierar klippgränser och detekterar talaktivitet. Det skapar grunden för alla efterföljande steg.",
   "f2e393e1419f8c99": "Dokumentation",
   "f310f1406a3ff9ff": [

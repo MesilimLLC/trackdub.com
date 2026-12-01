@@ -51,6 +51,7 @@
   "1584b0c446fbcc0e": "SQLite-Zustandsdaten und Manifeste in einem Ordner unter Ihrer Kontrolle.",
   "166661f94b300f5b": "Fertig",
   "1674f14493cf7bc1": "Importieren",
+  "16fe64c5bf428e81": "Trackdub wird geladen",
   "1756a7226ae6678d": "Weitere Plattformen · Angaben bis zur Veröffentlichung der jeweiligen Versionen vorläufig",
   "17b186b90b83e27a": "Die Workstation",
   "19f3a5477f99b4ad": "Trackdub auf GitHub",
@@ -183,6 +184,7 @@
   "39cd68e1989a9831": "Musik",
   "3ae00309ad6dc21c": "Offenes Modellmanifest",
   "3ae66c47b75ec1bf": "Manifest",
+  "3b23c25dd8478683": "Bei uns ist ein Fehler aufgetreten. Sie können die Seite neu laden oder zur Startseite zurückkehren.",
   "3b28878accf137fb": "Unternehmen",
   "3b33014636983282": "Ihre Projekte, Quellmedien und erzeugten Ergebnisse liegen in den von Ihnen gewählten Ordnern und bleiben dort, bis Sie sie löschen. Das App-Datenverzeichnis (Modellcache, Einstellungen und Protokolle) lässt sich bei der Deinstallation oder manuell unter %LOCALAPPDATA%\\Trackdub entfernen.",
   "3ba5a300a6a271ce": "Nur für das jeweilige Projekt. Werden nie zum Trainieren eines gemeinsam genutzten Modells verwendet.",
@@ -398,6 +400,7 @@
   "67262047483e8e87": "Sprecher-Clustering",
   "67b29e3aace8a557": "Trackdub führt jedes mitgelieferte Modell in einem Manifest auf: Quelle, Prüfsumme, Lizenzkategorie. Dasselbe Prinzip gilt hier für das Produkt selbst: der gesamte Lieferumfang, einzeln aufgelistet.",
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · unterstützte Intel-CPU, -GPU oder -NPU",
+  "6825c3e780614781": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
   "68c537cb4a6497af": "Wird über den Provider-Katalog von Windows ML installiert und nur für kompatible Verarbeitungsschritte verwendet.",
   "69fc026b1720d5c2": "E-Mail-Adresse konnte nicht gespeichert werden",
   "6a48fd0a37e725a1": "Rechtliches",
@@ -614,6 +617,7 @@
     }
   ],
   "7ff7a969724b475b": "Transkripte & Übersetzungen",
+  "80cc0620efcaa841": "Workstation wird geladen",
   "81167a8df84034bb": {
     "c": [
       {
@@ -780,12 +784,14 @@
   "a549e57a361efcfd": "Mischen",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Am schnellsten auf unterstützter Hardware",
+  "a76e3ae104cb075e": "Zur Startseite",
   "a98bc616cbb633ad": "Abb. 06 · Die standardmäßigen Datenwege. Nichts überschreitet die gestrichelte Linie, es sei denn, Sie leiten es gezielt dorthin – für jeden Verarbeitungsschritt einzeln.",
   "a9e01b356234a1aa": "Ausrichten, Musik absenken, die fertige Datei multiplexen.",
   "aa0f9aa9f2d322af": "Werden nie hochgeladen. Dekodierung, Analyse und Export erfolgen lokal.",
   "aa458fa097023a4e": "Bearbeitbare Skriptdokumente, Glossare und Sprecherzuordnungen.",
   "aa6aa0776d2eb78f": "Werden im Ausgabeordner Ihres Projekts gespeichert. Sie gehören Ihnen und bleiben unter Ihrer Kontrolle.",
   "aa78882e870cf9b2": "Bleibt auf dieser Seite der Linie",
+  "ab1bcbb3e6db2d7e": "Das dauert länger als üblich. Möglicherweise wird die Website gerade neu gestartet. Laden Sie die Seite neu – sie sollte gleich wieder verfügbar sein.",
   "ab8d96b4c819d710": "Brauche ich eine GPU?",
   "abbc11b9a760ec1f": "NVMe-SSD · 100 GB frei",
   "ac59b9f0267c0eb3": "Modellcache",
@@ -818,6 +824,7 @@
   "bcc9a4b1c42d2680": "Start",
   "bdc029076778ded6": "Schnellste unterstützte Leistungsstufe",
   "bdc544fff8b0161e": "Betriebssystem",
+  "be1da3273ffdb5bd": "Erneut versuchen",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -841,6 +848,7 @@
   "c98f874c1ffe70ad": "Medienanalyse",
   "c9a29a4982e8f839": "Ja. Die CLI ist in jedem Tarif enthalten, auch in Free. Die Pipeline der App lässt sich auch per Skript steuern – für die Lokalisierung im Stapelbetrieb, für CI oder über das SDK für einen On-Premises-REST-Worker.",
   "ca080a1d56d4716a": "Kurze Audioclips der Sprecher für das Stimmklonen.",
+  "cac3c75ae7f88025": "Diese Seite konnte nicht geladen werden",
   "ce083b4711793d10": "Windows oder Linux · NVIDIA RTX der Serien 30 / 40 / 50",
   "cec3c8e41a4ec977": "Jenseits der Linie · nur mit ausdrücklicher Zustimmung",
   "cf10d7f3d4f07e94": "Medien analysieren. Szenen, Stille und Sprache erkennen.",
@@ -903,6 +911,7 @@
   "dbfe36d2b6baf944": "Trackdub gruppiert Sprachsegmente nach Sprechern. Diese Zuordnungen können Sie anschließend benennen, zusammenführen oder aufteilen. Jeder Sprecher erhält einen kurzen Referenzclip, an dem sich die Spracherzeugung orientiert: ein Stimmklon pro Person, nicht eine Stimme für das gesamte Video.",
   "dc5d1e290a042f6d": "Wird ausgewählt, wenn Modell und RTX-Laufzeitumgebung kompatibel sind",
   "dcd404de1af2eff3": "Kann die gesamte Pipeline offline laufen?",
+  "dd2308e4e235db4b": "Seite neu laden",
   "dd2f9d599b88a0e8": "Läuft lokal",
   "dd3f019dd4a099fb": "Fragen",
   "dea5973142beab92": "Beliebige 64-Bit-CPU mit x64- oder ARM64-Architektur",
@@ -951,6 +960,7 @@
   "f02b226d6de5f1f0": "Ein klarer, nachvollziehbarer Weg von den Quellmedien bis zur fertigen Mischung. Nichts bleibt verborgen.",
   "f043b2c5d1f95e56": "bearbeitbares Transkript",
   "f07aff8d64b7e77b": "Die Modellkompatibilität entscheidet, ob ein Verarbeitungsschritt weiterhin über CoreML ausgeführt wird oder auf die CPU zurückgreift.",
+  "f08afb1daf7281d0": "Seite nicht gefunden",
   "f2cfd211a6a09388": "Wählen Sie in Trackdub eine Datei oder einen Ordner aus. Trackdub liest den Mediencontainer aus, extrahiert die Audiospur und erkennt Schnittgrenzen sowie Sprachaktivität. So entsteht die Grundlage für alle nachfolgenden Verarbeitungsschritte.",
   "f2e393e1419f8c99": "Dokumentation",
   "f310f1406a3ff9ff": [

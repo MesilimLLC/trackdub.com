@@ -51,6 +51,7 @@
   "1584b0c446fbcc0e": "SQLite durum verileri ve bildirim dosyaları, kontrolünüzdeki bir klasörde tutulur.",
   "166661f94b300f5b": "Tamamlandı",
   "1674f14493cf7bc1": "İçe aktarın",
+  "16fe64c5bf428e81": "Trackdub yükleniyor",
   "1756a7226ae6678d": "Diğer platformlar · ilgili sürümler kullanıma sunulana kadar kesinleşmemiştir",
   "17b186b90b83e27a": "İş istasyonu",
   "19f3a5477f99b4ad": "GitHub'da Trackdub",
@@ -183,6 +184,7 @@
   "39cd68e1989a9831": "Müzik",
   "3ae00309ad6dc21c": "Açık model bildirim dosyası",
   "3ae66c47b75ec1bf": "Bildirim dosyası",
+  "3b23c25dd8478683": "Bizden kaynaklanan bir sorun oluştu. Sayfayı yenilemeyi deneyebilir veya ana sayfaya dönebilirsiniz.",
   "3b28878accf137fb": "Şirket",
   "3b33014636983282": "Projeleriniz, kaynak medyanız ve oluşturulan çıktılar seçtiğiniz klasörlerde tutulur; siz silene kadar orada kalır. Uygulama veri dizini (model önbelleği, tercihler ve günlükler), kaldırma sırasında veya %LOCALAPPDATA%\\Trackdub konumundan elle silinebilir.",
   "3ba5a300a6a271ce": "Yalnızca ilgili projede kullanılır. Asla ortak bir modeli eğitmek için kullanılmaz.",
@@ -399,6 +401,7 @@
   "67262047483e8e87": "konuşmacı kümeleme",
   "67b29e3aace8a557": "Trackdub, birlikte sunulan her modeli bir bildirim dosyasında tanımlar: kaynak, sağlama toplamı, lisans kategorisi. Aynı yaklaşımı ürünün kendisine de uyguluyoruz: paketteki her şey, kalem kalem.",
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · desteklenen Intel CPU, GPU veya NPU",
+  "6825c3e780614781": "Aradığınız sayfa mevcut değil veya taşınmış.",
   "68c537cb4a6497af": "Windows ML sağlayıcı kataloğu üzerinden kurulur ve yalnızca uyumlu aşamalarda kullanılır.",
   "69fc026b1720d5c2": "E-posta adresi kaydedilemedi",
   "6a48fd0a37e725a1": "Yasal bilgiler",
@@ -615,6 +618,7 @@
     }
   ],
   "7ff7a969724b475b": "Transkriptler ve çeviriler",
+  "80cc0620efcaa841": "Çalışma istasyonu yükleniyor",
   "81167a8df84034bb": {
     "c": [
       {
@@ -781,12 +785,14 @@
   "a549e57a361efcfd": "Miks",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Desteklenen donanımda en hızlı seçenek",
+  "a76e3ae104cb075e": "Ana sayfaya dön",
   "a98bc616cbb633ad": "Şek. 06  ·  Varsayılan veri düzlemi. Her aşama için ayrı ayrı yönlendirmediğiniz sürece hiçbir veri kesikli çizgiyi geçmez.",
   "a9e01b356234a1aa": "Hizalayın, müziğin sesini kısın, son dosyayı birleştirin.",
   "aa0f9aa9f2d322af": "Asla yüklenmez. Kod çözme, analiz ve dışa aktarma yerel olarak yapılır.",
   "aa458fa097023a4e": "Düzenlenebilir senaryo belgeleri, terim sözlükleri ve konuşmacı eşlemeleri.",
   "aa6aa0776d2eb78f": "Projenizin çıktı klasörüne kaydedilir. Sahipliği ve kontrolü sizdedir.",
   "aa78882e870cf9b2": "Çizginin bu tarafında kalır",
+  "ab1bcbb3e6db2d7e": "Bu işlem normalden uzun sürüyor. Site yeniden başlatılıyor olabilir. Sayfayı yenilemeyi deneyin; kısa süre içinde hazır olması gerekir.",
   "ab8d96b4c819d710": "GPU gerekli mi?",
   "abbc11b9a760ec1f": "NVMe SSD · 100 GB boş alan",
   "ac59b9f0267c0eb3": "Model önbelleği",
@@ -819,6 +825,7 @@
   "bcc9a4b1c42d2680": "Başlangıç",
   "bdc029076778ded6": "Desteklenen en hızlı seviye",
   "bdc544fff8b0161e": "İşletim sistemi",
+  "be1da3273ffdb5bd": "Tekrar dene",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -842,6 +849,7 @@
   "c98f874c1ffe70ad": "Medya analizi",
   "c9a29a4982e8f839": "Evet. CLI, Free dahil tüm planlarda sunulur. Uygulamanın kullandığı işlem hattını betiklerle yönetebilir; toplu yerelleştirme, CI veya SDK aracılığıyla kurum içinde çalışan bir REST işçisi için kullanabilirsiniz.",
   "ca080a1d56d4716a": "Ses klonlama için kullanılan kısa konuşmacı ses kayıtları.",
+  "cac3c75ae7f88025": "Bu sayfa yüklenemedi",
   "ce083b4711793d10": "Windows veya Linux · NVIDIA RTX 30 / 40 / 50 serisi",
   "cec3c8e41a4ec977": "Çizginin ötesinde · yalnızca onayınızla",
   "cf10d7f3d4f07e94": "Medyayı inceleyin. Sahneleri, sessizliği ve konuşmayı algılayın.",
@@ -904,6 +912,7 @@
   "dbfe36d2b6baf944": "Trackdub sesleri kümeler; ardından bu kümeleri adlandırmanıza, birleştirmenize veya ayırmanıza olanak tanır. Her konuşmacıya, seslendirme aşamasında örnek alınacak kısa bir referans klip atanır: tüm video için tek bir ses değil, her kişi için ayrı bir ses klonu.",
   "dc5d1e290a042f6d": "Model ve RTX çalışma zamanı uyumlu olduğunda seçilir",
   "dcd404de1af2eff3": "Tüm işlem hattı çevrimdışı çalışabilir mi?",
+  "dd2308e4e235db4b": "Sayfayı yenile",
   "dd2f9d599b88a0e8": "Yerel olarak çalışır",
   "dd3f019dd4a099fb": "Sorular",
   "dea5973142beab92": "Herhangi bir 64 bit x64 veya ARM64 işlemci",
@@ -952,6 +961,7 @@
   "f02b226d6de5f1f0": "Kaynak medyadan son mikse kadar açık ve incelenebilir bir süreç. Hiçbir şey gizli değil.",
   "f043b2c5d1f95e56": "düzenlenebilir döküm",
   "f07aff8d64b7e77b": "Bir aşamanın CoreML üzerinde çalışmaya devam etmesi veya yedek seçenek olarak CPU’ya geçmesi model uyumluluğuna bağlıdır.",
+  "f08afb1daf7281d0": "Sayfa bulunamadı",
   "f2cfd211a6a09388": "Trackdub'da bir dosya veya klasör seçin. Trackdub kapsayıcıyı okur, sesi çıkarır, çekim sınırlarını ve konuşma etkinliğini algılar. Böylece sonraki tüm aşamaların temel alacağı yapıyı oluşturur.",
   "f2e393e1419f8c99": "Belgeler",
   "f310f1406a3ff9ff": [
