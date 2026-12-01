@@ -1,3 +1,4 @@
+import { T, Var, Num, Plural, Branch, msg, useGT, useMessages } from "gt-react";
 import { Link } from "@tanstack/react-router";
 import { FAQ_ITEMS } from "@/components/home/home-data";
 import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
@@ -72,16 +73,19 @@ export function HomePage() {
 /* ---------------- shared bits ---------------- */
 
 const NAV = [
-  { href: "#pipeline", label: "Pipeline" },
-  { href: "#walkthrough", label: "Try it" },
-  { href: "#resume", label: "Resume" },
-  { href: "#control", label: "Control" },
-  { href: "#performance", label: "Performance" },
-  { href: "#architecture", label: "Local-first" },
-  { href: "#manifest", label: "Manifest" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#faq", label: "FAQ" },
-  { href: "#waitlist", label: "Launch list" },
+  { href: "#pipeline", label: msg("Pipeline") },
+  { href: "#walkthrough", label: msg("Try it") },
+  { href: "#resume", label: msg("Resume", { $context: "Continue an interrupted dubbing job" }) },
+  { href: "#control", label: msg("Control") },
+  { href: "#performance", label: msg("Performance") },
+  { href: "#architecture", label: msg("Local-first") },
+  {
+    href: "#manifest",
+    label: msg("Manifest", { $context: "A list of bundled models or product capabilities" }),
+  },
+  { href: "#pricing", label: msg("Pricing") },
+  { href: "#faq", label: msg("FAQ") },
+  { href: "#waitlist", label: msg("Launch list") },
 ];
 const NAV_PRIMARY = new Set(["#pipeline", "#walkthrough", "#control", "#performance", "#pricing"]);
 
@@ -101,6 +105,8 @@ function replayStamp(e: React.MouseEvent<HTMLDivElement>) {
 /* ---------------- section rail (kinetic progress) ---------------- */
 
 function SectionRail() {
+  const gt = useGT();
+  const m = useMessages();
   const [active, setActive] = useState<string>("");
   const [visible, setVisible] = useState(false);
   const itemsRef = useRef<Record<string, HTMLAnchorElement | null>>({});
@@ -746,7 +752,7 @@ function SectionRail() {
         ref={listRef}
         className={`pointer-events-auto relative flex min-h-[420px] flex-col py-2 pl-3 pr-2 touch-none select-none ${scrubbing ? "cursor-grabbing" : "cursor-grab"}`}
         role="slider"
-        aria-label="Page scroll position"
+        aria-label={gt("Page scroll position")}
         aria-valuemin={0}
         aria-valuemax={100}
         aria-valuenow={0}
@@ -793,7 +799,7 @@ function SectionRail() {
                 itemsRef.current[id] = el;
               }}
               className="pointer-events-auto group relative flex flex-1 min-h-[32px] cursor-pointer items-center gap-3 rounded-sm px-1 transition-colors hover:bg-foreground/[0.03] focus-visible:outline-none focus-visible:bg-foreground/[0.04]"
-              aria-label={`Jump to ${n.label}`}
+              aria-label={gt("Jump to {section}", { section: m(n.label) })}
               onMouseEnter={() => setHovered(id)}
               onMouseLeave={() => setHovered((h) => (h === id ? null : h))}
               onFocus={() => setHovered(id)}
@@ -827,7 +833,7 @@ function SectionRail() {
                 aria-hidden
                 className={`font-mono text-[10px] uppercase tracking-[0.14em] transition-all duration-300 ${isActive ? "text-accent opacity-100 translate-x-0" : "text-muted-foreground opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0"}`}
               >
-                {String(i + 1).padStart(2, "0")} · {n.label}
+                {String(i + 1).padStart(2, "0")} · {m(n.label)}
               </span>
             </a>
           );
@@ -873,6 +879,8 @@ function InkButton({
 /* ---------------- masthead ---------------- */
 
 function Masthead() {
+  const m = useMessages();
+  const gt = useGT();
   const [open, setOpen] = useState(false);
   return (
     <header className="border-b border-border bg-background">
@@ -881,21 +889,23 @@ function Masthead() {
         <a
           href="#top"
           className="flex shrink-0 items-center gap-3 font-serif text-2xl leading-none tracking-tight text-foreground sm:text-[38px]"
-          aria-label="Trackdub home"
+          aria-label={gt("Trackdub home")}
         >
-          <img
-            src={trackdubIcon}
-            alt=""
-            aria-hidden="true"
-            className="h-[1.1em] w-auto shrink-0 -translate-y-[0.03em]"
-          />
-          <span>
-            Trackdub<span className="text-accent">.</span>
-          </span>
+          <T>
+            <img
+              src={trackdubIcon}
+              alt=""
+              aria-hidden="true"
+              className="h-[1.1em] w-auto shrink-0 -translate-y-[0.03em]"
+            />
+            <span>
+              Trackdub<span className="text-accent">.</span>
+            </span>
+          </T>
         </a>
         <nav
           className="hidden flex-1 items-center justify-center gap-x-7 md:flex"
-          aria-label="Primary"
+          aria-label={gt("Primary")}
         >
           {NAV.map((n) => (
             <a
@@ -905,7 +915,7 @@ function Masthead() {
                 NAV_PRIMARY.has(n.href) ? "" : "hidden"
               }`}
             >
-              {n.label}
+              {m(n.label)}
             </a>
           ))}
         </nav>
@@ -914,7 +924,7 @@ function Masthead() {
             href={GITHUB_REPO}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Trackdub on GitHub"
+            aria-label={gt("Trackdub on GitHub")}
             className="text-muted-foreground transition-colors hover:text-foreground"
           >
             <Github className="h-5 w-5" aria-hidden="true" />
@@ -922,15 +932,19 @@ function Masthead() {
           <div className="hidden lg:block">
             <MotionToggle />
           </div>
-          <InkButton href="#waitlist">Join launch list</InkButton>
+          <InkButton href="#waitlist">
+            <T>Join launch list</T>
+          </InkButton>
         </div>
         <button
           className="md:hidden font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
-          aria-label="Toggle menu"
+          aria-label={gt("Toggle menu")}
         >
-          {open ? "Close" : "Menu"}
+          <T>
+            <Branch branch={open} true={<>Close</>} false={<>Menu</>} />
+          </T>
         </button>
       </div>
       {open && (
@@ -943,7 +957,7 @@ function Masthead() {
                 onClick={() => setOpen(false)}
                 className="py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground hover:text-foreground"
               >
-                {n.label}
+                {m(n.label)}
               </a>
             ))}
             <div className="py-2">
@@ -955,9 +969,13 @@ function Masthead() {
               rel="noopener noreferrer"
               className="flex items-center gap-2 py-2 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground hover:text-foreground"
             >
-              <Github className="h-4 w-4" aria-hidden="true" /> GitHub
+              <T>
+                <Github className="h-4 w-4" aria-hidden="true" /> GitHub
+              </T>
             </a>
-            <InkButton href="#waitlist">Join launch list</InkButton>
+            <InkButton href="#waitlist">
+              <T>Join launch list</T>
+            </InkButton>
           </Container>
         </div>
       )}
@@ -1010,6 +1028,7 @@ function getMotionServerSnapshot(): MotionMode {
 }
 
 function MotionToggle() {
+  const gt = useGT();
   const mode = useSyncExternalStore(motionSubscribe, getMotionSnapshot, getMotionServerSnapshot);
 
   // Apply the preference to the document (an external system) — a DOM sync,
@@ -1019,7 +1038,7 @@ function MotionToggle() {
   }, [mode]);
 
   const next: MotionMode = mode === "reduced" ? "full" : "reduced";
-  const label = mode === "reduced" ? "Motion: off" : "Motion: on";
+  const label = mode === "reduced" ? gt("Motion: off") : gt("Motion: on");
 
   const setMode = (m: MotionMode) => {
     try {
@@ -1038,8 +1057,8 @@ function MotionToggle() {
       aria-pressed={mode === "reduced" ? "false" : "true"}
       title={
         mode === "reduced"
-          ? "Reduced motion is on. Click to enable animations."
-          : "Full motion is on. Click to reduce animations."
+          ? gt("Reduced motion is on. Click to enable animations.")
+          : gt("Full motion is on. Click to reduce animations.")
       }
       className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground transition-colors hover:text-foreground focus-visible:text-foreground focus-visible:outline-none"
     >
@@ -1070,21 +1089,27 @@ function Lead() {
           <div>
             <CompanyAttribution className="mb-4" />
             <h1 className="font-serif text-5xl leading-[0.98] tracking-tight text-foreground sm:text-6xl lg:text-[68px] xl:text-[76px]">
-              Dub videos into other languages without giving up control
-              <span className="text-accent">.</span>
+              <T>
+                Dub videos into other languages without giving up control
+                <span className="text-accent">.</span>
+              </T>
             </h1>
             <p className="mt-7 max-w-xl text-[17px] leading-relaxed text-muted-foreground sm:text-lg">
-              Trackdub is a desktop workstation for translating, voicing, and mixing video. Every
-              stage of the pipeline is inspectable, editable, and rerunnable, from the transcript to
-              the final mix. Your media never leaves your machine unless you say so.
+              <T>
+                Trackdub is a desktop workstation for translating, voicing, and mixing video. Every
+                stage of the pipeline is inspectable, editable, and rerunnable, from the transcript
+                to the final mix. Your media never leaves your machine unless you say so.
+              </T>
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4 sm:gap-6">
-              <InkButton href="#waitlist">
-                Be first to know <span aria-hidden>→</span>
-              </InkButton>
-              <InkButton href="#pipeline" variant="ghost">
-                Explore the workflow <span aria-hidden>→</span>
-              </InkButton>
+              <T>
+                <InkButton href="#waitlist">
+                  Be first to know <span aria-hidden>→</span>
+                </InkButton>
+                <InkButton href="#pipeline" variant="ghost">
+                  Explore the workflow <span aria-hidden>→</span>
+                </InkButton>
+              </T>
             </div>
           </div>
           <div className="hidden lg:block">
@@ -1159,35 +1184,42 @@ function HeroPulseRail() {
 /* ---------------- product plate (single figure) ---------------- */
 
 function ProductPlate() {
+  const gt = useGT();
   return (
     <section className="border-b border-border">
       <Container className="py-14 sm:py-20">
         <div className="grid gap-8 lg:grid-cols-[280px_1fr] lg:gap-12">
           <div>
-            <SectionNumber n="01a" label="The workstation" />
+            <SectionNumber n="01a" label={gt("The workstation")} />
             <p className="max-w-sm text-[16px] leading-relaxed text-muted-foreground">
-              The interface is being built around the pipeline itself: source media, editable
-              stages, and the exact state of every run in one place.
+              <T>
+                The interface is being built around the pipeline itself: source media, editable
+                stages, and the exact state of every run in one place.
+              </T>
             </p>
           </div>
           <div>
-            <figure className="screenshot-frame deferred-visual overflow-hidden border border-border">
-              <img
-                src="/screenshots/app-shell-early-build.webp"
-                srcSet="/screenshots/app-shell-early-build-640.webp 640w, /screenshots/app-shell-early-build-960.webp 960w, /screenshots/app-shell-early-build-1280.webp 1280w, /screenshots/app-shell-early-build.webp 1920w"
-                sizes="(min-width: 1152px) 742px, (min-width: 1024px) calc(100vw - 410px), (min-width: 640px) calc(100vw - 80px), calc(100vw - 48px)"
-                alt="Trackdub desktop dubbing workstation with pipeline controls, video preview, translated segments, and per-line playback controls"
-                className="w-full"
-                loading="lazy"
-                decoding="async"
-                width={1920}
-                height={1050}
-              />
-            </figure>
-            <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              Fig. 02 &nbsp;·&nbsp; Actual desktop shell, early build. Pre-release UI; chrome and
-              copy are still moving.
-            </p>
+            <T>
+              <figure className="screenshot-frame deferred-visual overflow-hidden border border-border">
+                <img
+                  src="/screenshots/app-shell-early-build.webp"
+                  srcSet="/screenshots/app-shell-early-build-640.webp 640w, /screenshots/app-shell-early-build-960.webp 960w, /screenshots/app-shell-early-build-1280.webp 1280w, /screenshots/app-shell-early-build.webp 1920w"
+                  sizes="(min-width: 1152px) 742px, (min-width: 1024px) calc(100vw - 410px), (min-width: 640px) calc(100vw - 80px), calc(100vw - 48px)"
+                  alt={gt(
+                    "Trackdub desktop dubbing workstation with pipeline controls, video preview, translated segments, and per-line playback controls",
+                  )}
+                  className="w-full"
+                  loading="lazy"
+                  decoding="async"
+                  width={1920}
+                  height={1050}
+                />
+              </figure>
+              <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                Fig. 02 &nbsp;·&nbsp; Actual desktop shell, early build. Pre-release UI; chrome and
+                copy are still moving.
+              </p>
+            </T>
           </div>
         </div>
       </Container>
@@ -1196,6 +1228,7 @@ function ProductPlate() {
 }
 
 function WorkstationMock() {
+  const gt = useGT();
   const bg = "oklch(0.16 0.010 250)";
   const panel = "oklch(0.20 0.012 250)";
   const inkText = "oklch(0.92 0.005 240)";
@@ -1210,18 +1243,29 @@ function WorkstationMock() {
         className="flex items-center justify-between border-b px-4 py-2 font-mono text-[11px]"
         style={{ borderColor: "oklch(0.28 0.014 250)", backgroundColor: panel, color: dim }}
       >
-        <div className="flex items-center gap-3">
-          <span className="inline-flex gap-1.5">
-            <span className="h-2 w-2 rounded-full" style={{ background: "oklch(0.55 0.02 250)" }} />
-            <span className="h-2 w-2 rounded-full" style={{ background: "oklch(0.55 0.02 250)" }} />
-            <span className="h-2 w-2 rounded-full" style={{ background: "oklch(0.55 0.02 250)" }} />
-          </span>
-          <span>Project &nbsp; Kyoto Doc</span>
-        </div>
-        <div className="flex items-center gap-5">
-          <span>ja → en &nbsp;·&nbsp; 24 fps</span>
-          <span>Autosave 10:42:11 &nbsp;●</span>
-        </div>
+        <T>
+          <div className="flex items-center gap-3">
+            <span className="inline-flex gap-1.5">
+              <span
+                className="h-2 w-2 rounded-full"
+                style={{ background: "oklch(0.55 0.02 250)" }}
+              />
+              <span
+                className="h-2 w-2 rounded-full"
+                style={{ background: "oklch(0.55 0.02 250)" }}
+              />
+              <span
+                className="h-2 w-2 rounded-full"
+                style={{ background: "oklch(0.55 0.02 250)" }}
+              />
+            </span>
+            <span>Project &nbsp; Kyoto Doc</span>
+          </div>
+          <div className="flex items-center gap-5">
+            <span>ja → en &nbsp;·&nbsp; 24 fps</span>
+            <span>Autosave 10:42:11 &nbsp;●</span>
+          </div>
+        </T>
       </div>
 
       <div className="grid grid-cols-12">
@@ -1231,16 +1275,32 @@ function WorkstationMock() {
             className="mb-3 font-mono text-[10px] uppercase tracking-[0.14em]"
             style={{ color: dim }}
           >
-            Run
+            <T context="A run of the video dubbing pipeline">Run</T>
           </div>
           <ol className="space-y-1.5">
             {[
-              ["01", "Ingest", "done"],
-              ["02", "Transcribe", "done"],
-              ["03", "Translate", "done"],
-              ["04", "Diarize", "active"],
-              ["05", "Voice", "queued"],
-              ["06", "Mix", "queued"],
+              [
+                "01",
+                gt("Ingest", {
+                  $context: "Import and analyze source media in a video dubbing pipeline",
+                }),
+                "done",
+              ],
+              ["02", gt("Transcribe"), "done"],
+              ["03", gt("Translate"), "done"],
+              ["04", gt("Diarize"), "active"],
+              [
+                "05",
+                gt("Voice", { $context: "Generate spoken dialogue in a video dubbing pipeline" }),
+                "queued",
+              ],
+              [
+                "06",
+                gt("Mix", {
+                  $context: "Mix dialogue, music, and sound effects in an audio timeline",
+                }),
+                "queued",
+              ],
             ].map(([n, name, s]) => (
               <li
                 key={n}
@@ -1268,30 +1328,36 @@ function WorkstationMock() {
             className="mt-6 font-mono text-[10px] uppercase tracking-[0.14em]"
             style={{ color: dim }}
           >
-            Provider
+            <T>Provider</T>
           </div>
-          <div className="mt-2 font-mono text-[12px]">DirectML · RTX 4070</div>
+          <div className="mt-2 font-mono text-[12px]">
+            <T>DirectML · RTX 4070</T>
+          </div>
           <div
             className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em]"
             style={{ color: dim }}
           >
-            Manifest
+            <T>Manifest</T>
           </div>
-          <div className="mt-2 font-mono text-[12px]">bundled · commercial</div>
+          <div className="mt-2 font-mono text-[12px]">
+            <T>bundled · commercial</T>
+          </div>
         </div>
 
         {/* center: script */}
         <div className="col-span-6 border-r p-5" style={{ borderColor: "oklch(0.28 0.014 250)" }}>
           <div className="mb-3 flex items-center justify-between">
-            <div
-              className="font-mono text-[10px] uppercase tracking-[0.14em]"
-              style={{ color: dim }}
-            >
-              Script · line 42
-            </div>
-            <div className="font-mono text-[10px]" style={{ color: dim }}>
-              S1 Anna · 00:42.180
-            </div>
+            <T>
+              <div
+                className="font-mono text-[10px] uppercase tracking-[0.14em]"
+                style={{ color: dim }}
+              >
+                Script · line 42
+              </div>
+              <div className="font-mono text-[10px]" style={{ color: dim }}>
+                S1 Anna · 00:42.180
+              </div>
+            </T>
           </div>
           <div className="space-y-2">
             {[
@@ -1299,6 +1365,7 @@ function WorkstationMock() {
                 t: "00:34",
                 s: "S2",
                 de: "京都の朝は静かに始まる。",
+                lang: "ja",
                 en: "Kyoto wakes quietly.",
                 a: false,
               },
@@ -1306,6 +1373,7 @@ function WorkstationMock() {
                 t: "00:38",
                 s: "S1",
                 de: "Wir haben die Pipeline neu gebaut,",
+                lang: "de-DE",
                 en: "We rebuilt the pipeline,",
                 a: false,
               },
@@ -1313,6 +1381,7 @@ function WorkstationMock() {
                 t: "00:42",
                 s: "S1",
                 de: "damit jede Stufe editierbar bleibt.",
+                lang: "de-DE",
                 en: "so every stage stays editable.",
                 a: true,
               },
@@ -1320,6 +1389,7 @@ function WorkstationMock() {
                 t: "00:46",
                 s: "S2",
                 de: "Und wenn etwas nicht stimmt …",
+                lang: "de-DE",
                 en: "And if something is off …",
                 a: false,
               },
@@ -1327,6 +1397,7 @@ function WorkstationMock() {
                 t: "00:49",
                 s: "S2",
                 de: "regenerierst du nur diese eine Zeile.",
+                lang: "de-DE",
                 en: "you regenerate just that one line.",
                 a: false,
               },
@@ -1342,11 +1413,13 @@ function WorkstationMock() {
                   {r.s}
                 </span>
                 <div>
-                  <div className="text-[12px]" style={{ color: dim }}>
+                  <div className="text-[12px]" style={{ color: dim }} lang={r.lang} translate="no">
                     {r.de}
                   </div>
                   <div
                     className="font-serif text-[16px] leading-snug"
+                    lang="en-US"
+                    translate="no"
                     style={{
                       color: r.a ? "oklch(0.97 0.005 240)" : inkText,
                       textDecoration: r.a ? "underline" : "none",
@@ -1367,8 +1440,10 @@ function WorkstationMock() {
               className="mb-2 flex items-center justify-between font-mono text-[10px] uppercase tracking-[0.14em]"
               style={{ color: dim }}
             >
-              <span>Waveform</span>
-              <span>−14.1 LUFS</span>
+              <T>
+                <span>Waveform</span>
+                <span>−14.1 LUFS</span>
+              </T>
             </div>
             <svg
               viewBox="0 0 600 60"
@@ -1400,16 +1475,32 @@ function WorkstationMock() {
             className="mb-3 font-mono text-[10px] uppercase tracking-[0.14em]"
             style={{ color: dim }}
           >
-            Stage
+            <T>Stage</T>
           </div>
           {[
-            ["Ingest", "Done", "oklch(0.75 0.13 155)"],
-            ["Transcribe", "Done", "oklch(0.75 0.13 155)"],
-            ["Translate", "Done", "oklch(0.75 0.13 155)"],
-            ["Voice", "In progress", "oklch(0.74 0.17 62)"],
-            ["Align", "Pending", dim],
-            ["Mix", "Pending", dim],
-            ["Export", "Pending", dim],
+            [
+              gt("Ingest", {
+                $context: "Import and analyze source media in a video dubbing pipeline",
+              }),
+              gt("Done"),
+              "oklch(0.75 0.13 155)",
+            ],
+            [gt("Transcribe"), gt("Done"), "oklch(0.75 0.13 155)"],
+            [gt("Translate"), gt("Done"), "oklch(0.75 0.13 155)"],
+            [
+              gt("Voice", { $context: "Generate spoken dialogue in a video dubbing pipeline" }),
+              gt("In progress"),
+              "oklch(0.74 0.17 62)",
+            ],
+            [gt("Align"), gt("Pending"), dim],
+            [
+              gt("Mix", {
+                $context: "Mix dialogue, music, and sound effects in an audio timeline",
+              }),
+              gt("Pending"),
+              dim,
+            ],
+            [gt("Export"), gt("Pending"), dim],
           ].map(([name, status, color]) => (
             <div
               key={name}
@@ -1426,18 +1517,22 @@ function WorkstationMock() {
             className="mt-5 border-t pt-4 font-mono text-[10px] uppercase tracking-[0.14em]"
             style={{ borderColor: "oklch(0.28 0.014 250)", color: dim }}
           >
-            Line 004
+            <T>Line 004</T>
           </div>
           <dl className="mt-3 space-y-2 font-mono text-[10px]">
             {[
-              ["Speaker", "Anna"],
-              ["Start", "00:00:42.18"],
-              ["Duration", "00:00:03.20"],
-              ["Status", "Voiced"],
-              ["Voice", "Anna (EN)"],
-            ].map(([k, v]) => (
+              ["Speaker", gt("Speaker"), "Anna"],
+              ["Start", gt("Start"), "00:00:42.18"],
+              ["Duration", gt("Duration"), "00:00:03.20"],
+              ["Status", gt("Status"), gt("Voiced")],
+              [
+                "Voice",
+                gt("Voice", { $context: "The voice assigned to a speaker" }),
+                gt("Anna (EN)"),
+              ],
+            ].map(([k, label, v]) => (
               <div key={k} className="flex justify-between gap-3">
-                <dt style={{ color: dim }}>{k}</dt>
+                <dt style={{ color: dim }}>{label}</dt>
                 <dd style={{ color: k === "Voice" ? "oklch(0.74 0.17 62)" : inkText }}>{v}</dd>
               </div>
             ))}
@@ -1459,7 +1554,7 @@ function WorkstationMock() {
             <span>00:00:25</span>
           </div>
         </div>
-        {["Source ref", "Dialogue", "Music bed", "SFX"].map((track, trackIndex) => (
+        {[gt("Source ref"), gt("Dialogue"), gt("Music bed"), gt("SFX")].map((track, trackIndex) => (
           <div
             key={track}
             className="grid grid-cols-[80px_1fr] items-center gap-3 border-t py-1.5"
@@ -1510,16 +1605,17 @@ function WorkstationMock() {
 /* ---------------- trust strip ---------------- */
 
 function TrustStrip() {
+  const gt = useGT();
   const items = [
-    "Local by default",
-    "Deterministic runs",
-    "Cross-platform",
-    "Open manifest",
-    "No account required",
-    "Per-line regen",
-    "Resumable jobs",
-    "CPU fallback, always",
-    "Your disk, your files",
+    gt("Local by default"),
+    gt("Deterministic runs"),
+    gt("Cross-platform"),
+    gt("Open manifest"),
+    gt("No account required"),
+    gt("Per-line regen"),
+    gt("Resumable jobs"),
+    gt("CPU fallback, always"),
+    gt("Your disk, your files"),
   ];
   return (
     <section data-reveal className="reveal border-b border-border bg-surface">
@@ -1551,52 +1647,93 @@ const STAGES = [
   {
     n: "01",
     name: "Ingest",
-    one: "Probe media. Detect scenes, silence, and speech.",
-    body: "Point Trackdub at a file or folder. It reads the container, extracts audio, detects shot boundaries, and runs voice activity, building the frame every later stage will work against.",
-    detail: ["ffprobe media", "shot / silence detection", "loudness reference (LUFS)"],
+    label: msg("Ingest", {
+      $context: "Import and analyze source media in a video dubbing pipeline",
+    }),
+    one: msg("Probe media. Detect scenes, silence, and speech."),
+    body: msg(
+      "Point Trackdub at a file or folder. It reads the container, extracts audio, detects shot boundaries, and runs voice activity, building the frame every later stage will work against.",
+    ),
+    detail: [
+      msg("ffprobe media"),
+      msg("shot / silence detection"),
+      msg("loudness reference (LUFS)"),
+    ],
   },
   {
     n: "02",
     name: "Transcribe",
-    one: "Time-accurate source transcript with speaker turns.",
-    body: "Source-language ASR with word-level timestamps. The transcript is a real editable document, not an opaque intermediate. Fix a word here and every downstream stage picks it up.",
-    detail: ["word timestamps", "editable transcript", "diarization-ready turns"],
+    label: msg("Transcribe"),
+    one: msg("Time-accurate source transcript with speaker turns."),
+    body: msg(
+      "Source-language ASR with word-level timestamps. The transcript is a real editable document, not an opaque intermediate. Fix a word here and every downstream stage picks it up.",
+    ),
+    detail: [msg("word timestamps"), msg("editable transcript"), msg("diarization-ready turns")],
   },
   {
     n: "03",
     name: "Translate",
-    one: "Human-editable target script, tied to timecode.",
-    body: "Translation happens per line, not per file. Idioms, names, and jargon go in a project glossary; the target script preserves the source's timing so later stages can align to it.",
-    detail: ["per-line MT", "project glossary", "timecode preserved"],
+    label: msg("Translate"),
+    one: msg("Human-editable target script, tied to timecode."),
+    body: msg(
+      "Translation happens per line, not per file. Idioms, names, and jargon go in a project glossary; the target script preserves the source's timing so later stages can align to it.",
+    ),
+    detail: [msg("per-line MT"), msg("project glossary"), msg("timecode preserved")],
   },
   {
     n: "04",
     name: "Diarize",
-    one: "Assign speakers. Attach a voice reference to each one.",
-    body: "Trackdub clusters voices, then lets you name them, merge them, or split them. Each speaker gets a short reference clip that the voicing stage will match: one clone per person, not one voice for the whole video.",
-    detail: ["speaker clustering", "manual merge / split", "voice reference per speaker"],
+    label: msg("Diarize"),
+    one: msg("Assign speakers. Attach a voice reference to each one."),
+    body: msg(
+      "Trackdub clusters voices, then lets you name them, merge them, or split them. Each speaker gets a short reference clip that the voicing stage will match: one clone per person, not one voice for the whole video.",
+    ),
+    detail: [
+      msg("speaker clustering"),
+      msg("manual merge / split"),
+      msg("voice reference per speaker"),
+    ],
   },
   {
     n: "05",
     name: "Voice",
-    one: "Zero-shot TTS. Regenerate any single line.",
-    body: "Per-speaker voice cloning generates each line at its target duration. Prosody is editable (pace, emphasis, pause), and any line can be regenerated on its own without redoing the rest.",
-    detail: ["per-speaker cloning", "per-line prosody", "regen line 42 in isolation"],
+    label: msg("Voice", { $context: "Generate spoken dialogue in a video dubbing pipeline" }),
+    one: msg("Zero-shot TTS. Regenerate any single line."),
+    body: msg(
+      "Per-speaker voice cloning generates each line at its target duration. Prosody is editable (pace, emphasis, pause), and any line can be regenerated on its own without redoing the rest.",
+    ),
+    detail: [
+      msg("per-speaker cloning"),
+      msg("per-line prosody"),
+      msg("regen line 42 in isolation"),
+    ],
   },
   {
     n: "06",
     name: "Mix",
-    one: "Align, duck under music, mux the final file.",
-    body: "Dubbed lines snap to the original beats. Music and SFX from the source are preserved and ducked under dialogue. Export a muxed video, stems, or captions, deterministic given the same project manifest.",
-    detail: ["timeline alignment", "music / SFX ducking", "video + stems + captions"],
+    label: msg("Mix", { $context: "Mix dialogue, music, and sound effects in an audio timeline" }),
+    one: msg("Align, duck under music, mux the final file."),
+    body: msg(
+      "Dubbed lines snap to the original beats. Music and SFX from the source are preserved and ducked under dialogue. Export a muxed video, stems, or captions, deterministic given the same project manifest.",
+    ),
+    detail: [
+      msg("timeline alignment"),
+      msg("music / SFX ducking"),
+      msg("video + stems + captions"),
+    ],
   },
 ];
 
 function PipelineFeature() {
+  const m = useMessages();
+  const gt = useGT();
   const facts = [
-    ["Platforms", "Windows · macOS · Linux"],
-    ["Acceleration", "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU"],
-    ["Data", "Local by default · cloud providers opt in per stage"],
+    [gt("Platforms"), gt("Windows · macOS · Linux")],
+    [
+      gt("Acceleration"),
+      gt("TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU"),
+    ],
+    [gt("Data"), gt("Local by default · cloud providers opt in per stage")],
   ];
 
   return (
@@ -1611,22 +1748,24 @@ function PipelineFeature() {
           <div className="border-b border-border py-8 lg:border-b-0 lg:border-r lg:px-9 lg:py-10">
             <HeroPulseRail />
             <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-[var(--rust)]">
-              The pipeline
+              <T>The pipeline</T>
             </div>
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted-foreground">
-              A clear, inspectable path from source media to final mix. Nothing is hidden.
+              <T>A clear, inspectable path from source media to final mix. Nothing is hidden.</T>
             </p>
           </div>
           <div className="flex items-center py-8 lg:px-12 lg:py-10">
-            <div>
-              <h2 className="font-serif text-4xl leading-[1.02] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
-                Built for control at every stage.
-              </h2>
-              <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-muted-foreground">
-                Review every line. Tweak every take. Rerun only what changed. You are always in
-                control.
-              </p>
-            </div>
+            <T>
+              <div>
+                <h2 className="font-serif text-4xl leading-[1.02] tracking-tight text-foreground sm:text-5xl lg:text-6xl">
+                  Built for control at every stage.
+                </h2>
+                <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-muted-foreground">
+                  Review every line. Tweak every take. Rerun only what changed. You are always in
+                  control.
+                </p>
+              </div>
+            </T>
           </div>
         </div>
 
@@ -1646,19 +1785,22 @@ function PipelineFeature() {
 
         <div className="grid gap-14 py-20 lg:grid-cols-12 lg:gap-16 sm:py-24">
           <div className="lg:col-span-5">
-            <h3 className="font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-              Six stages. Each one editable, each one rerunnable.
-            </h3>
-            <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted-foreground">
-              A dubbed video is not a single button. It's a chain of decisions: what someone said,
-              what it should say in the target language, whose voice says it, and how it sits in the
-              mix. Trackdub exposes that chain, so you can inspect any link and change it in place.
-            </p>
-            <p className="mt-4 max-w-md text-[17px] leading-relaxed text-muted-foreground">
-              Every stage declares what it needs from the previous one. If you edit the transcript,
-              the translation knows to invalidate. If you change a speaker's voice reference, only
-              their lines regenerate. Nothing rebuilds that doesn't have to.
-            </p>
+            <T>
+              <h3 className="font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
+                Six stages. Each one editable, each one rerunnable.
+              </h3>
+              <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted-foreground">
+                A dubbed video is not a single button. It's a chain of decisions: what someone said,
+                what it should say in the target language, whose voice says it, and how it sits in
+                the mix. Trackdub exposes that chain, so you can inspect any link and change it in
+                place.
+              </p>
+              <p className="mt-4 max-w-md text-[17px] leading-relaxed text-muted-foreground">
+                Every stage declares what it needs from the previous one. If you edit the
+                transcript, the translation knows to invalidate. If you change a speaker's voice
+                reference, only their lines regenerate. Nothing rebuilds that doesn't have to.
+              </p>
+            </T>
           </div>
           <ol className="lg:col-span-7">
             {STAGES.map((s, i) => (
@@ -1670,11 +1812,13 @@ function PipelineFeature() {
                 >
                   <span className="font-mono text-[13px] text-accent">{s.n}</span>
                   <div>
-                    <div className="font-serif text-2xl text-foreground">{s.name}</div>
-                    <div className="mt-1 font-mono text-[12px] text-muted-foreground">{s.one}</div>
+                    <div className="font-serif text-2xl text-foreground">{m(s.label)}</div>
+                    <div className="mt-1 font-mono text-[12px] text-muted-foreground">
+                      {m(s.one)}
+                    </div>
                   </div>
                   <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground group-hover:text-accent">
-                    Read →
+                    <T>Read →</T>
                   </span>
                 </a>
               </li>
@@ -1691,12 +1835,14 @@ function PipelineFeature() {
 /* ---------------- interactive walkthrough ---------------- */
 
 function StageChapters() {
+  const m = useMessages();
+  const gt = useGT();
   return (
     <section data-reveal className="reveal border-b border-border bg-surface">
       <Container className="py-20 sm:py-28">
-        <SectionNumber n="03" label="Each stage, in detail" />
+        <SectionNumber n="03" label={gt("Each stage, in detail")} />
         <h2 className="mt-2 font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-          Open the hood on any stage.
+          <T>Open the hood on any stage.</T>
         </h2>
         <div className="mt-14 space-y-16 lg:space-y-24">
           {STAGES.map((s, i) => {
@@ -1713,18 +1859,20 @@ function StageChapters() {
                       {s.n}
                     </span>
                     <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-accent">
-                      {s.name}
+                      {m(s.label)}
                     </span>
                   </div>
                   <h3 className="mt-4 font-serif text-3xl leading-[1.1] tracking-tight text-foreground sm:text-4xl">
-                    {s.one}
+                    {m(s.one)}
                   </h3>
-                  <p className="mt-5 text-[16px] leading-relaxed text-muted-foreground">{s.body}</p>
+                  <p className="mt-5 text-[16px] leading-relaxed text-muted-foreground">
+                    {m(s.body)}
+                  </p>
                   <ul className="mt-6 space-y-2 font-mono text-[12px] text-muted-foreground">
                     {s.detail.map((d) => (
                       <li key={d} className="flex gap-3">
                         <span className="text-accent">·</span>
-                        <span>{d}</span>
+                        <span>{m(d)}</span>
                       </li>
                     ))}
                   </ul>
@@ -1736,7 +1884,10 @@ function StageChapters() {
                   <p
                     className={`mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground ${flipped ? "lg:text-right" : ""}`}
                   >
-                    Fig. 0{i + 2} &nbsp;·&nbsp; {s.name} view
+                    <T>
+                      Fig. <Var>{String(i + 2).padStart(2, "0")}</Var> &nbsp;·&nbsp;{" "}
+                      <Var>{m(s.label)}</Var> view
+                    </T>
                   </p>
                 </div>
               </article>
@@ -1749,6 +1900,8 @@ function StageChapters() {
 }
 
 function StageInset({ stage, index }: { stage: string; index: number }) {
+  const m = useMessages();
+  const gt = useGT();
   const bg = "oklch(0.16 0.010 250)";
   const border = "oklch(0.28 0.014 250)";
   const dim = "oklch(0.62 0.02 245)";
@@ -1759,17 +1912,19 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
       case "Ingest":
         return (
           <div className="p-5 font-mono text-[12px]" style={{ color: dim }}>
-            <div className="mb-3 uppercase tracking-[0.14em] text-[10px]">Media probe</div>
+            <div className="mb-3 uppercase tracking-[0.14em] text-[10px]">
+              <T>Media probe</T>
+            </div>
             <table className="w-full">
               <tbody>
                 {[
-                  ["container", "mp4 / h264 / aac"],
-                  ["duration", "00:03:18.240"],
-                  ["fps", "23.976"],
-                  ["audio", "stereo · 48 kHz"],
-                  ["scenes", "42 detected"],
-                  ["speech", "84% (VAD)"],
-                  ["loudness", "−14.1 LUFS"],
+                  [gt("container"), gt("mp4 / h264 / aac")],
+                  [gt("duration"), "00:03:18.240"],
+                  [gt("fps"), "23.976"],
+                  [gt("audio"), gt("stereo · 48 kHz")],
+                  [gt("scenes"), gt("42 detected")],
+                  [gt("speech"), gt("84% (VAD)")],
+                  [gt("loudness"), gt("−14.1 LUFS")],
                 ].map(([k, v]) => (
                   <tr key={k}>
                     <td className="border-b py-1.5 pr-6" style={{ borderColor: border }}>
@@ -1794,23 +1949,50 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
               className="mb-3 font-mono uppercase tracking-[0.14em] text-[10px]"
               style={{ color: dim }}
             >
-              Source transcript · de-DE
+              <T>
+                Source transcript · <Var>de-DE</Var>
+              </T>
             </div>
-            {[
-              ["00:38.120", "Wir haben die", "Pipeline", " neu gebaut,"],
-              ["00:42.180", "damit jede Stufe", "editierbar", " bleibt."],
-              ["00:46.900", "Und wenn etwas nicht", "stimmt", " …"],
-            ].map(([t, a, hi, b]) => (
+            {(
+              [
+                [
+                  "00:38.120",
+                  <>
+                    Wir haben die{" "}
+                    <span style={{ background: "oklch(0.68 0.14 50 / 0.25)", padding: "0 2px" }}>
+                      Pipeline
+                    </span>{" "}
+                    neu gebaut,
+                  </>,
+                ],
+                [
+                  "00:42.180",
+                  <>
+                    damit jede Stufe{" "}
+                    <span style={{ background: "oklch(0.68 0.14 50 / 0.25)", padding: "0 2px" }}>
+                      editierbar
+                    </span>{" "}
+                    bleibt.
+                  </>,
+                ],
+                [
+                  "00:46.900",
+                  <>
+                    Und wenn etwas nicht{" "}
+                    <span style={{ background: "oklch(0.68 0.14 50 / 0.25)", padding: "0 2px" }}>
+                      stimmt
+                    </span>{" "}
+                    …
+                  </>,
+                ],
+              ] as const
+            ).map(([t, a]) => (
               <div key={t} className="flex gap-4 py-1.5">
                 <span className="font-mono" style={{ color: dim }}>
                   {t}
                 </span>
-                <span>
-                  {a}{" "}
-                  <span style={{ background: "oklch(0.68 0.14 50 / 0.25)", padding: "0 2px" }}>
-                    {hi}
-                  </span>
-                  {b}
+                <span lang="de-DE" translate="no">
+                  {a}
                 </span>
               </div>
             ))}
@@ -1823,8 +2005,14 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
               className="mb-3 grid grid-cols-2 gap-6 font-mono uppercase tracking-[0.14em] text-[10px]"
               style={{ color: dim }}
             >
-              <span>Source · de-DE</span>
-              <span>Target · en-US</span>
+              <T>
+                <span>
+                  Source · <Var>de-DE</Var>
+                </span>
+                <span>
+                  Target · <Var>en-US</Var>
+                </span>
+              </T>
             </div>
             {[
               ["Wir haben die Pipeline neu gebaut,", "We rebuilt the pipeline"],
@@ -1836,15 +2024,19 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
                 className="grid grid-cols-2 gap-6 border-b py-2"
                 style={{ borderColor: border }}
               >
-                <span style={{ color: dim }}>{a}</span>
-                <span className="font-serif text-[15px]">{b}</span>
+                <span style={{ color: dim }} lang="de-DE" translate="no">
+                  {a}
+                </span>
+                <span className="font-serif text-[15px]" lang="en-US" translate="no">
+                  {b}
+                </span>
               </div>
             ))}
             <div
               className="mt-3 font-mono text-[10px] uppercase tracking-[0.14em]"
               style={{ color: dim }}
             >
-              Glossary · 12 terms locked
+              <T>Glossary · 12 terms locked</T>
             </div>
           </div>
         );
@@ -1855,12 +2047,12 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
               className="mb-3 font-mono uppercase tracking-[0.14em] text-[10px]"
               style={{ color: dim }}
             >
-              Speakers detected
+              <T>Speakers detected</T>
             </div>
             {[
               { n: "Anna", turns: 24, c: "oklch(0.68 0.15 258)" },
               { n: "Mateo", turns: 18, c: "oklch(0.70 0.12 190)" },
-              { n: "Speaker 3", turns: 2, c: "oklch(0.55 0.03 240)" },
+              { n: gt("Speaker 3"), turns: 2, c: "oklch(0.55 0.03 240)" },
             ].map((s) => (
               <div
                 key={s.n}
@@ -1872,7 +2064,21 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
                   <div>
                     <div>{s.n}</div>
                     <div className="font-mono text-[10px]" style={{ color: dim }}>
-                      {s.turns} turns · 4.2s reference
+                      <T>
+                        <Plural
+                          n={s.turns}
+                          one={
+                            <>
+                              <Num>{s.turns}</Num> turn · 4.2s reference
+                            </>
+                          }
+                          other={
+                            <>
+                              <Num>{s.turns}</Num> turns · 4.2s reference
+                            </>
+                          }
+                        />
+                      </T>
                     </div>
                   </div>
                 </div>
@@ -1880,7 +2086,7 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
                   className="font-mono text-[10px] uppercase tracking-[0.14em]"
                   style={{ color: dim }}
                 >
-                  Rename · Merge
+                  <T>Rename · Merge</T>
                 </span>
               </div>
             ))}
@@ -1893,19 +2099,28 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
               className="mb-3 flex items-center justify-between font-mono uppercase tracking-[0.14em] text-[10px]"
               style={{ color: dim }}
             >
-              <span>Line 42 · Anna</span>
-              <span>duration 3.14s / target 3.20s</span>
+              <T>
+                <span>Line 42 · Anna</span>
+                <span>duration 3.14s / target 3.20s</span>
+              </T>
             </div>
-            <div className="font-serif text-[17px] leading-snug">
+            <div className="font-serif text-[17px] leading-snug" lang="en-US" translate="no">
               "so every stage stays{" "}
               <span style={{ borderBottom: "2px solid oklch(0.68 0.15 258)" }}>editable</span>."
             </div>
             <div className="mt-4 grid grid-cols-3 gap-3 font-mono text-[11px]">
-              {[
-                ["Pace", "0.98×"],
-                ["Emphasis", "editable"],
-                ["Pause after", "220 ms"],
-              ].map(([k, v]) => (
+              {(
+                [
+                  [gt("Pace"), gt("0.98×")],
+                  [
+                    gt("Emphasis"),
+                    <span lang="en-US" translate="no">
+                      editable
+                    </span>,
+                  ],
+                  [gt("Pause after"), gt("220 ms")],
+                ] as const
+              ).map(([k, v]) => (
                 <div key={k} className="border p-2" style={{ borderColor: border }}>
                   <div className="uppercase tracking-[0.14em] text-[9px]" style={{ color: dim }}>
                     {k}
@@ -1918,7 +2133,7 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
               className="mt-4 font-mono text-[10px] uppercase tracking-[0.14em]"
               style={{ color: dim }}
             >
-              [ Regenerate line ] &nbsp; [ Regenerate speaker ]
+              <T>[ Regenerate line ] &nbsp; [ Regenerate speaker ]</T>
             </div>
           </div>
         );
@@ -1929,12 +2144,12 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
               className="mb-3 font-mono uppercase tracking-[0.14em] text-[10px]"
               style={{ color: dim }}
             >
-              Timeline
+              <T>Timeline</T>
             </div>
             {[
-              ["Dialogue EN", "oklch(0.68 0.15 258)", [10, 22, 34, 55, 70, 82]],
-              ["Music", "oklch(0.55 0.06 220)", [5, 95]],
-              ["SFX", "oklch(0.55 0.03 240)", [40, 62]],
+              [gt("Dialogue EN"), "oklch(0.68 0.15 258)", [10, 22, 34, 55, 70, 82]],
+              [gt("Music"), "oklch(0.55 0.06 220)", [5, 95]],
+              [gt("SFX"), "oklch(0.55 0.03 240)", [40, 62]],
             ].map(([label, color, pts]) => (
               <div key={label as string} className="mb-3">
                 <div
@@ -1969,9 +2184,12 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
             ))}
             <div className="mt-4 grid grid-cols-3 gap-3 font-mono text-[11px]">
               {[
-                ["Loudness", "−16 LUFS"],
-                ["Duck", "−9 dB"],
-                ["Export", "mp4 + stems"],
+                [gt("Loudness"), gt("−16 LUFS")],
+                [
+                  gt("Duck", { $context: "Lower background audio underneath dialogue" }),
+                  gt("−9 dB"),
+                ],
+                [gt("Export"), gt("mp4 + stems")],
               ].map(([k, v]) => (
                 <div key={k} className="border p-2" style={{ borderColor: border }}>
                   <div className="uppercase tracking-[0.14em] text-[9px]" style={{ color: dim }}>
@@ -1994,8 +2212,16 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
         className="flex items-center justify-between border-b px-4 py-2 font-mono text-[10px] uppercase tracking-[0.14em]"
         style={{ borderColor: border, color: dim, background: "oklch(0.20 0.012 250)" }}
       >
-        <span>Trackdub · {stage.toLowerCase()}</span>
-        <span>{String(index + 1).padStart(2, "0")} of 06</span>
+        <span>
+          <T>
+            Trackdub · <Var>{m(STAGES[index].label)}</Var>
+          </T>
+        </span>
+        <span>
+          <T>
+            <Var>{String(index + 1).padStart(2, "0")}</Var> of 06
+          </T>
+        </span>
       </div>
       {content()}
     </div>
@@ -2005,37 +2231,40 @@ function StageInset({ stage, index }: { stage: string; index: number }) {
 /* ---------------- control ---------------- */
 
 function Control() {
+  const gt = useGT();
   return (
     <section id="control" data-reveal className="reveal border-b border-border">
       <Container className="py-20 sm:py-28">
-        <SectionNumber n="03b" label="You can fix anything, and only that thing" />
+        <SectionNumber n="03b" label={gt("You can fix anything, and only that thing")} />
         <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <h2 className="font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-              You changed one line. Only one line regenerates.
-            </h2>
-            <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted-foreground">
-              Change it. The translation invalidates. The affected voice line queues for a regen.
-              Every other line stays exactly as it was: same take, same timing, same mix. That's the
-              whole idea.
-            </p>
+            <T>
+              <h2 className="font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
+                You changed one line. Only one line regenerates.
+              </h2>
+              <p className="mt-6 max-w-md text-[17px] leading-relaxed text-muted-foreground">
+                Change it. The translation invalidates. The affected voice line queues for a regen.
+                Every other line stays exactly as it was: same take, same timing, same mix. That's
+                the whole idea.
+              </p>
+            </T>
           </div>
           <div className="lg:col-span-7 space-y-6">
             <ControlPlate
-              tag="Before edit"
+              tag={gt("Before edit")}
               t="00:42.180"
               text="so every stage stays editable."
-              hint="Auto-generated · pace 1.00× · pause 200 ms"
+              hint={gt("Auto-generated · pace 1.00× · pause 200 ms")}
             />
             <ControlPlate
-              tag="After text + prosody edit"
+              tag={gt("After text + prosody edit")}
               t="00:42.180"
               text={
                 <>
                   so every stage <span className="border-b-2 border-accent">remains editable</span>.
                 </>
               }
-              hint="Regen · pace 0.94× · pause 320 ms · this line only"
+              hint={gt("Regen · pace 0.94× · pause 320 ms · this line only")}
               accent
             />
           </div>
@@ -2064,7 +2293,13 @@ function ControlPlate({
         <span className={accent ? "text-accent" : ""}>{tag}</span>
         <span>{t}</span>
       </div>
-      <div className="mt-4 font-serif text-2xl leading-snug text-foreground">"{text}"</div>
+      <div
+        className="mt-4 font-serif text-2xl leading-snug text-foreground"
+        lang="en-US"
+        translate="no"
+      >
+        "{text}"
+      </div>
       <figcaption className="mt-4 font-mono text-[11px] text-muted-foreground">{hint}</figcaption>
     </figure>
   );
@@ -2073,15 +2308,18 @@ function ControlPlate({
 /* ---------------- performance ---------------- */
 
 function Performance() {
+  const gt = useGT();
   return (
     <section id="performance" data-reveal className="reveal border-b border-border bg-surface">
       <div className="mx-auto w-full max-w-[1600px] px-6 py-20 sm:px-10 sm:py-28">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <SectionHeading
-              eyebrow={<SectionNumber n="04" label="Performance" />}
-              title="Runs on the hardware you already have."
-              lead="Trackdub can select TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN, or CPU per stage. Pick a policy or let it choose automatically. The tiers below are directional; measured benchmarks publish via DubBench ahead of v1 launch."
+              eyebrow={<SectionNumber n="04" label={gt("Performance")} />}
+              title={gt("Runs on the hardware you already have.")}
+              lead={gt(
+                "Trackdub can select TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN, or CPU per stage. Pick a policy or let it choose automatically. The tiers below are directional; measured benchmarks publish via DubBench ahead of v1 launch.",
+              )}
               h2ClassName="mt-6 font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl"
               leadClassName="mt-6 text-[17px] leading-relaxed text-muted-foreground"
             />
@@ -2090,54 +2328,56 @@ function Performance() {
             <ol className="relative">
               {[
                 [
-                  "TensorRT RTX",
-                  "Windows · RTX 30/40/50",
-                  "Fastest supported tier",
-                  "Selected when the model and RTX runtime are compatible",
+                  gt("TensorRT RTX"),
+                  gt("Windows · RTX 30/40/50"),
+                  gt("Fastest supported tier"),
+                  gt("Selected when the model and RTX runtime are compatible"),
                 ],
                 [
-                  "CUDA",
-                  "Windows / Linux · NVIDIA",
-                  "Fast",
-                  "NVIDIA fallback when TensorRT RTX is unavailable",
+                  gt("CUDA"),
+                  gt("Windows / Linux · NVIDIA"),
+                  gt("Fast"),
+                  gt("NVIDIA fallback when TensorRT RTX is unavailable"),
                 ],
                 [
-                  "CoreML",
-                  "macOS · Apple Silicon",
-                  "Fast",
-                  "Uses Apple Neural Engine and GPU where supported",
+                  gt("CoreML"),
+                  gt("macOS · Apple Silicon"),
+                  gt("Fast"),
+                  gt("Uses Apple Neural Engine and GPU where supported"),
                 ],
                 [
-                  "MIGraphX",
-                  "Windows 11 · AMD",
-                  "Accelerated",
-                  "Catalog-delivered AMD GPU lane for compatible ONNX graphs",
+                  gt("MIGraphX"),
+                  gt("Windows 11 · AMD"),
+                  gt("Accelerated"),
+                  gt("Catalog-delivered AMD GPU lane for compatible ONNX graphs"),
                 ],
                 [
-                  "OpenVINO",
-                  "Windows 11 · Intel",
-                  "Accelerated",
-                  "Catalog-delivered Intel CPU, GPU, and NPU lane",
+                  gt("OpenVINO"),
+                  gt("Windows 11 · Intel"),
+                  gt("Accelerated"),
+                  gt("Catalog-delivered Intel CPU, GPU, and NPU lane"),
                 ],
                 [
-                  "QNN",
-                  "Windows ARM64 · Snapdragon",
-                  "Accelerated",
-                  "Qualcomm NPU/GPU lane on compatible devices",
+                  gt("QNN"),
+                  gt("Windows ARM64 · Snapdragon"),
+                  gt("Accelerated"),
+                  gt("Qualcomm NPU/GPU lane on compatible devices"),
                 ],
                 [
-                  "DirectML",
-                  "Windows · any DX12 GPU",
-                  "Broad coverage",
-                  "Intel, AMD, and NVIDIA DirectX 12 hardware",
+                  gt("DirectML"),
+                  gt("Windows · any DX12 GPU"),
+                  gt("Broad coverage"),
+                  gt("Intel, AMD, and NVIDIA DirectX 12 hardware"),
                 ],
                 [
-                  "CPU (ONNX Runtime)",
-                  "All platforms",
-                  "Portable baseline",
-                  "Always available as the per-stage fallback",
+                  gt("CPU (ONNX Runtime)"),
+                  gt("All platforms"),
+                  gt("Portable baseline"),
+                  gt(
+                    "Always available as the per-stage fallback. The ladder always lands somewhere.",
+                  ),
                 ],
-              ].map(([p, plat, spd, av], i, arr) => (
+              ].map(([p, plat, spd, av], i) => (
                 <li
                   key={p}
                   data-reveal-child
@@ -2165,14 +2405,15 @@ function Performance() {
                   </div>
                   <p className="mt-1.5 max-w-xl text-[13px] leading-relaxed text-muted-foreground">
                     {av}
-                    {i === arr.length - 1 ? ". The ladder always lands somewhere." : ""}
                   </p>
                 </li>
               ))}
             </ol>
             <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              Fig. 05 &nbsp;·&nbsp; Per-stage fallback ladder, fastest to most portable. Order, not
-              measured throughput; benchmarks publish via DubBench ahead of v1.
+              <T>
+                Fig. 05 &nbsp;·&nbsp; Per-stage fallback ladder, fastest to most portable. Order,
+                not measured throughput; benchmarks publish via DubBench ahead of v1.
+              </T>
             </p>
           </div>
         </div>
@@ -2184,60 +2425,77 @@ function Performance() {
 /* ---------------- what you get ---------------- */
 
 function WhatYouGet() {
+  const gt = useGT();
   const items: [string, string][] = [
     [
-      "Local by default",
-      "Media, transcripts, voice references, and generated audio stay on your disk. Cloud is opt-in per project, per stage.",
+      gt("Local by default"),
+      gt(
+        "Media, transcripts, voice references, and generated audio stay on your disk. Cloud is opt-in per project, per stage.",
+      ),
     ],
     [
-      "Deterministic runs",
-      "Same project manifest + same models = same output. Every stage records what it consumed.",
+      gt("Deterministic runs"),
+      gt(
+        "Same project manifest + same models = same output. Every stage records what it consumed.",
+      ),
     ],
     [
-      "Resumable jobs",
-      "Kill the app mid-run. Reopen the project. Continue from the last completed stage.",
+      gt("Resumable jobs"),
+      gt("Kill the app mid-run. Reopen the project. Continue from the last completed stage."),
     ],
     [
-      "Per-line regen",
-      "Regenerate one voice line, one speaker, or one stage. Never a full-project redo for a small fix.",
+      gt("Per-line regen"),
+      gt(
+        "Regenerate one voice line, one speaker, or one stage. Never a full-project redo for a small fix.",
+      ),
     ],
     [
-      "Editable script",
-      "Transcript and translation are real documents with a glossary, not opaque intermediates.",
+      gt("Editable script"),
+      gt(
+        "Transcript and translation are real documents with a glossary, not opaque intermediates.",
+      ),
     ],
     [
-      "Voice cloning per speaker",
-      "One short reference per speaker. No shared 'AI voice' for the whole video.",
+      gt("Voice cloning per speaker"),
+      gt("One short reference per speaker. No shared 'AI voice' for the whole video."),
     ],
     [
-      "Source separation",
-      "Vocal and instrumental stems are split out, kept, and ducked under dialogue automatically. Or manually, if you prefer.",
+      gt("Source separation"),
+      gt(
+        "Vocal and instrumental stems are split out, kept, and ducked under dialogue automatically. Or manually, if you prefer.",
+      ),
     ],
     [
-      "Lip sync",
-      "Optional viseme-matched lip sync for on-camera speakers. Off by default, gated by license lane.",
+      gt("Lip sync"),
+      gt(
+        "Optional viseme-matched lip sync for on-camera speakers. Off by default, gated by license lane.",
+      ),
     ],
     [
-      "Open model manifest",
-      "Every bundled model, its license lane, and its checksum is declared in one JSON file.",
+      gt("Open model manifest"),
+      gt("Every bundled model, its license lane, and its checksum is declared in one JSON file."),
     ],
     [
-      "CLI and SDK",
-      "The same pipeline the app runs is scriptable for batch, CI, or on-prem automation.",
+      gt("CLI and SDK"),
+      gt("The same pipeline the app runs is scriptable for batch, CI, or on-prem automation."),
     ],
-    ["Cross-platform", "Windows, macOS, Linux. Same project format. Same output."],
+    [gt("Cross-platform"), gt("Windows, macOS, Linux. Same project format. Same output.")],
     [
-      "Open-core engine",
-      "Domain, application, inference, SDK, and CLI ship Apache 2.0. The desktop app and licensing layer are source-visible.",
+      gt("Open-core engine"),
+      gt(
+        "Domain, application, inference, SDK, and CLI ship Apache 2.0. The desktop app and licensing layer are source-visible.",
+      ),
     ],
   ];
   return (
     <section id="manifest" data-reveal className="reveal scroll-mt-24 border-b border-border">
       <Container className="py-20 sm:py-28">
         <SectionHeading
-          eyebrow={<SectionNumber n="06" label="The manifest" />}
-          title="A workstation, not a wrapper around a model."
-          lead="Trackdub declares every bundled model in a manifest: source, checksum, license lane. Here's the same idea applied to the product itself: everything in the box, itemized."
+          eyebrow={<SectionNumber n="06" label={gt("The manifest")} />}
+          title={gt("A workstation, not a wrapper around a model.")}
+          lead={gt(
+            "Trackdub declares every bundled model in a manifest: source, checksum, license lane. Here's the same idea applied to the product itself: everything in the box, itemized.",
+          )}
           leadClassName="mt-5 max-w-2xl text-[16px] leading-relaxed text-muted-foreground"
         />
         <div className="relative mt-14 border-2 border-foreground bg-background">
@@ -2245,18 +2503,22 @@ function WhatYouGet() {
             aria-hidden
             onClick={replayStamp}
             className="stamp-in absolute -top-5 right-6 hidden cursor-pointer select-none rotate-[-6deg] border-4 border-double border-accent bg-background px-4 py-2 text-center font-mono text-[11px] uppercase tracking-[0.18em] text-accent sm:block sm:right-12"
-            title="Stamp it again"
+            title={gt("Stamp it again")}
           >
-            Commercial-safe
-            <br />
-            all tiers ✓
+            <T>
+              Commercial-safe
+              <br />
+              all tiers ✓
+            </T>
           </div>
           <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b-2 border-foreground px-5 py-4 sm:px-8">
             <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-foreground">
-              Trackdub · shipping manifest
+              <T>Trackdub · shipping manifest</T>
             </span>
             <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-              Items: {items.length} · Rev. early preview
+              <T>
+                Items: <Num>{items.length}</Num> · Rev. early preview
+              </T>
             </span>
           </div>
           <ol className="grid md:grid-cols-2">
@@ -2279,12 +2541,14 @@ function WhatYouGet() {
             ))}
           </ol>
           <div className="flex flex-wrap items-center justify-between gap-3 border-t-2 border-foreground px-5 py-3 sm:px-8">
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-              Models declared in bundled-models.manifest.json · source · checksum · license lane
-            </span>
-            <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-              Nothing research-only ships as a default
-            </span>
+            <T>
+              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+                Models declared in bundled-models.manifest.json · source · checksum · license lane
+              </span>
+              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
+                Nothing research-only ships as a default
+              </span>
+            </T>
           </div>
         </div>
       </Container>
@@ -2295,43 +2559,60 @@ function WhatYouGet() {
 /* ---------------- compared to ---------------- */
 
 function ComparedTo() {
+  const gt = useGT();
   const rows: [string, string, string, string, string][] = [
-    ["Runs locally", "Yes", "No", "No", "Yes"],
-    ["Editable transcript", "Yes", "Yes", "Yes, in Dubbing Studio", "Yes"],
-    ["Per-line / per-clip regen", "Yes", "Composition-level", "Yes, in Dubbing Studio", "Manual"],
+    [gt("Runs locally"), gt("Yes"), gt("No"), gt("No"), gt("Yes")],
+    [gt("Editable transcript"), gt("Yes"), gt("Yes"), gt("Yes, in Dubbing Studio"), gt("Yes")],
     [
-      "Speaker-aware voicing",
-      "Yes",
-      "Yes, manual speaker→voice map",
-      "Yes, clip or track voice clone",
-      "Manual",
+      gt("Per-line / per-clip regen"),
+      gt("Yes"),
+      gt("Composition-level"),
+      gt("Yes, in Dubbing Studio"),
+      gt("Manual"),
     ],
-    ["Deterministic runs", "Yes", "Not published", "Not published", "No"],
-    ["Resumable jobs", "Yes", "Not published", "Not published", "No"],
-    ["Programmatic access", "CLI + SDK", "Not published", "API, enterprise waitlist", "N/A"],
-    ["No account required", "Yes", "No", "No", "N/A"],
+    [
+      gt("Speaker-aware voicing"),
+      gt("Yes"),
+      gt("Yes, manual speaker→voice map"),
+      gt("Yes, clip or track voice clone"),
+      gt("Manual"),
+    ],
+    [gt("Deterministic runs"), gt("Yes"), gt("Not published"), gt("Not published"), gt("No")],
+    [gt("Resumable jobs"), gt("Yes"), gt("Not published"), gt("Not published"), gt("No")],
+    [
+      gt("Programmatic access"),
+      gt("CLI + SDK"),
+      gt("Not published"),
+      gt("API, enterprise waitlist"),
+      gt("N/A"),
+    ],
+    [gt("No account required"), gt("Yes"), gt("No"), gt("No"), gt("N/A")],
   ];
   return (
     <section data-reveal className="reveal border-b border-border bg-surface">
       <Container className="py-20 sm:py-28">
         <SectionHeading
-          eyebrow={<SectionNumber n="07" label="Compared to" />}
-          title="Trackdub, next to how dubbing usually gets done."
+          eyebrow={<SectionNumber n="07" label={gt("Compared to")} />}
+          title={gt("Trackdub, next to how dubbing usually gets done.")}
         />
         <div className="mt-12 overflow-x-auto">
           <table className="w-full min-w-[760px] border-collapse text-left">
             <thead>
-              <tr className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                <th className="border-b border-border py-4 pr-4 font-normal"></th>
-                <th className="border-b-2 border-accent bg-background px-4 py-4 font-normal text-accent">
-                  Trackdub
-                </th>
-                <th className="border-b border-border px-4 py-4 font-normal">Descript</th>
-                <th className="border-b border-border px-4 py-4 font-normal">ElevenLabs Dubbing</th>
-                <th className="border-b border-border py-4 pl-4 font-normal">
-                  DIY (Whisper + TTS + DAW)
-                </th>
-              </tr>
+              <T>
+                <tr className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                  <th className="border-b border-border py-4 pr-4 font-normal"></th>
+                  <th className="border-b-2 border-accent bg-background px-4 py-4 font-normal text-accent">
+                    Trackdub
+                  </th>
+                  <th className="border-b border-border px-4 py-4 font-normal">Descript</th>
+                  <th className="border-b border-border px-4 py-4 font-normal">
+                    ElevenLabs Dubbing
+                  </th>
+                  <th className="border-b border-border py-4 pl-4 font-normal">
+                    DIY (Whisper + TTS + DAW)
+                  </th>
+                </tr>
+              </T>
             </thead>
             <tbody className="font-mono text-[13px]">
               {rows.map(([label, a, b, c, d]) => (
@@ -2351,8 +2632,10 @@ function ComparedTo() {
           </table>
         </div>
         <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-          Descript and ElevenLabs Dubbing feature sets per each vendor's public docs, checked July
-          2026. Feature sets change; verify current before deciding.
+          <T>
+            Descript and ElevenLabs Dubbing feature sets per each vendor's public docs, checked July
+            2026. Feature sets change; verify current before deciding.
+          </T>
         </p>
       </Container>
     </section>
@@ -2362,13 +2645,14 @@ function ComparedTo() {
 /* ---------------- pricing ---------------- */
 
 function Pricing() {
+  const gt = useGT();
   const plans = PRICING_PLANS;
   return (
     <section id="pricing" data-reveal className="reveal border-b border-border">
       <Container className="py-20 sm:py-28">
-        <SectionNumber n="08" label="Pricing" />
+        <SectionNumber n="08" label={gt("Pricing")} />
         <h2 className="mt-6 max-w-2xl font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-          Three ways to run it. All of them local-first.
+          <T>Three ways to run it. All of them local-first.</T>
         </h2>
         <ul
           role="list"
@@ -2384,12 +2668,14 @@ function Pricing() {
           ))}
         </ul>
         <p className="mt-8 font-mono text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-          <Link
-            to="/pricing"
-            className="border-b border-foreground/30 pb-0.5 text-foreground hover:border-accent hover:text-accent"
-          >
-            Full pricing, license terms, and FAQ →
-          </Link>
+          <T>
+            <Link
+              to="/pricing"
+              className="border-b border-foreground/30 pb-0.5 text-foreground hover:border-accent hover:text-accent"
+            >
+              Full pricing, license terms, and FAQ →
+            </Link>
+          </T>
         </p>
       </Container>
     </section>
@@ -2399,6 +2685,8 @@ function Pricing() {
 /* ---------------- faq ---------------- */
 
 function FAQ() {
+  const m = useMessages();
+  const gt = useGT();
   const items = FAQ_ITEMS;
   return (
     <section id="faq" data-reveal className="reveal border-b border-border bg-surface">
@@ -2406,33 +2694,37 @@ function FAQ() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <SectionHeading
-              eyebrow={<SectionNumber n="09" label="Questions" />}
-              title="Straight answers."
+              eyebrow={<SectionNumber n="09" label={gt("Questions")} />}
+              title={gt("Straight answers.")}
               lead={
                 <>
-                  Not covered here? Write to{" "}
-                  <TextLink href="mailto:hello@trackdub.com">hello@trackdub.com</TextLink>.
+                  <T>
+                    Not covered here? Write to{" "}
+                    <TextLink href="mailto:hello@trackdub.com">hello@trackdub.com</TextLink>.
+                  </T>
                 </>
               }
               h2ClassName="mt-6 font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl"
               leadClassName="mt-6 text-[16px] leading-relaxed text-muted-foreground"
             />
             <p className="mt-4 text-[14px] leading-relaxed text-muted-foreground">
-              New to how AI dubbing works stage by stage? Read the{" "}
-              <Link
-                to="/guides/ai-dubbing-guide"
-                className="inline-flex items-baseline gap-1 border-b border-foreground/30 pb-0.5 text-foreground transition-colors hover:border-accent hover:text-accent"
-              >
-                AI dubbing guide
-              </Link>
-              . Data handling is covered in full in the{" "}
-              <Link
-                to="/privacy"
-                className="inline-flex items-baseline gap-1 border-b border-foreground/30 pb-0.5 text-foreground transition-colors hover:border-accent hover:text-accent"
-              >
-                privacy policy
-              </Link>
-              .
+              <T>
+                New to how AI dubbing works stage by stage? Read the{" "}
+                <Link
+                  to="/guides/ai-dubbing-guide"
+                  className="inline-flex items-baseline gap-1 border-b border-foreground/30 pb-0.5 text-foreground transition-colors hover:border-accent hover:text-accent"
+                >
+                  AI dubbing guide
+                </Link>
+                . Data handling is covered in full in the{" "}
+                <Link
+                  to="/privacy"
+                  className="inline-flex items-baseline gap-1 border-b border-foreground/30 pb-0.5 text-foreground transition-colors hover:border-accent hover:text-accent"
+                >
+                  privacy policy
+                </Link>
+                .
+              </T>
             </p>
           </div>
           <dl className="lg:col-span-8">
@@ -2442,11 +2734,13 @@ function FAQ() {
                 <div className="grid gap-4 py-6 md:grid-cols-[220px_1fr] md:gap-8">
                   <dt className="font-serif text-[20px] leading-snug text-foreground">
                     <span className="mr-2 font-mono text-[11px] text-accent" aria-hidden>
-                      Q.{String(i + 1).padStart(2, "0")}
+                      <T>
+                        Q.<Var>{String(i + 1).padStart(2, "0")}</Var>
+                      </T>
                     </span>
-                    {it.q}
+                    {m(it.q)}
                   </dt>
-                  <dd className="text-[16px] leading-relaxed text-muted-foreground">{it.a}</dd>
+                  <dd className="text-[16px] leading-relaxed text-muted-foreground">{m(it.a)}</dd>
                 </div>
               </div>
             ))}
@@ -2464,32 +2758,40 @@ function Endnote() {
     <section id="waitlist" data-reveal className="reveal border-b border-border">
       <Container className="py-24 sm:py-36 text-center">
         <p className="mx-auto max-w-3xl font-serif text-4xl leading-[1.12] tracking-tight text-foreground sm:text-5xl">
-          Dub this in Spanish. Keep the original music. Regenerate line 42 with slower prosody. Ship
-          it before lunch.
+          <T>
+            Dub this in Spanish. Keep the original music. Regenerate line 42 with slower prosody.
+            Ship it before lunch.
+          </T>
         </p>
         <p className="mx-auto mt-6 max-w-xl text-[17px] leading-relaxed text-muted-foreground">
-          Interested in Trackdub? Join the launch list and be the first to know when downloads,
-          release notes, and preview invitations are ready.
+          <T>
+            Interested in Trackdub? Join the launch list and be the first to know when downloads,
+            release notes, and preview invitations are ready.
+          </T>
         </p>
         <WaitlistForm />
         <div className="mt-8 flex flex-wrap justify-center gap-6">
-          <TextLink href="mailto:hello@trackdub.com">Talk to us →</TextLink>
+          <T>
+            <TextLink href="mailto:hello@trackdub.com">Talk to us →</TextLink>
+          </T>
         </div>
         <p className="mx-auto mt-10 max-w-xl font-mono text-[11px] uppercase tracking-[0.14em] leading-relaxed text-muted-foreground">
-          Evaluating Trackdub for a program, fund, or partnership?{" "}
-          <a
-            href="mailto:press@trackdub.com"
-            className="border-b border-foreground/30 pb-0.5 text-foreground hover:border-accent hover:text-accent"
-          >
-            press@trackdub.com
-          </a>{" "}
-          · building in public:{" "}
-          <Link
-            to="/changelog"
-            className="border-b border-foreground/30 pb-0.5 text-foreground hover:border-accent hover:text-accent"
-          >
-            read the changelog
-          </Link>
+          <T>
+            Evaluating Trackdub for a program, fund, or partnership?{" "}
+            <a
+              href="mailto:press@trackdub.com"
+              className="border-b border-foreground/30 pb-0.5 text-foreground hover:border-accent hover:text-accent"
+            >
+              press@trackdub.com
+            </a>{" "}
+            · building in public:{" "}
+            <Link
+              to="/changelog"
+              className="border-b border-foreground/30 pb-0.5 text-foreground hover:border-accent hover:text-accent"
+            >
+              read the changelog
+            </Link>
+          </T>
         </p>
       </Container>
     </section>
@@ -2509,9 +2811,9 @@ const waitlistSchema = z.object({
   email: z
     .string()
     .trim()
-    .min(3, "Enter your email")
-    .max(320, "Email is too long")
-    .email("That doesn't look like an email"),
+    .min(3, msg("Enter your email"))
+    .max(320, msg("Email is too long"))
+    .email(msg("That doesn't look like an email")),
 });
 
 declare global {
@@ -2528,6 +2830,8 @@ declare global {
 const WAITLIST_INTERESTS = new Set(["personal", "pro", "studio"]);
 
 function WaitlistForm() {
+  const m = useMessages();
+  const gt = useGT();
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<"idle" | "loading" | "done">("idle");
   const [turnstileToken, setTurnstileToken] = useState<string | null>(null);
@@ -2628,12 +2932,14 @@ function WaitlistForm() {
     if (status === "loading") return;
     const parsed = waitlistSchema.safeParse({ email });
     if (!parsed.success) {
-      toast.error(parsed.error.issues[0]?.message ?? "Invalid email");
+      toast.error(
+        parsed.error.issues[0]?.message ? m(parsed.error.issues[0].message) : gt("Invalid email"),
+      );
       return;
     }
     if (!turnstileToken) {
       widgetContainerRef.current?.scrollIntoView({ behavior: "smooth", block: "center" });
-      toast.error("Complete the security check below to join the launch list.");
+      toast.error(gt("Complete the security check below to join the launch list."));
       return;
     }
     setStatus("loading");
@@ -2665,25 +2971,36 @@ function WaitlistForm() {
         setStatus("idle");
         if (res.status === 403) {
           resetVerification();
-          toast.error("Verification expired. Please complete it again.");
+          toast.error(gt("Verification expired. Please complete it again."));
           return;
         }
-        toast.error(data?.error || "Could not join the list. Try again in a moment.");
+        const errorMessages: Record<string, string> = {
+          "Invalid request body": gt("Invalid request body"),
+          "Invalid email": gt("Invalid email"),
+          "Server misconfigured": gt("Server misconfigured"),
+          "Verification failed": gt("Verification failed"),
+          "Could not save email": gt("Could not save email"),
+        };
+        toast.error(
+          data?.error && Object.hasOwn(errorMessages, data.error)
+            ? errorMessages[data.error]
+            : gt("Could not join the list. Try again in a moment."),
+        );
         return;
       }
     } catch {
       setStatus("idle");
-      toast.error("Could not reach the server. Try again in a moment.");
+      toast.error(gt("Could not reach the server. Try again in a moment."));
       return;
     }
     setStatus("done");
-    toast.success("You're on the list.");
+    toast.success(gt("You're on the list."));
   }
 
   if (status === "done") {
     return (
       <p className="mx-auto mt-12 max-w-md font-mono text-[13px] uppercase tracking-[0.14em] text-accent">
-        You're on the list. We'll email you when Trackdub ships.
+        <T>You're on the list. We'll email you when Trackdub ships.</T>
       </p>
     );
   }
@@ -2697,7 +3014,7 @@ function WaitlistForm() {
       >
         <div className="flex w-full flex-col gap-3 sm:flex-row">
           <label htmlFor="waitlist-email" className="sr-only">
-            Email address
+            <T>Email address</T>
           </label>
           <input
             id="waitlist-email"
@@ -2706,7 +3023,7 @@ function WaitlistForm() {
             autoComplete="email"
             inputMode="email"
             maxLength={320}
-            placeholder="you@studio.com"
+            placeholder={gt("you@studio.com")}
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             disabled={status === "loading"}
@@ -2718,11 +3035,15 @@ function WaitlistForm() {
             aria-describedby="waitlist-verification-status"
             className="inline-flex items-center justify-center rounded-sm bg-foreground px-6 py-3 font-mono text-[12px] uppercase tracking-[0.16em] text-background outline-none transition-colors hover:bg-accent focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-60"
           >
-            {status === "loading"
-              ? "Adding…"
-              : turnstileToken
-                ? "Join launch list"
-                : "Verify below"}
+            <T>
+              <Branch branch={status} loading={<>Adding…</>}>
+                <Branch
+                  branch={Boolean(turnstileToken)}
+                  true={<>Join launch list</>}
+                  false={<>Verify below</>}
+                />
+              </Branch>
+            </T>
           </button>
         </div>
         <div ref={widgetContainerRef} />
@@ -2731,11 +3052,15 @@ function WaitlistForm() {
           className="text-center font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground"
           aria-live="polite"
         >
-          {verificationState === "ready"
-            ? "Security check complete. You can join the list."
-            : verificationState === "error"
-              ? "Security check needs attention. Retry below."
-              : "Complete the security check to enable the join button."}
+          <T>
+            <Branch
+              branch={verificationState}
+              ready={<>Security check complete. You can join the list.</>}
+              error={<>Security check needs attention. Retry below.</>}
+            >
+              Complete the security check to enable the join button.
+            </Branch>
+          </T>
         </p>
         {verificationState === "error" && (
           <button
@@ -2743,7 +3068,7 @@ function WaitlistForm() {
             onClick={resetVerification}
             className="font-mono text-[11px] uppercase tracking-[0.12em] text-accent underline underline-offset-4"
           >
-            Retry security check
+            <T>Retry security check</T>
           </button>
         )}
       </form>
@@ -2754,46 +3079,47 @@ function WaitlistForm() {
 /* ---------------- colophon ---------------- */
 
 function Colophon() {
+  const gt = useGT();
   const cols: [string, [string, string][]][] = [
     [
-      "Product",
+      gt("Product"),
       [
-        ["Pipeline", "#pipeline"],
-        ["Control", "#control"],
-        ["Resumable jobs", "#resume"],
-        ["Performance", "#performance"],
-        ["Architecture", "#architecture"],
-        ["Requirements", "#requirements"],
-        ["Pricing", "/pricing"],
-        ["Changelog", "/changelog"],
+        [gt("Pipeline"), "#pipeline"],
+        [gt("Control"), "#control"],
+        [gt("Resumable jobs"), "#resume"],
+        [gt("Performance"), "#performance"],
+        [gt("Architecture"), "#architecture"],
+        [gt("Requirements"), "#requirements"],
+        [gt("Pricing"), "/pricing"],
+        [gt("Changelog"), "/changelog"],
       ],
     ],
     [
-      "Resources",
+      gt("Resources"),
       [
-        ["Guides", "/guides"],
-        ["AI dubbing guide", "/guides/ai-dubbing-guide"],
-        ["Docs", "/docs"],
-        ["Local-first checklist", "/downloads/trackdub-local-first-dubbing-checklist.pdf"],
+        [gt("Guides"), "/guides"],
+        [gt("AI dubbing guide"), "/guides/ai-dubbing-guide"],
+        [gt("Docs"), "/docs"],
+        [gt("Local-first checklist"), "/downloads/trackdub-local-first-dubbing-checklist.pdf"],
       ],
     ],
     [
-      "Developers",
+      gt("Developers"),
       [
-        ["CLI", "/docs#quickstart"],
-        ["SDK", "/docs"],
-        ["REST API", "/docs"],
-        ["Model manifest", "/docs#manifest"],
+        [gt("CLI"), "/docs#quickstart"],
+        [gt("SDK"), "/docs"],
+        [gt("REST API"), "/docs"],
+        [gt("Model manifest"), "/docs#manifest"],
       ],
     ],
     [
-      "Company",
+      gt("Company"),
       [
-        ["Contact", "mailto:hello@trackdub.com"],
-        ["Press", "mailto:press@trackdub.com"],
-        ["Security", "mailto:security@trackdub.com"],
-        ["Privacy policy", "/privacy"],
-        ["Legal", "mailto:legal@trackdub.com"],
+        [gt("Contact"), "mailto:hello@trackdub.com"],
+        [gt("Press"), "mailto:press@trackdub.com"],
+        [gt("Security"), "mailto:security@trackdub.com"],
+        [gt("Privacy policy"), "/privacy"],
+        [gt("Legal"), "mailto:legal@trackdub.com"],
       ],
     ],
   ];
@@ -2805,27 +3131,31 @@ function Colophon() {
             <a
               href="#top"
               className="flex items-center gap-3 font-serif text-3xl leading-none text-foreground"
-              aria-label="Trackdub home"
+              aria-label={gt("Trackdub home")}
             >
-              <img
-                src={trackdubIcon}
-                alt=""
-                aria-hidden="true"
-                className="h-[1.1em] w-auto shrink-0 -translate-y-[0.03em]"
-              />
-              <span>
-                Trackdub<span className="text-accent">.</span>
-              </span>
+              <T>
+                <img
+                  src={trackdubIcon}
+                  alt=""
+                  aria-hidden="true"
+                  className="h-[1.1em] w-auto shrink-0 -translate-y-[0.03em]"
+                />
+                <span>
+                  Trackdub<span className="text-accent">.</span>
+                </span>
+              </T>
             </a>
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted-foreground">
-              A desktop workstation for dubbing video. Local-first. Editable at every stage.
+              <T>A desktop workstation for dubbing video. Local-first. Editable at every stage.</T>
             </p>
             <CompanyAttribution className="mt-3" />
             <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              Early preview ·{" "}
-              <a href="/changelog" className="text-foreground hover:text-accent">
-                Building in public →
-              </a>
+              <T>
+                Early preview ·{" "}
+                <a href="/changelog" className="text-foreground hover:text-accent">
+                  Building in public →
+                </a>
+              </T>
             </p>
           </div>
           {cols.map(([h, links]) => (
@@ -2847,38 +3177,42 @@ function Colophon() {
         </div>
         <Rule className="mt-14" />
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-          <span>© 2026 Trackdub</span>
-          <a
-            href={GITHUB_REPO}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Trackdub on GitHub"
-            className="inline-flex items-center gap-2 text-foreground hover:text-accent"
-          >
-            <Github className="h-4 w-4" aria-hidden="true" /> GitHub
-          </a>
+          <T>
+            <span>© 2026 Trackdub</span>
+            <a
+              href={GITHUB_REPO}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={gt("Trackdub on GitHub")}
+              className="inline-flex items-center gap-2 text-foreground hover:text-accent"
+            >
+              <Github className="h-4 w-4" aria-hidden="true" /> GitHub
+            </a>
+          </T>
         </div>
         <div className="mt-10 border-t border-border pt-6">
-          <a
-            href="https://www.nvidia.com/en-us/startups/"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="NVIDIA Inception Program"
-            className="inline-flex w-fit"
-          >
-            <img
-              src={nvidiaInceptionBadge.url}
-              alt="NVIDIA Inception Program member badge"
-              width={120}
-              height={52}
-              loading="lazy"
-              className="h-[52px] w-auto"
-            />
-          </a>
-          <p className="mt-3 max-w-2xl text-[12px] leading-relaxed text-muted-foreground">
-            © 2025 NVIDIA, the NVIDIA logo, CUDA, RTX, and TensorRT are trademarks and/or registered
-            trademarks of NVIDIA Corporation in the U.S. and other countries.
-          </p>
+          <T>
+            <a
+              href="https://www.nvidia.com/en-us/startups/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={gt("NVIDIA Inception Program")}
+              className="inline-flex w-fit"
+            >
+              <img
+                src={nvidiaInceptionBadge.url}
+                alt={gt("NVIDIA Inception Program member badge")}
+                width={120}
+                height={52}
+                loading="lazy"
+                className="h-[52px] w-auto"
+              />
+            </a>
+            <p className="mt-3 max-w-2xl text-[12px] leading-relaxed text-muted-foreground">
+              © 2025 NVIDIA, the NVIDIA logo, CUDA, RTX, and TensorRT are trademarks and/or
+              registered trademarks of NVIDIA Corporation in the U.S. and other countries.
+            </p>
+          </T>
         </div>
       </Container>
     </footer>
@@ -2888,73 +3222,91 @@ function Colophon() {
 /* ---------------- local-first (privacy + architecture + requirements) ---------------- */
 
 function LocalFirst() {
-  const pipeline = ["Ingest", "Transcribe", "Translate", "Diarize", "Voice", "Mix", "Export"];
+  const gt = useGT();
+  const pipeline = [
+    gt("Ingest", { $context: "Import and analyze source media in a video dubbing pipeline" }),
+    gt("Transcribe"),
+    gt("Translate"),
+    gt("Diarize"),
+    gt("Voice", { $context: "Generate spoken dialogue in a video dubbing pipeline" }),
+    gt("Mix", { $context: "Mix dialogue, music, and sound effects in an audio timeline" }),
+    gt("Export"),
+  ];
 
   const stays: { item: string; note: string }[] = [
-    { item: "Source media", note: "Never uploaded. Decode, analysis, and export are local." },
     {
-      item: "Transcripts & translations",
-      note: "Editable local files, plus glossary and speaker maps.",
+      item: gt("Source media"),
+      note: gt("Never uploaded. Decode, analysis, and export are local."),
     },
-    { item: "Voice references", note: "Per-project only. Never used to train a shared model." },
-    { item: "Generated audio & stems", note: "Written to the output folder you choose." },
-    { item: "Project files", note: "SQLite state and manifests, in a folder you control." },
-    { item: "Model cache", note: "ONNX models and engine caches. Clearable in Preferences." },
+    {
+      item: gt("Transcripts & translations"),
+      note: gt("Editable local files, plus glossary and speaker maps."),
+    },
+    {
+      item: gt("Voice references"),
+      note: gt("Per-project only. Never used to train a shared model."),
+    },
+    { item: gt("Generated audio & stems"), note: gt("Written to the output folder you choose.") },
+    { item: gt("Project files"), note: gt("SQLite state and manifests, in a folder you control.") },
+    {
+      item: gt("Model cache"),
+      note: gt("ONNX models and engine caches. Clearable in Preferences."),
+    },
   ];
 
   const optin: { item: string; what: string; how: string }[] = [
     {
-      item: "Cloud translation",
-      what: "Source text for the lines you route to a hosted provider.",
-      how: "Off by default · per project, per stage",
+      item: gt("Cloud translation"),
+      what: gt("Source text for the lines you route to a hosted provider."),
+      how: gt("Off by default · per project, per stage"),
     },
     {
-      item: "Cloud voice generation",
-      what: "Target text and optional speaker reference for hosted TTS.",
-      how: "Off by default · per project, per stage",
+      item: gt("Cloud voice generation"),
+      what: gt("Target text and optional speaker reference for hosted TTS."),
+      how: gt("Off by default · per project, per stage"),
     },
     {
-      item: "Telemetry",
-      what: "Anonymous crash reports and usage counters.",
-      how: "Disabled on install",
+      item: gt("Telemetry"),
+      what: gt("Anonymous crash reports and usage counters."),
+      how: gt("Disabled on install"),
     },
     {
-      item: "Update checks",
-      what: "App version and OS info only. No media, no project data.",
-      how: "On launch · can be disabled",
+      item: gt("Update checks"),
+      what: gt("App version and OS info only. No media, no project data."),
+      how: gt("On launch · can be disabled"),
     },
   ];
 
   const retention: { item: string; what: string; retention: string }[] = [
     {
-      item: "Project files",
-      what: "SQLite project state, manifests, and stage snapshots.",
-      retention: "Kept in the project folder you choose. Deleted when you delete the project.",
+      item: gt("Project files"),
+      what: gt("SQLite project state, manifests, and stage snapshots."),
+      retention: gt("Kept in the project folder you choose. Deleted when you delete the project."),
     },
     {
-      item: "Source media",
-      what: "Original video/audio, proxies, and extracted stems.",
-      retention: "Never uploaded. You choose the folder and can wipe it at any time.",
+      item: gt("Source media"),
+      what: gt("Original video/audio, proxies, and extracted stems."),
+      retention: gt("Never uploaded. You choose the folder and can wipe it at any time."),
     },
     {
-      item: "Transcripts & translations",
-      what: "Editable script documents, glossaries, and speaker mappings.",
-      retention: "Stored as local files. No cloud sync unless you configure it.",
+      item: gt("Transcripts & translations"),
+      what: gt("Editable script documents, glossaries, and speaker mappings."),
+      retention: gt("Stored as local files. No cloud sync unless you configure it."),
     },
     {
-      item: "Voice references",
-      what: "Short speaker clips used for voice cloning.",
-      retention: "Stay on disk. Never used to train a shared model.",
+      item: gt("Voice references"),
+      what: gt("Short speaker clips used for voice cloning."),
+      retention: gt("Stay on disk. Never used to train a shared model."),
     },
     {
-      item: "Generated audio",
-      what: "Per-line TTS output, mix stems, and exported deliverables.",
-      retention: "Written to your project output folder. You own and control them.",
+      item: gt("Generated audio"),
+      what: gt("Per-line TTS output, mix stems, and exported deliverables."),
+      retention: gt("Written to your project output folder. You own and control them."),
     },
     {
-      item: "Model cache",
-      what: "Downloaded ONNX models and compiled engine caches.",
-      retention: "Stored in the app data directory. Can be cleared in Preferences.",
+      item: gt("Model cache"),
+      what: gt("Downloaded ONNX models and compiled engine caches."),
+      retention: gt("Stored in the app data directory. Can be cleared in Preferences."),
     },
   ];
 
@@ -2969,115 +3321,125 @@ function LocalFirst() {
   }[] = [
     {
       id: "floor",
-      eyebrow: "Trim 01 · CPU-only or cloud-routed",
-      name: "Bare minimum",
-      tagline: "Slow is fine. Stuck is not.",
+      eyebrow: gt("Trim 01 · CPU-only or cloud-routed"),
+      name: gt("Bare minimum"),
+      tagline: gt("Slow is fine. Stuck is not."),
       rows: [
-        ["OS", "Windows 10 Enterprise LTSC 2021 (build 19044), or Windows 11"],
-        ["CPU", "Any 64-bit x64 or ARM64"],
-        ["GPU", "None. CPU inference, or route the heavy stages to a cloud provider"],
-        ["RAM", "16 GB · 8 GB workable when heavy stages are cloud-routed"],
-        ["VRAM", "none needed"],
-        ["Storage", "10 GB for app + bundled models"],
+        [gt("OS"), gt("Windows 10 Enterprise LTSC 2021 (build 19044), or Windows 11")],
+        [gt("CPU"), gt("Any 64-bit x64 or ARM64")],
+        [gt("GPU"), gt("None. CPU inference, or route the heavy stages to a cloud provider")],
+        [gt("RAM"), gt("16 GB · 8 GB workable when heavy stages are cloud-routed")],
+        [gt("VRAM"), gt("none needed")],
+        [gt("Storage"), gt("10 GB for app + bundled models")],
       ],
     },
     {
       id: "recommended",
-      eyebrow: "Trim 02 · The daily driver",
-      name: "Recommended",
-      tagline: "Comfortable for 1080p projects.",
+      eyebrow: gt("Trim 02 · The daily driver"),
+      name: gt("Recommended"),
+      tagline: gt("Comfortable for 1080p projects."),
       featured: true,
       rows: [
-        ["OS", "Windows 11 24H2 (build 26100)"],
-        ["CPU", "Modern 8-core x64, or Snapdragon X-class ARM64"],
-        ["GPU", "RTX 3060 / 4060 class, or any DirectX 12 GPU via DirectML"],
-        ["RAM", "32 GB"],
-        ["VRAM", "8 GB"],
-        ["Storage", "SSD · 50 GB free for model + engine cache"],
+        [gt("OS"), gt("Windows 11 24H2 (build 26100)")],
+        [gt("CPU"), gt("Modern 8-core x64, or Snapdragon X-class ARM64")],
+        [gt("GPU"), gt("RTX 3060 / 4060 class, or any DirectX 12 GPU via DirectML")],
+        [gt("RAM"), gt("32 GB")],
+        [gt("VRAM"), gt("8 GB")],
+        [gt("Storage"), gt("SSD · 50 GB free for model + engine cache")],
       ],
     },
     {
       id: "premium",
-      eyebrow: "Trim 03 · The studio rig",
-      name: "Premium",
-      tagline: "4K, long-form, many speakers, no waiting.",
-      stamp: "Overkill: approved ✓",
+      eyebrow: gt("Trim 03 · The studio rig"),
+      name: gt("Premium"),
+      tagline: gt("4K, long-form, many speakers, no waiting."),
+      stamp: gt("Overkill: approved ✓"),
       rows: [
-        ["OS", "Windows 11 24H2 (build 26100)"],
-        ["CPU", "12 cores or better"],
-        ["GPU", "RTX 4080 / 5080 class, TensorRT RTX lane"],
-        ["RAM", "64 GB"],
-        ["VRAM", "16 GB+"],
-        ["Storage", "NVMe SSD · 100 GB free"],
+        [gt("OS"), gt("Windows 11 24H2 (build 26100)")],
+        [gt("CPU"), gt("12 cores or better")],
+        [gt("GPU"), gt("RTX 4080 / 5080 class, TensorRT RTX lane")],
+        [gt("RAM"), gt("64 GB")],
+        [gt("VRAM"), gt("16 GB+")],
+        [gt("Storage"), gt("NVMe SSD · 100 GB free")],
       ],
     },
   ];
 
   const otherPlatforms: [string, string][] = [
     [
-      "macOS",
-      "macOS 14 Sonoma or later. Apple Silicon recommended; the CoreML lane uses the Neural Engine; Intel Macs run the CPU lane.",
+      gt("macOS"),
+      gt(
+        "macOS 14 Sonoma or later. Apple Silicon recommended; the CoreML lane uses the Neural Engine; Intel Macs run the CPU lane.",
+      ),
     ],
     [
-      "Linux",
-      "Ubuntu 22.04+ / Debian 12+ or equivalent glibc distro, x64 or arm64. NVIDIA CUDA for acceleration; CPU otherwise.",
+      gt("Linux"),
+      gt(
+        "Ubuntu 22.04+ / Debian 12+ or equivalent glibc distro, x64 or arm64. NVIDIA CUDA for acceleration; CPU otherwise.",
+      ),
     ],
   ];
 
   const accelerators: { name: string; requirement: string; speedup: string; caveat: string }[] = [
     {
-      name: "TensorRT RTX",
-      requirement: "Windows or Linux · NVIDIA RTX 30 / 40 / 50 series",
-      speedup: "Fastest on supported hardware",
-      caveat:
+      name: gt("TensorRT RTX"),
+      requirement: gt("Windows or Linux · NVIDIA RTX 30 / 40 / 50 series"),
+      speedup: gt("Fastest on supported hardware"),
+      caveat: gt(
         "Requires a compatible model, driver, and installed provider bundle. First run can compile an engine cache.",
+      ),
     },
     {
-      name: "CUDA",
-      requirement: "Linux or advanced Windows setup · NVIDIA GPU",
-      speedup: "Fast general NVIDIA lane",
-      caveat: "Used when the matching native ONNX Runtime and CUDA dependencies are available.",
+      name: gt("CUDA"),
+      requirement: gt("Linux or advanced Windows setup · NVIDIA GPU"),
+      speedup: gt("Fast general NVIDIA lane"),
+      caveat: gt("Used when the matching native ONNX Runtime and CUDA dependencies are available."),
     },
     {
-      name: "CoreML",
-      requirement: "macOS · Apple Silicon",
-      speedup: "Apple Neural Engine + GPU",
-      caveat:
+      name: gt("CoreML"),
+      requirement: gt("macOS · Apple Silicon"),
+      speedup: gt("Apple Neural Engine + GPU"),
+      caveat: gt(
         "Model compatibility determines whether a stage stays on CoreML or falls back to CPU.",
+      ),
     },
     {
-      name: "MIGraphX",
-      requirement: "Windows 11 24H2+ · supported AMD GPU",
-      speedup: "AMD catalog acceleration",
-      caveat:
+      name: gt("MIGraphX"),
+      requirement: gt("Windows 11 24H2+ · supported AMD GPU"),
+      speedup: gt("AMD catalog acceleration"),
+      caveat: gt(
         "Installed through the Windows ML provider catalog; availability is model and device dependent.",
+      ),
     },
     {
-      name: "OpenVINO",
-      requirement: "Windows 11 24H2+ · supported Intel CPU, GPU, or NPU",
-      speedup: "Intel catalog acceleration",
-      caveat:
+      name: gt("OpenVINO"),
+      requirement: gt("Windows 11 24H2+ · supported Intel CPU, GPU, or NPU"),
+      speedup: gt("Intel catalog acceleration"),
+      caveat: gt(
         "Installed through the Windows ML provider catalog and used only for compatible stages.",
+      ),
     },
     {
-      name: "QNN",
-      requirement: "Windows ARM64 · compatible Snapdragon device",
-      speedup: "Qualcomm NPU/GPU acceleration",
-      caveat:
+      name: gt("QNN"),
+      requirement: gt("Windows ARM64 · compatible Snapdragon device"),
+      speedup: gt("Qualcomm NPU/GPU acceleration"),
+      caveat: gt(
         "Catalog availability and model support determine whether a stage can use the QNN lane.",
+      ),
     },
     {
-      name: "DirectML",
-      requirement: "Windows · any DirectX 12 GPU · 4 GB+ VRAM",
-      speedup: "Broadest Windows GPU coverage",
-      caveat:
+      name: gt("DirectML"),
+      requirement: gt("Windows · any DirectX 12 GPU · 4 GB+ VRAM"),
+      speedup: gt("Broadest Windows GPU coverage"),
+      caveat: gt(
         "Legacy-compatible fallback for Intel, AMD, and NVIDIA hardware; model support varies by stage.",
+      ),
     },
     {
-      name: "CPU fallback",
-      requirement: "Windows, macOS, or Linux · x64 or ARM64",
-      speedup: "Portable baseline",
-      caveat: "Always available. No accelerator is required to complete a project.",
+      name: gt("CPU fallback"),
+      requirement: gt("Windows, macOS, or Linux · x64 or ARM64"),
+      speedup: gt("Portable baseline"),
+      caveat: gt("Always available. No accelerator is required to complete a project."),
     },
   ];
 
@@ -3088,22 +3450,24 @@ function LocalFirst() {
       className="reveal scroll-mt-24 border-b border-border bg-surface"
     >
       <Container className="py-20 sm:py-28">
-        <SectionNumber n="05" label="Local-first, drawn as a map" />
+        <SectionNumber n="05" label={gt("Local-first, drawn as a map")} />
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <h2 className="max-w-2xl font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
-            Your media is yours. Here is the whole map.
-          </h2>
-          <p className="max-w-md text-[15px] leading-relaxed text-muted-foreground">
-            Every stage runs on your machine by default. A cloud provider is something you plug in
-            per stage, never a place your media silently ends up.
-          </p>
+          <T>
+            <h2 className="max-w-2xl font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
+              Your media is yours. Here is the whole map.
+            </h2>
+            <p className="max-w-md text-[15px] leading-relaxed text-muted-foreground">
+              Every stage runs on your machine by default. A cloud provider is something you plug in
+              per stage, never a place your media silently ends up.
+            </p>
+          </T>
         </div>
 
         <div className="mt-14 grid gap-8 lg:grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] lg:gap-12">
           {/* inside the machine */}
           <div className="relative border-2 border-foreground bg-background p-6 sm:p-8">
             <span className="absolute -top-[11px] left-6 bg-background px-2 font-mono text-[10px] uppercase tracking-[0.22em] text-foreground">
-              Your machine
+              <T>Your machine</T>
             </span>
             <div className="flex flex-wrap items-center gap-y-2 font-mono text-[11px]">
               {pipeline.map((s, i) => (
@@ -3120,7 +3484,7 @@ function LocalFirst() {
               ))}
             </div>
             <div className="mt-8 font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-              Stays on this side of the line
+              <T>Stays on this side of the line</T>
             </div>
             <ul className="mt-4 grid gap-x-8 gap-y-4 sm:grid-cols-2">
               {stays.map((s) => (
@@ -3141,7 +3505,7 @@ function LocalFirst() {
           {/* across the boundary */}
           <div className="relative border-2 border-dashed border-border p-6 sm:p-8">
             <span className="absolute -top-[11px] left-6 bg-surface px-2 font-mono text-[10px] uppercase tracking-[0.22em] text-muted-foreground">
-              Across the line · opt-in only
+              <T>Across the line · opt-in only</T>
             </span>
             <ul className="space-y-6">
               {optin.map((o) => (
@@ -3162,19 +3526,23 @@ function LocalFirst() {
           </div>
         </div>
         <p className="mt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-          Fig. 06 &nbsp;·&nbsp; The default data plane. Nothing crosses the dashed line unless you
-          route it there, one stage at a time.
+          <T>
+            Fig. 06 &nbsp;·&nbsp; The default data plane. Nothing crosses the dashed line unless you
+            route it there, one stage at a time.
+          </T>
         </p>
 
         {/* three trims */}
         <div id="requirements" className="mt-16 scroll-mt-24">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h3 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
-              Pick your trim level.
-            </h3>
-            <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-              Tbl. 03 &nbsp;·&nbsp; System requirements
-            </span>
+            <T>
+              <h3 className="font-serif text-3xl leading-tight tracking-tight text-foreground sm:text-4xl">
+                Pick your trim level.
+              </h3>
+              <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                Tbl. 03 &nbsp;·&nbsp; System requirements
+              </span>
+            </T>
           </div>
           <div className="mt-8 grid divide-y divide-border border border-border md:grid-cols-3 md:divide-x md:divide-y-0">
             {tiers.map((t) => (
@@ -3188,7 +3556,7 @@ function LocalFirst() {
                     aria-hidden
                     onClick={replayStamp}
                     className="stamp-in absolute -top-4 right-4 hidden cursor-pointer select-none rotate-[5deg] border-[3px] border-double border-accent bg-background px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.16em] text-accent sm:block"
-                    title="Stamp it again"
+                    title={gt("Stamp it again")}
                   >
                     {t.stamp}
                   </div>
@@ -3220,7 +3588,7 @@ function LocalFirst() {
           </div>
           <div className="mt-6 border border-dashed border-border p-5 sm:p-6">
             <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
-              Other platforms · provisional until those builds ship
+              <T>Other platforms · provisional until those builds ship</T>
             </div>
             <dl className="mt-3 grid gap-x-10 gap-y-3 md:grid-cols-2">
               {otherPlatforms.map(([name, desc]) => (
@@ -3234,8 +3602,10 @@ function LocalFirst() {
             </dl>
           </div>
           <p className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-            No accelerator required; every stage has a CPU fallback. HDD works; it just makes you
-            wait.
+            <T>
+              No accelerator required; every stage has a CPU fallback. HDD works; it just makes you
+              wait.
+            </T>
           </p>
         </div>
 
@@ -3243,22 +3613,26 @@ function LocalFirst() {
         <div className="mt-14 border-t border-border">
           <details id="privacy" className="group scroll-mt-24 border-b border-border">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-mono text-[11px] uppercase tracking-[0.14em] text-foreground transition-colors hover:text-accent [&::-webkit-details-marker]:hidden">
-              <span>Tbl. 02 &nbsp;·&nbsp; What's stored locally, and for how long</span>
-              <span
-                className="text-[16px] leading-none text-accent transition-transform group-open:rotate-45"
-                aria-hidden
-              >
-                +
-              </span>
+              <T>
+                <span>Tbl. 02 &nbsp;·&nbsp; What's stored locally, and for how long</span>
+                <span
+                  className="text-[16px] leading-none text-accent transition-transform group-open:rotate-45"
+                  aria-hidden
+                >
+                  +
+                </span>
+              </T>
             </summary>
             <div className="overflow-x-auto pb-8">
               <table className="w-full min-w-[640px] border-collapse text-left">
                 <thead>
-                  <tr className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                    <th className="border-b border-border py-3 pr-4 font-normal">Data</th>
-                    <th className="border-b border-border py-3 pr-4 font-normal">What it is</th>
-                    <th className="border-b border-border py-3 font-normal">Retention</th>
-                  </tr>
+                  <T>
+                    <tr className="font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+                      <th className="border-b border-border py-3 pr-4 font-normal">Data</th>
+                      <th className="border-b border-border py-3 pr-4 font-normal">What it is</th>
+                      <th className="border-b border-border py-3 font-normal">Retention</th>
+                    </tr>
+                  </T>
                 </thead>
                 <tbody>
                   {retention.map((l) => (
@@ -3281,13 +3655,15 @@ function LocalFirst() {
 
           <details className="group border-b border-border">
             <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-mono text-[11px] uppercase tracking-[0.14em] text-foreground transition-colors hover:text-accent [&::-webkit-details-marker]:hidden">
-              <span>Tbl. 04 &nbsp;·&nbsp; Acceleration lanes, in detail</span>
-              <span
-                className="text-[16px] leading-none text-accent transition-transform group-open:rotate-45"
-                aria-hidden
-              >
-                +
-              </span>
+              <T>
+                <span>Tbl. 04 &nbsp;·&nbsp; Acceleration lanes, in detail</span>
+                <span
+                  className="text-[16px] leading-none text-accent transition-transform group-open:rotate-45"
+                  aria-hidden
+                >
+                  +
+                </span>
+              </T>
             </summary>
             <div className="grid gap-px bg-border md:grid-cols-2">
               {accelerators.map((a) => (
@@ -3296,7 +3672,7 @@ function LocalFirst() {
                   <dl className="mt-3 space-y-2">
                     <div>
                       <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-                        Requirement
+                        <T>Requirement</T>
                       </dt>
                       <dd className="mt-0.5 text-[14px] leading-relaxed text-foreground">
                         {a.requirement}
@@ -3304,7 +3680,7 @@ function LocalFirst() {
                     </div>
                     <div>
                       <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-                        Speedup
+                        <T>Speedup</T>
                       </dt>
                       <dd className="mt-0.5 text-[14px] leading-relaxed text-foreground">
                         {a.speedup}
@@ -3312,7 +3688,7 @@ function LocalFirst() {
                     </div>
                     <div>
                       <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-muted-foreground">
-                        Caveat
+                        <T>Caveat</T>
                       </dt>
                       <dd className="mt-0.5 text-[14px] leading-relaxed text-muted-foreground">
                         {a.caveat}
