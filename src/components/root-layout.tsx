@@ -9,6 +9,7 @@ import {
   Scripts,
   type ErrorComponentProps,
 } from "@tanstack/react-router";
+import { T, useGT } from "gt-react";
 import { GTProvider } from "gt-tanstack-start";
 import { useEffect, type ReactNode } from "react";
 
@@ -62,16 +63,18 @@ export function NotFoundComponent() {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-7xl font-bold text-foreground">404</h1>
-        <h2 className="mt-4 text-xl font-semibold text-foreground">Page not found</h2>
+        <h2 className="mt-4 text-xl font-semibold text-foreground">
+          <T>Page not found</T>
+        </h2>
         <p className="mt-2 text-sm text-muted-foreground">
-          The page you're looking for doesn't exist or has been moved.
+          <T>The page you're looking for doesn't exist or has been moved.</T>
         </p>
         <div className="mt-6">
           <Link
             to="/"
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Go home
+            <T>Go home</T>
           </Link>
         </div>
       </div>
@@ -93,10 +96,10 @@ export function ErrorComponent({ error, reset }: ErrorComponentProps) {
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
       <div className="max-w-md text-center">
         <h1 className="text-xl font-semibold tracking-tight text-foreground">
-          This page didn't load
+          <T>This page didn't load</T>
         </h1>
         <p className="mt-2 text-sm text-muted-foreground">
-          Something went wrong on our end. You can try refreshing or head back home.
+          <T>Something went wrong on our end. You can try refreshing or head back home.</T>
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
           <button
@@ -106,13 +109,13 @@ export function ErrorComponent({ error, reset }: ErrorComponentProps) {
             }}
             className="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-primary/90"
           >
-            Try again
+            <T>Try again</T>
           </button>
           <a
             href="/"
             className="inline-flex items-center justify-center rounded-md border border-input bg-background px-4 py-2 text-sm font-medium text-foreground transition-colors hover:bg-accent"
           >
-            Go home
+            <T>Go home</T>
           </a>
         </div>
       </div>
@@ -121,8 +124,10 @@ export function ErrorComponent({ error, reset }: ErrorComponentProps) {
 }
 
 function BootSplash() {
+  const gt = useGT();
+
   return (
-    <div id="td-boot" role="status" aria-label="Trackdub is loading">
+    <div id="td-boot" role="status" aria-label={gt("Trackdub is loading")}>
       <img src="/favicon.png" alt="" width={44} height={44} />
       <div className="td-word">
         Trackdub<em>.</em>
@@ -130,14 +135,18 @@ function BootSplash() {
       <div className="td-bar" aria-hidden="true">
         <i />
       </div>
-      <div className="td-status td-status-loading">Loading the workstation</div>
+      <div className="td-status td-status-loading">
+        <T>Loading the workstation</T>
+      </div>
       <div className="td-retry">
         <p>
-          This is taking longer than usual. The site may be restarting — try reloading, and it
-          should be ready in a moment.
+          <T>
+            This is taking longer than usual. The site may be restarting — try reloading, and it
+            should be ready in a moment.
+          </T>
         </p>
         <button id="td-boot-reload" type="button">
-          Reload page
+          <T>Reload page</T>
         </button>
       </div>
     </div>
