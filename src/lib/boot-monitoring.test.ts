@@ -7,10 +7,16 @@ function harness(storage = new Map<string, string>(), fail = false) {
   const calls: Record<string, unknown>[] = [];
   const listeners: Record<string, (event?: unknown) => void> = {};
   const timers: Array<{ fn: () => void; ms: number }> = [];
-  const window: Record<string, any> = {
+  const window: {
+    addEventListener: (type: string, fn: () => void) => void;
+    __tdBootReady: () => void;
+    __tdRecordReliability: (eventType: string, failureKind?: string) => void;
+  } = {
     addEventListener: (type: string, fn: () => void) => {
       listeners[type] = fn;
     },
+    __tdBootReady: () => {},
+    __tdRecordReliability: () => {},
   };
   let counter = 0;
   const context = {

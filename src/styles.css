@@ -1,6 +1,6 @@
 @import "tailwindcss" source(none);
-@source "../src";
 @import "tw-animate-css";
+@source "../src";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -838,6 +838,10 @@ section#architecture,
 section#pricing,
 section#faq {
   isolation: isolate;
+  /* A dedicated pseudo on a nested wrapper isn't available — use box-shadow
+     trick to tint the top hairline of every themed chapter with its accent. */
+  box-shadow: inset 0 1px 0 0 color-mix(in oklch, var(--accent) 35%, transparent);
+  border-color: color-mix(in oklch, var(--foreground) 20%, transparent) !important;
 }
 
 /* Diagonal chapter seam — a thin serif italic mark + hairline that rides
@@ -864,23 +868,6 @@ section#faq::after {
 .chapter-burgundy::before,
 .chapter-rust::before {
   /* reserved: tick already uses ::before */
-}
-
-/* A dedicated pseudo on a nested wrapper isn't available — use box-shadow
-   trick to tint the top hairline of every themed chapter with its accent. */
-section#top,
-section#pipeline,
-section#walkthrough,
-section#resume,
-section#control,
-section#performance,
-section#architecture,
-#privacy,
-#requirements,
-section#pricing,
-section#faq {
-  box-shadow: inset 0 1px 0 0 color-mix(in oklch, var(--accent) 35%, transparent);
-  border-color: color-mix(in oklch, var(--foreground) 20%, transparent) !important;
 }
 
 /* Selection color adapts to the current chapter accent */

@@ -166,14 +166,14 @@ try {
     # WebException / HttpResponseException surfaces the HTTP status code
     $statusCodeNum = $null
     if ($_.Exception.Response) {
-        try { $statusCodeNum = [int]$_.Exception.Response.StatusCode } catch { }
+        try { $statusCodeNum = [int]$_.Exception.Response.StatusCode } catch { Write-Verbose "Unable to read status code from Response: $_" }
     }
     if ($null -eq $statusCodeNum) {
         # PowerShell sometimes surfaces response via InnerException
         try {
             $inner = $_.Exception.InnerException
             if ($inner -and $inner.Response) { $statusCodeNum = [int]$inner.Response.StatusCode }
-        } catch { }
+        } catch { Write-Verbose "Unable to read status code from InnerException: $_" }
     }
     $probeCode = if ($statusCodeNum) { $statusCodeNum } else { 'ERROR' }
     # Try to read the response body from the exception
