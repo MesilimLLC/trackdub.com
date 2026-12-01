@@ -51,6 +51,7 @@
   "1584b0c446fbcc0e": "SQLite-status en manifesten, in een map die je zelf beheert.",
   "166661f94b300f5b": "Voltooid",
   "1674f14493cf7bc1": "Importeren",
+  "16fe64c5bf428e81": "Trackdub wordt geladen",
   "1756a7226ae6678d": "Andere platforms · voorlopige vereisten totdat die versies beschikbaar zijn",
   "17b186b90b83e27a": "Het werkstation",
   "19f3a5477f99b4ad": "Trackdub op GitHub",
@@ -183,6 +184,7 @@
   "39cd68e1989a9831": "Muziek",
   "3ae00309ad6dc21c": "Open modelmanifest",
   "3ae66c47b75ec1bf": "Manifest",
+  "3b23c25dd8478683": "Er is aan onze kant iets misgegaan. Je kunt de pagina vernieuwen of teruggaan naar de startpagina.",
   "3b28878accf137fb": "Bedrijf",
   "3b33014636983282": "Je projecten, bronmedia en gegenereerde uitvoer staan in mappen die je zelf hebt gekozen. Ze blijven daar dus staan totdat je ze verwijdert. De map met appgegevens (modelcache, voorkeuren en logbestanden) kun je tijdens het verwijderen van de app wissen, of handmatig via %LOCALAPPDATA%\\Trackdub.",
   "3ba5a300a6a271ce": "Alleen voor het betreffende project. Worden nooit gebruikt om een gedeeld model te trainen.",
@@ -398,6 +400,7 @@
   "67262047483e8e87": "sprekerclustering",
   "67b29e3aace8a557": "Trackdub vermeldt elk meegeleverd model in een manifest: bron, controlesom, licentiecategorie. Hier passen we hetzelfde principe toe op het product zelf: alles wat je krijgt, stuk voor stuk opgesomd.",
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · ondersteunde Intel-CPU, -GPU of -NPU",
+  "6825c3e780614781": "De pagina die je zoekt, bestaat niet of is verplaatst.",
   "68c537cb4a6497af": "Wordt geïnstalleerd via de Windows ML-providercatalogus en alleen gebruikt voor compatibele stappen.",
   "69fc026b1720d5c2": "E-mailadres opslaan mislukt",
   "6a48fd0a37e725a1": "Juridisch",
@@ -614,6 +617,7 @@
     }
   ],
   "7ff7a969724b475b": "Transcripten & vertalingen",
+  "80cc0620efcaa841": "Werkstation wordt geladen",
   "81167a8df84034bb": {
     "c": [
       {
@@ -780,12 +784,14 @@
   "a549e57a361efcfd": "Mixen",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Het snelst op ondersteunde hardware",
+  "a76e3ae104cb075e": "Naar de startpagina",
   "a98bc616cbb633ad": "Afb. 06  ·  De standaardgegevensstromen. Niets passeert de stippellijn, tenzij je daar per stap expliciet voor kiest.",
   "a9e01b356234a1aa": "Lijn uit, pas ducking toe onder muziek en mux het eindbestand.",
   "aa0f9aa9f2d322af": "Worden nooit geüpload. Decodering, analyse en export gebeuren lokaal.",
   "aa458fa097023a4e": "Bewerkbare scriptdocumenten, woordenlijsten en sprekerkoppelingen.",
   "aa6aa0776d2eb78f": "Opgeslagen in de uitvoermap van je project. Jij bent eigenaar en houdt de controle.",
   "aa78882e870cf9b2": "Blijft aan deze kant van de lijn",
+  "ab1bcbb3e6db2d7e": "Dit duurt langer dan normaal. Mogelijk wordt de site opnieuw opgestart. Probeer de pagina opnieuw te laden. De site zou zo weer beschikbaar moeten zijn.",
   "ab8d96b4c819d710": "Heb ik een GPU nodig?",
   "abbc11b9a760ec1f": "NVMe SSD · 100 GB vrij",
   "ac59b9f0267c0eb3": "Modelcache",
@@ -818,6 +824,7 @@
   "bcc9a4b1c42d2680": "Start",
   "bdc029076778ded6": "Snelste ondersteunde niveau",
   "bdc544fff8b0161e": "Besturingssysteem",
+  "be1da3273ffdb5bd": "Opnieuw proberen",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -841,6 +848,7 @@
   "c98f874c1ffe70ad": "Media-analyse",
   "c9a29a4982e8f839": "Ja. De CLI is inbegrepen bij elke versie, ook Free. Dezelfde pipeline die de app uitvoert, kun je via scripts aansturen voor batchlokalisatie, CI of een REST-worker op je eigen infrastructuur via de SDK.",
   "ca080a1d56d4716a": "Korte audiofragmenten van sprekers voor stemklonen.",
+  "cac3c75ae7f88025": "Deze pagina kon niet worden geladen",
   "ce083b4711793d10": "Windows of Linux · NVIDIA RTX 30 / 40 / 50-serie",
   "cec3c8e41a4ec977": "Aan de andere kant · alleen als je daarvoor kiest",
   "cf10d7f3d4f07e94": "Analyseer media. Detecteer scènes, stilte en spraak.",
@@ -903,6 +911,7 @@
   "dbfe36d2b6baf944": "Trackdub groepeert stemmen, waarna je ze een naam kunt geven, samenvoegen of opsplitsen. Elke spreker krijgt een kort referentiefragment waarop de spraakgeneratie wordt afgestemd: één kloon per persoon, niet één stem voor de hele video.",
   "dc5d1e290a042f6d": "Wordt geselecteerd als het model en de RTX-runtime compatibel zijn",
   "dcd404de1af2eff3": "Kan de hele pipeline offline draaien?",
+  "dd2308e4e235db4b": "Pagina opnieuw laden",
   "dd2f9d599b88a0e8": "Draait lokaal",
   "dd3f019dd4a099fb": "Vragen",
   "dea5973142beab92": "Elke 64-bits x64- of ARM64-processor",
@@ -951,6 +960,7 @@
   "f02b226d6de5f1f0": "Een helder, inzichtelijk traject van bronmedia tot eindmix. Niets blijft verborgen.",
   "f043b2c5d1f95e56": "bewerkbare transcriptie",
   "f07aff8d64b7e77b": "De compatibiliteit van het model bepaalt of een stap op CoreML blijft draaien of de CPU als terugvaloptie gebruikt.",
+  "f08afb1daf7281d0": "Pagina niet gevonden",
   "f2cfd211a6a09388": "Selecteer een bestand of map in Trackdub. De app leest de container, extraheert audio en detecteert shotovergangen en spraakactiviteit. Zo legt Trackdub de basis voor alle volgende stappen.",
   "f2e393e1419f8c99": "Documentatie",
   "f310f1406a3ff9ff": [
