@@ -21,5 +21,6 @@
     "gt": {
       "output": "src/_gt/[locale].json"
     }
-  }
+  },
+  "_versionId": "c430fce39f133c6cf5d23af35ddb1dc9b9f4a10f40c5375eeafde8db99b043a8"
 }

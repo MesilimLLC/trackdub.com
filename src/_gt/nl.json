@@ -1,1 +1,995 @@
-{}
+{
+  "02a0af296b97b348": "DirectML · RTX 4070",
+  "03478bc79a30868f": "Ongeldige aanvraaginhoud",
+  "035791190575fb1a": "Trackdub · Een desktopwerkstation voor videonasynchronisatie",
+  "036ef9a9f29ee090": "Trackdub · manifest van meegeleverde modellen",
+  "0388bc8d98cdeb5e": "Kan ik Trackdub commercieel gebruiken?",
+  "03fe0c89cefa1f5a": "−16 LUFS",
+  "04a630e476a886ce": "REST API",
+  "04cfd026df901620": "Ingesproken",
+  "05bb03bf4194da4c": "Elke stap in detail",
+  "0630509589f2bdd4": [
+    "V.",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
+  "06815ef224aabd5b": "Versnelling",
+  "07c6be9ddc56c453": "Geen hardwareversneller nodig; elke stap heeft een CPU-terugvaloptie. Een HDD werkt ook, maar dan moet je langer wachten.",
+  "086a65b9b3596a35": "Stemgeneratie per spreker",
+  "09dddf11b89ce71e": "Stemreferenties",
+  "0b5795833e7da810": "Open-core-engine",
+  "0b91bed6338818a6": "Standaard lokaal",
+  "0c1c3c83a17f1148": "Premium",
+  "0c56aa61e7ca3a68": "Controle",
+  "0c66f54d3cffeb14": "Linux",
+  "0cd3476c06331ef6": "DirectX 12-hardware van Intel, AMD en NVIDIA",
+  "0d625e6e7ccc313e": "Op compositieniveau",
+  "0e18f47c45645012": "stereo · 48 kHz",
+  "0ead20274a6633e9": "Trackdub-desktopwerkstation voor nasynchronisatie met bediening voor de pipeline, videovoorbeeld, vertaalde segmenten en afspeelbediening per regel",
+  "0ee5559259e06420": "Snelheidswinst",
+  "0f65c6c33bbb4377": "GPU uit de RTX 3060 / 4060-klasse of elke DirectX 12-GPU via DirectML",
+  "0f7587526bb0e446": "Bewerkbaar script",
+  "0fc2c1fe48622868": "Deterministische uitvoeringen",
+  "0fccc01f6acc686c": "Optionele lipsynchronisatie op basis van visemen voor sprekers in beeld. Standaard uitgeschakeld; beschikbaarheid hangt af van de licentiecategorie.",
+  "10797c9ae3222fa5": [
+    "Trackdub · ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
+  "10a78778a2b57a35": "Kan ik een cloudaanbieder voor slechts één stap gebruiken?",
+  "11f88dca90d5d6ef": "macOS · Apple Silicon",
+  "129d601c223507ec": "GPU",
+  "138187b0c8c87947": "Probeer het",
+  "13953526294baee8": "jij@studio.com",
+  "14893d6571215ded": "Lipsynchronisatie",
+  "1584b0c446fbcc0e": "SQLite-status en manifesten, in een map die je zelf beheert.",
+  "166661f94b300f5b": "Voltooid",
+  "1674f14493cf7bc1": "Importeren",
+  "1756a7226ae6678d": "Andere platforms · voorlopige vereisten totdat die versies beschikbaar zijn",
+  "17b186b90b83e27a": "Het werkstation",
+  "19f3a5477f99b4ad": "Trackdub op GitHub",
+  "1a55f3b76f962dfd": "42 gedetecteerd",
+  "1b077b1769298ec1": "Platformonafhankelijk",
+  "1b6c43e9112698e7": "Traag is prima. Vastlopen niet.",
+  "1c6148aaad5fbca6": "Windows ARM64 · Snapdragon",
+  "1c907336af688713": "Naam wijzigen · Samenvoegen",
+  "1e32d319fb9a53a3": [
+    "Overweeg je Trackdub voor een programma, fonds of samenwerking? ",
+    {
+      "c": "press@trackdub.com",
+      "i": 1,
+      "t": "a"
+    },
+    " · we ontwikkelen in alle openheid: ",
+    {
+      "c": "lees het wijzigingenoverzicht",
+      "i": 2,
+      "t": "Link"
+    }
+  ],
+  "1ec48b0dedc19b30": "Nee. Trackdub voert de hele pipeline standaard op je eigen computer uit. Er zijn cloudeindpunten voor teams die ze willen gebruiken, maar die schakel je expliciet in per project en per stap, nooit automatisch.",
+  "2037b1d3607ba011": [
+    "Video's nasynchroniseren in andere talen zonder de controle uit handen te geven",
+    {
+      "c": ".",
+      "i": 1,
+      "t": "span"
+    }
+  ],
+  "20523f06033d5d6a": "Animaties: aan",
+  "208d2425c8163acb": "Handmatig bewerkbaar doelscript, gekoppeld aan tijdcodes.",
+  "21d0ef064eefa159": "Status",
+  "22a7e24957e1c710": "uitlijning op de tijdlijn",
+  "2300f014980eba11": "Anonieme crashrapporten en gebruikstellers.",
+  "239b1d7ba8a69c10": "TensorRT RTX",
+  "255624ca3232b204": "Ja",
+  "2570c2c3175e864e": "MT per regel",
+  "26b4fdd970ea51df": "Ja. Zodra de geselecteerde modellen zijn gedownload, kan elke meegeleverde stap zonder internetverbinding draaien. Gehoste vertaal- of spraakdiensten zijn optioneel en worden per stap ingesteld.",
+  "270517c5563ceb16": "16 GB+",
+  "27797b35185e4dd2": "Wat als de ASR een woord verkeerd herkent?",
+  "28aadb8b0fa9ff77": "Product",
+  "28d81a3b9602d6d5": {
+    "c": {
+      "d": {
+        "b": {
+          "false": {
+            "c": "Controleer hieronder",
+            "i": 3,
+            "t": "C3"
+          },
+          "true": {
+            "c": "Aanmelden voor de lanceringslijst",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "d": {
+      "b": {
+        "loading": {
+          "c": "Toevoegen…",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "295fd6f0c4504c8f": "stemreferentie per spreker",
+  "29dcd99873ec9c92": [
+    {
+      "c": "Golfvorm",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "−14.1 LUFS",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "2a4ef55be53e8064": "Tempo",
+  "2a7772ce43199a72": "Updatecontroles",
+  "2a85b1847d2c7ecd": "Automatisch gegenereerd · tempo 1.00× · pauze 200 ms",
+  "2b78708c991661e1": "−9 dB",
+  "2bc314b37d0e9f74": "Welke besturingssystemen worden ondersteund?",
+  "2c9f15303f6643dd": "Provider",
+  "2cc095d72694d23f": "prosodie per regel",
+  "2d19d0cfa26ba12a": "Exporteren",
+  "2d2966dae08925dd": "Altijd beschikbaar als terugvaloptie per stap. Er is altijd een optie die werkt.",
+  "2da1d208a1f62245": "Elk meegeleverd model, de bijbehorende licentiecategorie en de controlesom staan vermeld in één JSON-bestand.",
+  "2e9d2135995807a9": "Gegevens",
+  "2f00a464f7746ab3": "Drie manieren om ermee te werken. Allemaal local-first.",
+  "2f2260513f555616": "Animaties worden beperkt. Klik om alle animaties in te schakelen.",
+  "2f3067879624ce43": {
+    "c": "Neem contact op →",
+    "i": 1,
+    "t": "TextLink"
+  },
+  "3125988b84a40c72": "Local-first-checklist",
+  "3148fc80764202cb": "OpenVINO",
+  "315aed33dad15199": "Kanttekening",
+  "3188bc3b3c4508bc": "Privacybeleid",
+  "31a622009903ebec": "Doeltekst en een optionele sprekerreferentie voor gehoste TTS.",
+  "3230203820653db1": "Wijzigingslogboek",
+  "32336a76d213bb70": "Alle animaties zijn ingeschakeld. Klik om animaties te beperken.",
+  "327e3727a26f393a": "16 GB · 8 GB is werkbaar als zware stappen via de cloud lopen",
+  "3284dfdbb335b074": "Windows · macOS · Linux",
+  "32fa3022b134b448": "stemklonen per spreker",
+  "34ae4cfd8c3d3b36": "meegeleverd · commercieel",
+  "3538ab50d4a1c657": "Nagesynchroniseerde regels sluiten precies aan op de oorspronkelijke timing. Muziek en SFX uit de bron blijven behouden en worden zachter gezet onder de dialoog. Exporteer een gemuxte video, stems of ondertitels, met een deterministisch resultaat bij hetzelfde projectmanifest.",
+  "353b08f4363dbb2c": "In afwachting",
+  "3693ebb773796fad": "luidheid",
+  "369e037840d439ca": "Stemgeneratie in de cloud",
+  "36e7f8b0252703b4": "Breedste GPU-ondersteuning op Windows",
+  "3725d2153aaf8692": "Handleidingen",
+  "379408adb9909921": "Scrollpositie op de pagina",
+  "3925202bea6c45c6": "AMD-versnelling via de catalogus",
+  "393e8f824873c6dc": "Verificatie mislukt",
+  "396724319b61da4d": "tijdstempels op woordniveau",
+  "39a0afcc4ad0d778": "Standaard lokaal · cloudaanbieders alleen als je ze per stap inschakelt",
+  "39cd68e1989a9831": "Muziek",
+  "3ae00309ad6dc21c": "Open modelmanifest",
+  "3ae66c47b75ec1bf": "Manifest",
+  "3b28878accf137fb": "Bedrijf",
+  "3b33014636983282": "Je projecten, bronmedia en gegenereerde uitvoer staan in mappen die je zelf hebt gekozen. Ze blijven daar dus staan totdat je ze verwijdert. De map met appgegevens (modelcache, voorkeuren en logbestanden) kun je tijdens het verwijderen van de app wissen, of handmatig via %LOCALAPPDATA%\\Trackdub.",
+  "3ba5a300a6a271ce": "Alleen voor het betreffende project. Worden nooit gebruikt om een gedeeld model te trainen.",
+  "3bbcc1b826fef537": "Snel",
+  "3bc8dd7d2340512c": "GPU uit de RTX 4080 / 5080-klasse, TensorRT RTX-pad",
+  "3c7878007372b763": "Hoofdnavigatie",
+  "3d1cb4b814c349c9": "Dat lijkt geen e-mailadres",
+  "3dce758e399d7515": "Nog een stempel erop",
+  "40c853fbe0c42b74": "Optie voor Qualcomm-NPU's en -GPU's op compatibele apparaten",
+  "4108e654e13ef1b3": "Niet gepubliceerd",
+  "41241bc65cc3d32e": "Windows 11 · AMD",
+  "437267056f31a29d": "Spreker 3",
+  "43891478559ffda6": [
+    {
+      "c": [
+        "Wees als eerste op de hoogte ",
+        {
+          "c": "→",
+          "i": 2,
+          "t": "span"
+        }
+      ],
+      "i": 1,
+      "t": "InkButton"
+    },
+    {
+      "c": [
+        "Ontdek de workflow ",
+        {
+          "c": "→",
+          "i": 4,
+          "t": "span"
+        }
+      ],
+      "i": 3,
+      "t": "InkButton"
+    }
+  ],
+  "43897021ad882c96": "MIGraphX",
+  "445831c2ec54fe3d": "Moderne x64-processor met 8 kernen of ARM64-processor uit de Snapdragon X-klasse",
+  "447e2b7e40d66a6d": "spreekbeurten voorbereid op sprekerdiarisatie",
+  "44a3e68a9641b4e2": "CUDA",
+  "451bb96ccd44f765": "Pers",
+  "45359caf253a59ff": "Werkt op de hardware die je al hebt.",
+  "45a57bd6318573e9": "Blijven op je schijf. Worden nooit gebruikt om een gedeeld model te trainen.",
+  "46b3ecaee4e561b9": "Windows, macOS of Linux · x64 of ARM64",
+  "48920a14ef7ae776": "Aanmelden voor de lijst mislukt. Probeer het zo opnieuw.",
+  "48b66c2610828825": "Bij het opstarten · kan worden uitgeschakeld",
+  "4969e01042a603e2": "Animaties: uit",
+  "498543715c27b2c2": [
+    "Vroege preview · ",
+    {
+      "c": "We ontwikkelen in alle openheid →",
+      "i": 1,
+      "t": "a"
+    }
+  ],
+  "4a593cc41479ad0c": "Uitgeschakeld bij installatie",
+  "4aa50bc3c75c52ef": "Corrigeer het in de transcriptie. De vertaling van die regel wordt ongeldig en de spraak voor die regel wordt in de wachtrij gezet om opnieuw te worden gegenereerd. Verder wordt niets opnieuw verwerkt. Elke stap legt vast welke invoer nodig is, dus wijzigingen werken precies zo ver door als nodig is.",
+  "4add1139ae8ec5c1": "Contact",
+  "4c0c074b0a21a709": "Projectbestanden",
+  "4c2819f3004da667": "Configuratie 03 · Het studiowerkstation",
+  "4c3a269e8980d30f": "Alle platformen",
+  "4c7d82e327f6e49a": [
+    {
+      "c": "Tab. 02  ·  Wat lokaal wordt opgeslagen en hoelang",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "+",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "4cdba01e7f12659d": "Ja, in Dubbing Studio",
+  "4cddb113864c72e0": [
+    "Wil je weten hoe AI-nasynchronisatie stap voor stap werkt? Lees de ",
+    {
+      "c": "gids voor AI-nasynchronisatie",
+      "i": 1,
+      "t": "Link"
+    },
+    ". Alles over gegevensverwerking vind je in het ",
+    {
+      "c": "privacybeleid",
+      "i": 2,
+      "t": "Link"
+    },
+    "."
+  ],
+  "4cf18c29e3312244": "Na bewerking van tekst + prosodie",
+  "4d487f2802c108e8": "Trackdub vergeleken met de gebruikelijke manieren van nasynchroniseren.",
+  "4dc294516110b2e5": "Wordt geïnstalleerd via de Windows ML-providercatalogus; de beschikbaarheid hangt af van het model en het apparaat.",
+  "4e3d435e7527af7e": "Windows · elke DirectX 12-GPU · 4 GB+ VRAM",
+  "4ec1d9a36249339a": "Dezelfde pipeline die de app gebruikt, is via scripts aan te sturen voor batchverwerking, CI of on-premisesautomatisering.",
+  "50432d6e58445081": "Open manifest",
+  "50a08c6237d2e48f": "Gegenereerde audio",
+  "50a58212955a60e0": "handmatig samenvoegen / splitsen",
+  "50fa11060f20e18d": "Windows 11 24H2+ · ondersteunde AMD-GPU",
+  "510a4af3e34cb659": "Nauwkeurig getimed brontranscript met spreekbeurten.",
+  "5156a11ec0daa5ea": "Elk meegeleverd model staat in het modelmanifest, met bron, controlesom en licentiecategorie voor commercieel gebruik. Modellen met onbekende licenties of licenties die alleen onderzoek toestaan, gelden niet als veilige standaardmodellen om mee te leveren.",
+  "517bf0e864bad7d7": "Een desktopwerkstation voor het nasynchroniseren van video's. Local-first. Bij elke stap bewerkbaar.",
+  "5197d57d1ffb829e": "Beveiligingscontrole opnieuw proberen",
+  "51aa36f9ad2a3e24": "Opnieuw genereren per regel",
+  "52034386af0a797b": "Stem",
+  "547abd8510b16bb8": "Originele video/audio, proxybestanden en geëxtraheerde stems.",
+  "54879ca6890a9be8": "Modelmanifest",
+  "555d5c129ec890df": [
+    {
+      "c": "Regel 42 · Anna",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "duur 3.14 s / doelduur 3.20 s",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "5692b3d251f7d53a": "Stap",
+  "57e1641e95b5e917": "Genereer één gesproken regel, één spreker of één stap opnieuw. Je hoeft nooit het hele project over te doen voor een kleine correctie.",
+  "57ec1d3c4e44ffcb": "scènes",
+  "58b9d79f2aaf054d": "Sluit de app geforceerd af tijdens de uitvoering. Open het project opnieuw. Ga verder vanaf de laatst voltooide stap.",
+  "5ad6ef4b7b4fda44": {
+    "c": [
+      {
+        "i": 2,
+        "t": "th"
+      },
+      {
+        "c": "Trackdub",
+        "i": 3,
+        "t": "th"
+      },
+      {
+        "c": "Descript",
+        "i": 4,
+        "t": "th"
+      },
+      {
+        "c": "ElevenLabs Dubbing",
+        "i": 5,
+        "t": "th"
+      },
+      {
+        "c": "Zelfbouw (Whisper + TTS + DAW)",
+        "i": 6,
+        "t": "th"
+      }
+    ],
+    "i": 1,
+    "t": "tr"
+  },
+  "5b9f5dcbe979994e": [
+    "Afb. ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " · Weergave: ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
+      "v": "v"
+    }
+  ],
+  "5c36c8ddca31e3ef": "Interesse in Trackdub? Meld je aan voor de lanceringslijst en hoor als eerste wanneer downloads, releaseopmerkingen en uitnodigingen voor de preview beschikbaar zijn.",
+  "5c51a6d3fd1b9942": "Met stemklonen per spreker wordt elke regel met de beoogde duur gegenereerd. Je kunt de prosodie aanpassen (tempo, nadruk, pauzes) en elke regel afzonderlijk opnieuw genereren zonder de rest over te doen.",
+  "5c86c5aa18fd9ded": "Altijd CPU als terugvaloptie",
+  "5cf58c81cc989ecb": "Synchroniseer dit na in het Spaans. Behoud de oorspronkelijke muziek. Genereer regel 42 opnieuw met een tragere prosodie. Lever het vóór de lunch op.",
+  "5dde67a3df456d8a": "mp4 / h264 / aac",
+  "5f56c5e0a555440f": "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU",
+  "5f62877b100726c0": "10 GB voor app + meegeleverde modellen",
+  "5fb141a999fb5a80": "Trackdub richt zich op Windows, macOS en Linux, met hetzelfde projectformaat. Welke versnellingsproviders beschikbaar zijn, hangt af van het besturingssysteem en de hardware. Uitvoering op de CPU blijft de hardwareonafhankelijke terugvaloptie.",
+  "5fb46803afbc9054": "Menu in-/uitklappen",
+  "609ff1db0952fb56": "shot- en stiltedetectie",
+  "615f4451219cc1b4": "TTS-uitvoer per regel, mixstems en geëxporteerde eindbestanden.",
+  "624b4ceabacc62fe": "Hervatbare taken",
+  "625579c61498276e": "Anna (EN)",
+  "62570d4bfe4ab517": "Handmatig",
+  "6265f7fb9f446de3": "Wordt mijn video ergens geüpload?",
+  "639a6f6bbf83d5b7": [
+    {
+      "c": {
+        "i": 2,
+        "t": "img"
+      },
+      "i": 1,
+      "t": "figure"
+    },
+    {
+      "c": "Afb. 02 · De echte desktopinterface, in een vroege versie. Nog niet uitgebracht; vormgeving en teksten zijn nog in ontwikkeling.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "642459faa47a5674": "RAM",
+  "6487c80ab6bb1372": "Stemklonen per spreker",
+  "65964946aced5181": "CPU",
+  "65dc536dc401c7bb": "Ontwikkelaars",
+  "664bbd27d3635e35": "Worden nooit geüpload. Je kiest de map en kunt die op elk moment leegmaken.",
+  "665cbb7042a42206": "Vertalen",
+  "66769786996a90cd": "DirectML",
+  "6686cba3be3db999": "Achtergrondmuziek",
+  "66bd3142519d2858": "Vertaling in de cloud",
+  "66d40eb84aa4527e": {
+    "c": "Alle prijzen, licentievoorwaarden en veelgestelde vragen →",
+    "i": 1,
+    "t": "Link"
+  },
+  "67262047483e8e87": "sprekerclustering",
+  "67b29e3aace8a557": "Trackdub vermeldt elk meegeleverd model in een manifest: bron, controlesom, licentiecategorie. Hier passen we hetzelfde principe toe op het product zelf: alles wat je krijgt, stuk voor stuk opgesomd.",
+  "67eb3177fbcb4ae5": "Windows 11 24H2+ · ondersteunde Intel-CPU, -GPU of -NPU",
+  "68c537cb4a6497af": "Wordt geïnstalleerd via de Windows ML-providercatalogus en alleen gebruikt voor compatibele stappen.",
+  "69fc026b1720d5c2": "E-mailadres opslaan mislukt",
+  "6a48fd0a37e725a1": "Juridisch",
+  "6a99520c3c666d84": "Bewerkbare transcriptie",
+  "6b6a99f6ee7ce3e1": {
+    "c": "Voltooi de beveiligingscontrole om de aanmeldknop te activeren.",
+    "d": {
+      "b": {
+        "error": {
+          "c": "De beveiligingscontrole vereist je aandacht. Probeer het hieronder opnieuw.",
+          "i": 2,
+          "t": "C2"
+        },
+        "ready": {
+          "c": "Beveiligingscontrole voltooid. Je kunt je nu aanmelden voor de lijst.",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "6bb8b9e57f7eedef": [
+    {
+      "c": "Modellen vastgelegd in bundled-models.manifest.json · bron · controlesom · licentiecategorie",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "Modellen die alleen voor onderzoek zijn toegestaan, worden nooit standaard meegeleverd",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "6c0ce492a92cce23": [
+    {
+      "d": {
+        "alt": ""
+      },
+      "i": 1,
+      "t": "img"
+    },
+    {
+      "c": [
+        "Trackdub",
+        {
+          "c": ".",
+          "i": 3,
+          "t": "span"
+        }
+      ],
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "6c2470fb8ab6b4f1": "alleen regel 42 opnieuw genereren",
+  "6c5271ae5e29f51f": "Spreker",
+  "6d33776c58a4c00a": "Gegenereerde audio & stems",
+  "6da33029d1b611bb": "Vóór bewerking",
+  "6da8d6ef23a2481a": "audio",
+  "6db7375fa74b859e": "Hoe werkt stemklonen?",
+  "6ef6aba8e4387a76": [
+    {
+      "c": {
+        "i": 2,
+        "t": "img"
+      },
+      "i": 1,
+      "t": "a"
+    },
+    {
+      "c": "© 2025 NVIDIA, het NVIDIA-logo, CUDA, RTX en TensorRT zijn handelsmerken en/of geregistreerde handelsmerken van NVIDIA Corporation in de VS en andere landen.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "6fdb420b12741a5a": "Sprekers onderscheiden",
+  "7043712b4d73b545": [
+    "Items: ",
+    {
+      "i": 1,
+      "k": "_gt_n_1",
+      "v": "n"
+    },
+    " · Revisie: vroege preview"
+  ],
+  "708cba1d12325958": "Gedownloade ONNX-modellen en gecompileerde enginecaches.",
+  "70cd10ee2e0047bf": "luidheidsreferentie (LUFS)",
+  "73e2485222d94b65": "Brontekst van de regels die je naar een gehoste aanbieder stuurt.",
+  "73e770f60f061d36": "Vereist een compatibel model, een geschikt stuurprogramma en een geïnstalleerde providerbundel. Bij de eerste uitvoering kan een enginecache worden gecompileerd.",
+  "74022c028692b769": "Ubuntu 22.04+ / Debian 12+ of een gelijkwaardige glibc-distributie, x64 of arm64. NVIDIA CUDA voor versnelling; anders de CPU.",
+  "7416b7e8a119ac3c": [
+    {
+      "c": "© 2026 Trackdub",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": [
+        {
+          "i": 3,
+          "t": "Github"
+        },
+        " GitHub"
+      ],
+      "i": 2,
+      "t": "a"
+    }
+  ],
+  "755d296440d29392": "Transcriberen",
+  "75baf3aad054b5fe": [
+    "Brontranscript · ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
+  "75f6cd8e71f906ba": "Het manifest",
+  "768fde7e1fd1f925": [
+    {
+      "c": "Kies je configuratie.",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Tab. 03  ·  Systeemvereisten",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "77d5b06bb2fc5c6d": "Prijzen",
+  "785c1e9e69cf0d68": "Geen account nodig",
+  "78a7e3f8b9b9b14c": "CLI + SDK",
+  "7982b3041b9ae1d0": "Duur",
+  "7a22786e4bde489b": "Opgeslagen als lokale bestanden. Geen cloudsynchronisatie tenzij je die zelf instelt.",
+  "7b95a2eafcb34537": [
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 3,
+              "t": "span"
+            },
+            {
+              "i": 4,
+              "t": "span"
+            },
+            {
+              "i": 5,
+              "t": "span"
+            }
+          ],
+          "i": 2,
+          "t": "span"
+        },
+        {
+          "c": "Project Kyoto Doc",
+          "i": 6,
+          "t": "span"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "ja → en · 24 fps",
+          "i": 8,
+          "t": "span"
+        },
+        {
+          "c": "Automatisch opgeslagen 10:42:11 ●",
+          "i": 9,
+          "t": "span"
+        }
+      ],
+      "i": 7,
+      "t": "div"
+    }
+  ],
+  "7c102ef7ac17682b": "Lanceringslijst",
+  "7d37d13ae87e059f": "SDK",
+  "7e59370f73695a66": "VRAM",
+  "7e5d32a73a2011b3": [
+    {
+      "c": "Tab. 04  ·  Versnellingsopties in detail",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "+",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "7f3add9ecb2a821e": "De functies van Descript en ElevenLabs Dubbing zijn gebaseerd op de openbare documentatie van beide leveranciers, gecontroleerd in juli 2026. Functies veranderen; controleer het actuele aanbod voordat je beslist.",
+  "7f7a17a1d7f0ef76": "Bewaard in de projectmap die je kiest. Verwijderd wanneer je het project verwijdert.",
+  "7fbb2cefc22d488b": "Server onjuist geconfigureerd",
+  "7fdd0fd1819e0639": [
+    {
+      "c": "Je media blijven van jou. Zo lopen alle gegevensstromen.",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Elke stap wordt standaard op je eigen computer uitgevoerd. Een cloudaanbieder schakel je per stap in; je media komen er nooit ongemerkt terecht.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "7ff7a969724b475b": "Transcripten & vertalingen",
+  "81167a8df84034bb": {
+    "c": [
+      {
+        "c": "Gegevens",
+        "i": 2,
+        "t": "th"
+      },
+      {
+        "c": "Beschrijving",
+        "i": 3,
+        "t": "th"
+      },
+      {
+        "c": "Bewaartermijn",
+        "i": 4,
+        "t": "th"
+      }
+    ],
+    "i": 1,
+    "t": "tr"
+  },
+  "81d7078b069c5f54": "media-analyse met ffprobe",
+  "821fa43e26e238fe": "Windows, macOS, Linux. Hetzelfde projectformaat. Hetzelfde resultaat.",
+  "829051bc7b0a2e20": "Nee. Uitvoering op de CPU is de hardwareonafhankelijke basis. Compatibele hardware kan per stap TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO of QNN gebruiken, met een automatische terugvaloptie wanneer een provider of modelcombinatie niet beschikbaar is.",
+  "82f70a50364b9d1d": "Tijdlijn",
+  "83a636fd4edd2f70": "220 ms",
+  "8466b4072e134859": "Pipeline",
+  "85962fdfb2bb766d": "Brede ondersteuning",
+  "861a366527caee7f": "Een werkstation, niet zomaar een schil rond een model.",
+  "863236a311da83e5": "Wat gebeurt er met mijn gegevens als ik de app verwijder?",
+  "8632e1f71130db0b": "De domein-, applicatie- en inferentiecomponenten, SDK en CLI worden uitgebracht onder Apache 2.0. De desktopapp en licentielaag hebben inzichtelijke broncode.",
+  "8675abcc6bfb6c9c": "Wijs sprekers toe. Koppel aan elke spreker een stemreferentie.",
+  "86c0c64ab3d35ba2": "API, wachtlijst voor bedrijven",
+  "8780d6603f08b2d9": "De beschikbaarheid in de catalogus en de modelondersteuning bepalen of een stap het QNN-pad kan gebruiken.",
+  "87f08d8053749cc9": "Verificatie verlopen. Voer de controle opnieuw uit.",
+  "8855be12fc2f4d69": "Aanmelden voor de lanceringslijst",
+  "887be83f180b104e": "CLI",
+  "8abe68bc0e59790c": "−14.1 LUFS",
+  "8b2da7524e9c8d04": "Ja, handmatige koppeling spreker→stem",
+  "8c16445932c3c091": "container",
+  "8d8d909099f728ec": "64 GB",
+  "8f34db7ec1fb1ab8": "SSD · 50 GB vrij voor modelcache + enginecache",
+  "911c28b61c54fc49": "Kijk bij elke stap onder de motorkap.",
+  "913a5f5bc3ad1d5a": "Lees meer →",
+  "922a35c6dca4ebd6": "Windows 11 · Intel",
+  "92d8a3e3d6941100": "macOS 14 Sonoma of nieuwer. Apple Silicon aanbevolen; het CoreML-pad gebruikt de Neural Engine; Intel-Macs gebruiken het CPU-pad.",
+  "935a20793a00dc73": "Opnieuw gegenereerd · tempo 0.94× · pauze 320 ms · alleen deze regel",
+  "939029f6aac24ecf": "Veelgestelde vragen",
+  "93de8902b7a3be7f": "Kan ik kiezen welke versneller Trackdub gebruikt?",
+  "93f3113f477f8d8a": {
+    "d": {
+      "b": {
+        "one": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " beurt · 4.2s referentie"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "other": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " beurten · 4.2s referentie"
+          ],
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "p"
+    },
+    "i": 1,
+    "t": "Plural"
+  },
+  "94dd445417b89798": "Snel NVIDIA-pad voor algemeen gebruik",
+  "9573917d101ff42d": "ducking van muziek / SFX",
+  "9619b582cd03e49b": "Local-first",
+  "97163091024e0bde": "Luidheid",
+  "9735baecc99c74b8": "mp4 + stems",
+  "9756b09ffd8a55c6": "Bezig",
+  "975f63eb70759d08": "QNN",
+  "97cf3b0d42fcb93b": "duur",
+  "97f7dc350050087c": "macOS",
+  "983a52e1b633c340": "Configuratie 02 · Voor dagelijks gebruik",
+  "986935b281da8893": "Windows · elke DX12-GPU",
+  "987f6bc062f1c1c9": "[ Regel opnieuw genereren ] [ Spreker opnieuw genereren ]",
+  "998a95f1c5cc46c0": {
+    "c": [
+      {
+        "c": "Controle bij elke stap.",
+        "i": 2,
+        "t": "h2"
+      },
+      {
+        "c": "Controleer elke regel. Verfijn elke opname. Voer alleen opnieuw uit wat is gewijzigd. Jij houdt altijd de controle.",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "99ab764badc13bb8": "Architectuur",
+  "99cc9fe75bc6ca8f": "Systeemvereisten",
+  "9aff26336546eab2": "Elke gedetecteerde spreker krijgt één kort referentiefragment dat je kunt beluisteren of vervangen. De stap voor spraakgeneratie gebruikt die referentie: één stem per persoon, niet één ‘AI-stem’ voor de hele video. Referentiefragmenten blijven op je eigen schijf.",
+  "9c6ade88deb99ba0": "Trackdub is een desktopwerkstation voor het vertalen, inspreken en mixen van video's. Elke stap in de pipeline kun je inspecteren, bewerken en opnieuw uitvoeren, van de transcriptie tot de eindmix. Je media verlaten je computer nooit zonder jouw toestemming.",
+  "9d5673ff5fec5a77": "12 kernen of meer",
+  "9da0c7ba5ba09980": "Linux of geavanceerde Windows-configuratie · NVIDIA-GPU",
+  "9f79906a70ac933c": "Manifest",
+  "9f9f35ccb059f021": "Afb. 05 · Terugvalopties per stap, van snelst tot breedst inzetbaar. Dit is een volgorde, geen gemeten verwerkingssnelheid; benchmarks worden vóór v1 via DubBench gepubliceerd.",
+  "a16f0dd5a9a4bf17": "Opgeslagen in de map met appgegevens. Te wissen via Voorkeuren.",
+  "a17c71d4c607b126": "Windows 11 24H2 (build 26100)",
+  "a26bd62613991d46": "Kan ik het automatiseren?",
+  "a2f15d2ba928021a": "Programmatische toegang",
+  "a313b432baedf065": "Je computer",
+  "a322fa9cba3b0d35": "Windows · RTX 30/40/50",
+  "a3e136f0c08b64be": [
+    {
+      "c": "Je hebt één regel gewijzigd. Alleen die regel wordt opnieuw gegenereerd.",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Pas de regel aan. De vertaling wordt als verouderd gemarkeerd. De bijbehorende gesproken regel komt in de wachtrij om opnieuw te worden gegenereerd. Alle andere regels blijven precies zoals ze waren: dezelfde opname, dezelfde timing, dezelfde mix. Dat is het hele idee.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "a49d4734f538c6f0": "Sprekers gedetecteerd",
+  "a5084e15af6429d7": [
+    {
+      "c": [
+        "Bron · ",
+        {
+          "i": 2,
+          "k": "_gt_value_2",
+          "v": "v"
+        }
+      ],
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": [
+        "Doel · ",
+        {
+          "i": 4,
+          "k": "_gt_value_4",
+          "v": "v"
+        }
+      ],
+      "i": 3,
+      "t": "span"
+    }
+  ],
+  "a549e57a361efcfd": "Mixen",
+  "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
+  "a6ff5ae62f4e0491": "Het snelst op ondersteunde hardware",
+  "a98bc616cbb633ad": "Afb. 06  ·  De standaardgegevensstromen. Niets passeert de stippellijn, tenzij je daar per stap expliciet voor kiest.",
+  "a9e01b356234a1aa": "Lijn uit, pas ducking toe onder muziek en mux het eindbestand.",
+  "aa0f9aa9f2d322af": "Worden nooit geüpload. Decodering, analyse en export gebeuren lokaal.",
+  "aa458fa097023a4e": "Bewerkbare scriptdocumenten, woordenlijsten en sprekerkoppelingen.",
+  "aa6aa0776d2eb78f": "Opgeslagen in de uitvoermap van je project. Jij bent eigenaar en houdt de controle.",
+  "aa78882e870cf9b2": "Blijft aan deze kant van de lijn",
+  "ab8d96b4c819d710": "Heb ik een GPU nodig?",
+  "abbc11b9a760ec1f": "NVMe SSD · 100 GB vrij",
+  "ac59b9f0267c0eb3": "Modelcache",
+  "ac794cc44fcae3b6": "ONNX-modellen en enginecaches. Te wissen via Voorkeuren.",
+  "ad7d541bed3361d2": "Intel-versnelling via de catalogus",
+  "ae00e5922a0d9149": "N.v.t.",
+  "ae2c7d62cc279450": "E-mailadres is te lang",
+  "af847848672f3f8a": "Alleen appversie en informatie over het besturingssysteem. Geen media, geen projectgegevens.",
+  "af8e9a47e1094565": "Ja. Je kunt vertaling of spraakgeneratie naar een zelf ingestelde aanbieder sturen, terwijl import, transcriptie, timing, mixen en de rest van het project lokaal blijven.",
+  "b1302633b3229940": "Bronscheiding",
+  "b16f1d5008775285": "fps",
+  "b2d8a3c0391b2819": "ASR in de brontaal met tijdstempels op woordniveau. De transcriptie is een volwaardig bewerkbaar document, geen ondoorzichtig tussenproduct. Pas hier een woord aan en elke volgende stap neemt de wijziging over.",
+  "b327e926f814f8fc": "Lidmaatschapsbadge van het NVIDIA Inception Program",
+  "b33497158ae56954": "Overkill: goedgekeurd ✓",
+  "b339c19dc70f4312": "Wordt gebruikt als de bijpassende native ONNX Runtime en de vereiste CUDA-afhankelijkheden beschikbaar zijn.",
+  "b36eacddababc9b6": "Versneld",
+  "b370e3ee964af29f": "CLI en SDK",
+  "b4829cbdd68a2c91": "Vereiste",
+  "b4ee73c27153c899": "Trackdub is een local-first desktopwerkstation om video's in andere talen na te synchroniseren. Bewerkbare stappen, deterministische uitvoeringen. Je media blijven op je eigen computer.",
+  "b6403816f110b442": "Altijd beschikbaar. Er is geen hardwareversneller nodig om een project af te ronden.",
+  "b77ea82b4bf9fe64": "spraak",
+  "b7b15ab6653f6eff": "Geen nodig. Inferentie op de CPU, of laat de zware stappen uitvoeren door een cloudaanbieder",
+  "b7bc36de32157704": "Hoe wordt er met modellicenties omgegaan?",
+  "b8115ae9b3917292": "NVIDIA Inception Program",
+  "b97c3e3196b4dab8": "Opgeslagen in de uitvoermap die je kiest.",
+  "bab590de844c94df": "Gids voor AI-nasynchronisatie",
+  "bacd8e8d2e13c5e1": "CPU-terugvaloptie",
+  "bb263cc8fed21a95": "32 GB",
+  "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (build 19044) of Windows 11",
+  "bcc9a4b1c42d2680": "Start",
+  "bdc029076778ded6": "Snelste ondersteunde niveau",
+  "bdc544fff8b0161e": "Besturingssysteem",
+  "bf4dbd7280164dbd": [
+    {
+      "i": 1,
+      "t": "Github"
+    },
+    " GitHub"
+  ],
+  "bfd26db3588a4a52": "Ja. De automatische modus kiest per stap de beste compatibele provider. Met een uitvoeringsbeleid kun je voorkeursproviders instellen of providers uitsluiten. Een stap kan een terugvaloptie gebruiken zonder dat de rest van het project verandert.",
+  "c0242706b34d90a6": "84% (VAD)",
+  "c0da923bb9251762": "Absoluut minimum",
+  "c1348d46998fa2de": "8 GB",
+  "c1955dd729aa1afa": "Je staat op de lijst.",
+  "c1d11fd61b62513e": "Jouw schijf, jouw bestanden",
+  "c23d04f37cae3c25": "CoreML",
+  "c2f3340c5fc9d5b2": "Local-first nasynchronisatie, stap voor stap. Bewerkbaar script, stem per regel, uitlijning, mix: alles inzichtelijk.",
+  "c31717190ed45ec7": "Comfortabel werken aan 1080p-projecten.",
+  "c3ad43fb8c725db5": "Configuratie 01 · Alleen CPU of via de cloud",
+  "c3bfb24e8ef886ac": "Dialoog EN",
+  "c59720248f69d5aa": "Aanbevolen",
+  "c80123f6301ac7c6": "Bewerkbare lokale bestanden, plus een woordenlijst en sprekerkoppelingen.",
+  "c98f874c1ffe70ad": "Media-analyse",
+  "c9a29a4982e8f839": "Ja. De CLI is inbegrepen bij elke versie, ook Free. Dezelfde pipeline die de app uitvoert, kun je via scripts aansturen voor batchlokalisatie, CI of een REST-worker op je eigen infrastructuur via de SDK.",
+  "ca080a1d56d4716a": "Korte audiofragmenten van sprekers voor stemklonen.",
+  "ce083b4711793d10": "Windows of Linux · NVIDIA RTX 30 / 40 / 50-serie",
+  "cec3c8e41a4ec977": "Aan de andere kant · alleen als je daarvoor kiest",
+  "cf10d7f3d4f07e94": "Analyseer media. Detecteer scènes, stilte en spraak.",
+  "cf81ff9be4f2287b": "0.98×",
+  "d1e7c13a89a53ac8": [
+    "Geschikt voor commercieel gebruik",
+    {
+      "i": 1,
+      "t": "br"
+    },
+    "alle abonnementen ✓"
+  ],
+  "d2a4c751fe055ac5": "Nee",
+  "d3544a84f155f638": "Vergeleken met",
+  "d35a37d9003b221a": "Eén korte stemreferentie per spreker. Geen gedeelde ‘AI-stem’ voor de hele video.",
+  "d42fd7212c18a22a": "SQLite-projectstatus, manifesten en momentopnamen van stappen.",
+  "d47bcecde337c69a": "Nadruk",
+  "d65fbc8cdb01c2d9": "Pas precies aan wat nodig is, en niets anders",
+  "d6f8d0a9f97158d8": "Local-first, in kaart gebracht",
+  "d7153993667e9efb": [
+    {
+      "c": "Zes stappen. Elke stap kun je bewerken en opnieuw uitvoeren.",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Een video nasynchroniseren doe je niet met één druk op de knop. Het is een reeks beslissingen: wat iemand zei, hoe dat in de doeltaal moet klinken, welke stem het uitspreekt en hoe die in de mix past. Trackdub maakt die keten inzichtelijk, zodat je elke schakel kunt inspecteren en ter plekke aanpassen.",
+      "i": 2,
+      "t": "p"
+    },
+    {
+      "c": "Elke stap legt vast wat er van de vorige stap nodig is. Bewerk je de transcriptie, dan wordt de vertaling als verouderd gemarkeerd. Wijzig je de stemreferentie van een spreker, dan worden alleen de regels van die spreker opnieuw gegenereerd. Niets wordt onnodig opnieuw verwerkt.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "d7f57ed2b5c750b2": "De interface wordt rond de pipeline zelf gebouwd: bronmedia, bewerkbare stappen en de exacte status van elke uitvoering op één plek.",
+  "d8f6c0f7ff99a277": "Platformonafhankelijke basis",
+  "d944bbb29cd94b9d": "Windows ARM64 · compatibel Snapdragon-apparaat",
+  "d994b73a187805dd": {
+    "d": {
+      "b": {
+        "false": {
+          "c": "Menu",
+          "i": 2,
+          "t": "C2"
+        },
+        "true": {
+          "c": "Sluiten",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "daea603e2b1cbaa0": "Gebruikt de Apple Neural Engine en GPU waar mogelijk",
+  "dbfe36d2b6baf944": "Trackdub groepeert stemmen, waarna je ze een naam kunt geven, samenvoegen of opsplitsen. Elke spreker krijgt een kort referentiefragment waarop de spraakgeneratie wordt afgestemd: één kloon per persoon, niet één stem voor de hele video.",
+  "dc5d1e290a042f6d": "Wordt geselecteerd als het model en de RTX-runtime compatibel zijn",
+  "dcd404de1af2eff3": "Kan de hele pipeline offline draaien?",
+  "dd2f9d599b88a0e8": "Draait lokaal",
+  "dd3f019dd4a099fb": "Vragen",
+  "dea5973142beab92": "Elke 64-bits x64- of ARM64-processor",
+  "deb1b32812bbc1a1": "Spraak genereren",
+  "dee8a2bed5fa47ca": "De pipeline",
+  "def9cfcf29316966": "Duidelijke antwoorden.",
+  "df0baf9ef3d5fb71": "NVIDIA-terugvaloptie wanneer TensorRT RTX niet beschikbaar is",
+  "df66b859e1647302": "Dialoog",
+  "df9230f45bba94a0": "Pauze erna",
+  "e0315c1971520881": "Telemetrie",
+  "e05ad7807e2a4f20": "Local-first desktopwerkstation voor AI-videonasynchronisatie op Windows, macOS en Linux.",
+  "e251680f0235d1cd": "Vertalen gebeurt per regel, niet per bestand. Uitdrukkingen, namen en vaktermen leg je vast in een projectwoordenlijst. Het doelscript behoudt de timing van de bron, zodat volgende stappen daarop kunnen aansluiten.",
+  "e397bbee93c06e36": "Transcriptie en vertaling zijn volwaardige documenten met een woordenlijst, geen ondoorzichtige tussenresultaten.",
+  "e3c60a8ba9fc76f6": "Versnelling via Qualcomm-NPU/GPU",
+  "e3ca3cddf328b767": [
+    "Staat je vraag er niet bij? Mail naar ",
+    {
+      "c": "hello@trackdub.com",
+      "i": 1,
+      "t": "TextLink"
+    },
+    "."
+  ],
+  "e3ffbb156b9e1e20": "Informatie",
+  "e439b47a90578ee7": "Opnieuw genereren per regel / clip",
+  "e58a767100a9d293": "niet nodig",
+  "e61504b1e7c2d5bb": "SFX",
+  "e649279548008790": "Standaard uit · per project, per stap",
+  "e70890d72f30e576": "Ja, met elke versie, ook Free. Exports met Free hebben een klein watermerk en zijn maximaal 5 minuten lang; Pro heft beide beperkingen op. Elk meegeleverd model is volgens het manifest geschikt voor commercieel gebruik. Modellen die alleen voor onderzoek zijn toegestaan, worden dus nooit geladen.",
+  "e717c407a86d5f06": "CPU (ONNX Runtime)",
+  "e7d756ecad12dd76": "Hervatten",
+  "e8591734b1e56d65": "Rond de beveiligingscontrole hieronder af om je aan te melden voor de lanceringslijst.",
+  "e91e30033a833aaf": "Prestaties",
+  "e953997d7b8c9c60": "Ja, stemklonen per clip of spoor",
+  "ea124823bd95851a": "Bronreferentie",
+  "ea7c857d726ee352": "video + stems + ondertitels",
+  "eae6f55ed460a001": "Trackdub kan per stap TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN of CPU selecteren. Stel zelf de selectievoorkeuren in of laat Trackdub automatisch kiezen. De onderstaande prestatieniveaus zijn indicatief; meetresultaten verschijnen vóór de lancering van v1 via DubBench.",
+  "ec8e528936b96b22": "Beveiliging",
+  "ecb625bc5f1e5646": "Hetzelfde projectmanifest + dezelfde modellen = dezelfde uitvoer. Elke stap legt vast welke invoer is gebruikt.",
+  "ece15ce7955e5f0e": "Je staat op de lijst. We mailen je zodra Trackdub beschikbaar is.",
+  "ed5e16b03e8717b7": "Platformen",
+  "ed72225c302b8bb1": "Via de catalogus beschikbare optie voor Intel-CPU's, -GPU's en -NPU's",
+  "eeb65e3e78be9c85": "Ongeldig e-mailadres",
+  "ef8139080e5db3b2": "De server is niet bereikbaar. Probeer het zo opnieuw.",
+  "efc6741f5800696b": "Zero-shot TTS. Genereer elke regel afzonderlijk opnieuw.",
+  "f02b226d6de5f1f0": "Een helder, inzichtelijk traject van bronmedia tot eindmix. Niets blijft verborgen.",
+  "f043b2c5d1f95e56": "bewerkbare transcriptie",
+  "f07aff8d64b7e77b": "De compatibiliteit van het model bepaalt of een stap op CoreML blijft draaien of de CPU als terugvaloptie gebruikt.",
+  "f2cfd211a6a09388": "Selecteer een bestand of map in Trackdub. De app leest de container, extraheert audio en detecteert shotovergangen en spraakactiviteit. Zo legt Trackdub de basis voor alle volgende stappen.",
+  "f2e393e1419f8c99": "Documentatie",
+  "f310f1406a3ff9ff": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " van 06"
+  ],
+  "f6750fb4edac7f1e": "4K, lange producties, veel sprekers, geen wachttijd.",
+  "f68afb6225ff5be8": [
+    {
+      "c": "Script · regel 42",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": "S1 Anna · 00:42.180",
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "f75bd3576a170a71": "Apple Neural Engine + GPU",
+  "f76fe6fca89853f3": "Media, transcripties, stemreferenties en gegenereerde audio blijven op je schijf. Je schakelt de cloud zelf in, per project en per stap.",
+  "f7b8371dee79d7f5": "Trackdub-startpagina",
+  "f9097401d0cbdd63": "Vocale en instrumentale stems worden automatisch gescheiden, bewaard en zachter gezet onder de dialoog. Of handmatig, als je dat liever hebt.",
+  "f98fad4920db864b": "Regel 004",
+  "f9ddaeacc9c7163f": "Vul je e-mailadres in",
+  "fa7a2f89ec8d765d": "Ducking",
+  "fbc54fbbd428380b": "Opslag",
+  "fc7d44df4ecd976d": "Ga naar {section}",
+  "fc89bf0e1baeb927": "E-mailadres",
+  "fcff74cf3de471e7": "Uitlijnen",
+  "fd95fdbeaea41d3f": "Via de catalogus beschikbare optie voor AMD-GPU's en compatibele ONNX-grafen",
+  "fdc137aa9519a441": "Bronmedia",
+  "fe59f0da51464140": "Woordenlijst · 12 termen vergrendeld",
+  "ff0abbcce5b9f0f9": "Terugvaloptie die ook compatibel is met oudere Intel-, AMD- en NVIDIA-hardware; modelondersteuning verschilt per stap.",
+  "ff6fb67a9eeaeaff": "Uitvoering",
+  "ffccb8ef524b4cec": "tijdcode behouden",
+  "fffc2c92e40de515": "projectwoordenlijst"
+}

@@ -1,1 +1,995 @@
-{}
+{
+  "02a0af296b97b348": "DirectML · RTX 4070",
+  "03478bc79a30868f": "Ungültiger Anfrageinhalt",
+  "035791190575fb1a": "Trackdub · Eine Desktop-Workstation für Videosynchronisation",
+  "036ef9a9f29ee090": "Trackdub · Auslieferungsmanifest",
+  "0388bc8d98cdeb5e": "Kann ich Trackdub kommerziell nutzen?",
+  "03fe0c89cefa1f5a": "−16 LUFS",
+  "04a630e476a886ce": "REST-API",
+  "04cfd026df901620": "Vertont",
+  "05bb03bf4194da4c": "Jeder Verarbeitungsschritt im Detail",
+  "0630509589f2bdd4": [
+    "F.",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
+  "06815ef224aabd5b": "Beschleunigung",
+  "07c6be9ddc56c453": "Kein Hardwarebeschleuniger erforderlich; jeder Verarbeitungsschritt bietet einen CPU-Fallback. Eine HDD funktioniert auch – Sie müssen nur länger warten.",
+  "086a65b9b3596a35": "Sprecherbezogene Spracherzeugung",
+  "09dddf11b89ce71e": "Stimmreferenzen",
+  "0b5795833e7da810": "Engine nach dem Open-Core-Prinzip",
+  "0b91bed6338818a6": "Standardmäßig lokal",
+  "0c1c3c83a17f1148": "Premium",
+  "0c56aa61e7ca3a68": "Kontrolle",
+  "0c66f54d3cffeb14": "Linux",
+  "0cd3476c06331ef6": "DirectX-12-Hardware von Intel, AMD und NVIDIA",
+  "0d625e6e7ccc313e": "Auf Kompositionsebene",
+  "0e18f47c45645012": "Stereo · 48 kHz",
+  "0ead20274a6633e9": "Trackdub-Desktop-Workstation für Videosynchronisation mit Pipeline-Steuerung, Videovorschau, übersetzten Segmenten und Wiedergabesteuerung pro Zeile",
+  "0ee5559259e06420": "Geschwindigkeitsgewinn",
+  "0f65c6c33bbb4377": "GPU der Klasse RTX 3060 / 4060 oder beliebige DirectX-12-GPU über DirectML",
+  "0f7587526bb0e446": "Bearbeitbares Skript",
+  "0fc2c1fe48622868": "Deterministische Durchläufe",
+  "0fccc01f6acc686c": "Optionale, auf Visemen basierende Lippensynchronisation für Sprecher im Bild. Standardmäßig deaktiviert; Verfügbarkeit je nach Lizenzkategorie.",
+  "10797c9ae3222fa5": [
+    "Trackdub · ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
+  "10a78778a2b57a35": "Kann ich einen Cloud-Provider für nur einen Verarbeitungsschritt nutzen?",
+  "11f88dca90d5d6ef": "macOS · Apple Silicon",
+  "129d601c223507ec": "GPU",
+  "138187b0c8c87947": "Ausprobieren",
+  "13953526294baee8": "you@studio.com",
+  "14893d6571215ded": "Lippensynchronisation",
+  "1584b0c446fbcc0e": "SQLite-Zustandsdaten und Manifeste in einem Ordner unter Ihrer Kontrolle.",
+  "166661f94b300f5b": "Fertig",
+  "1674f14493cf7bc1": "Importieren",
+  "1756a7226ae6678d": "Weitere Plattformen · Angaben bis zur Veröffentlichung der jeweiligen Versionen vorläufig",
+  "17b186b90b83e27a": "Die Workstation",
+  "19f3a5477f99b4ad": "Trackdub auf GitHub",
+  "1a55f3b76f962dfd": "42 erkannt",
+  "1b077b1769298ec1": "Plattformübergreifend",
+  "1b6c43e9112698e7": "Langsam ist okay. Stillstand nicht.",
+  "1c6148aaad5fbca6": "Windows ARM64 · Snapdragon",
+  "1c907336af688713": "Umbenennen · Zusammenführen",
+  "1e32d319fb9a53a3": [
+    "Ziehen Sie Trackdub für ein Programm, einen Fonds oder eine Partnerschaft in Betracht? ",
+    {
+      "c": "press@trackdub.com",
+      "i": 1,
+      "t": "a"
+    },
+    " · Verfolgen Sie unsere Entwicklung: ",
+    {
+      "c": "Änderungsprotokoll lesen",
+      "i": 2,
+      "t": "Link"
+    }
+  ],
+  "1ec48b0dedc19b30": "Nein. Trackdub führt die gesamte Pipeline standardmäßig auf Ihrem Rechner aus. Für Teams, die sie nutzen möchten, stehen Cloud-Endpunkte bereit. Diese müssen für jedes Projekt und jeden Verarbeitungsschritt ausdrücklich aktiviert werden – niemals automatisch.",
+  "2037b1d3607ba011": [
+    "Videos in andere Sprachen synchronisieren – mit voller Kontrolle",
+    {
+      "c": ".",
+      "i": 1,
+      "t": "span"
+    }
+  ],
+  "20523f06033d5d6a": "Animationen: ein",
+  "208d2425c8163acb": "Manuell bearbeitbares Zielskript mit Timecode-Verknüpfung.",
+  "21d0ef064eefa159": "Status",
+  "22a7e24957e1c710": "Ausrichtung auf der Zeitleiste",
+  "2300f014980eba11": "Anonyme Absturzberichte und Nutzungszähler.",
+  "239b1d7ba8a69c10": "TensorRT RTX",
+  "255624ca3232b204": "Ja",
+  "2570c2c3175e864e": "zeilenweise MÜ",
+  "26b4fdd970ea51df": "Ja. Sobald die von Ihnen ausgewählten Modelle heruntergeladen sind, lässt sich jeder mitgelieferte Verarbeitungsschritt ohne Internetverbindung ausführen. Gehostete Dienste für Übersetzung oder Spracherzeugung sind optional und werden für jeden Verarbeitungsschritt einzeln konfiguriert.",
+  "270517c5563ceb16": "16 GB+",
+  "27797b35185e4dd2": "Was passiert, wenn die ASR ein Wort falsch erkennt?",
+  "28aadb8b0fa9ff77": "Produkt",
+  "28d81a3b9602d6d5": {
+    "c": {
+      "d": {
+        "b": {
+          "false": {
+            "c": "Unten bestätigen",
+            "i": 3,
+            "t": "C3"
+          },
+          "true": {
+            "c": "Für die Launch-Liste anmelden",
+            "i": 3,
+            "t": "C3"
+          }
+        },
+        "t": "b"
+      },
+      "i": 2,
+      "t": "Branch"
+    },
+    "d": {
+      "b": {
+        "loading": {
+          "c": "Wird hinzugefügt…",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "295fd6f0c4504c8f": "Stimmreferenz pro Sprecher",
+  "29dcd99873ec9c92": [
+    {
+      "c": "Wellenform",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "−14.1 LUFS",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "2a4ef55be53e8064": "Tempo",
+  "2a7772ce43199a72": "Suche nach Updates",
+  "2a85b1847d2c7ecd": "Automatisch generiert · Tempo 1.00× · Pause 200 ms",
+  "2b78708c991661e1": "−9 dB",
+  "2bc314b37d0e9f74": "Welche Betriebssysteme werden unterstützt?",
+  "2c9f15303f6643dd": "Provider",
+  "2cc095d72694d23f": "Prosodie pro Zeile",
+  "2d19d0cfa26ba12a": "Export",
+  "2d2966dae08925dd": "Als Fallback für jeden Verarbeitungsschritt immer verfügbar. So bleibt immer eine Ausweichoption.",
+  "2da1d208a1f62245": "Jedes mitgelieferte Modell, seine Lizenzkategorie und seine Prüfsumme sind in einer einzigen JSON-Datei dokumentiert.",
+  "2e9d2135995807a9": "Daten",
+  "2f00a464f7746ab3": "Drei Betriebsarten. Alle vorrangig lokal.",
+  "2f2260513f555616": "Animationen sind reduziert. Klicken Sie, um alle Animationen zu aktivieren.",
+  "2f3067879624ce43": {
+    "c": "Kontaktieren Sie uns →",
+    "i": 1,
+    "t": "TextLink"
+  },
+  "3125988b84a40c72": "Checkliste für vorrangig lokale Verarbeitung",
+  "3148fc80764202cb": "OpenVINO",
+  "315aed33dad15199": "Einschränkung",
+  "3188bc3b3c4508bc": "Datenschutzerklärung",
+  "31a622009903ebec": "Zieltext und optionale Stimmreferenz für gehostete TTS.",
+  "3230203820653db1": "Änderungsprotokoll",
+  "32336a76d213bb70": "Alle Animationen sind aktiviert. Klicken Sie, um Animationen zu reduzieren.",
+  "327e3727a26f393a": "16 GB · 8 GB reichen aus, wenn rechenintensive Verarbeitungsschritte in der Cloud laufen",
+  "3284dfdbb335b074": "Windows · macOS · Linux",
+  "32fa3022b134b448": "sprecherbezogenes Stimmklonen",
+  "34ae4cfd8c3d3b36": "mitgeliefert · kommerziell nutzbar",
+  "3538ab50d4a1c657": "Synchronisierte Dialogzeilen werden am Timing des Originals ausgerichtet. Musik und SFX aus dem Original bleiben erhalten und werden während des Dialogs abgesenkt. Exportieren Sie ein gemultiplextes Video, Stems oder Untertitel – mit deterministischen Ergebnissen bei gleichem Projektmanifest.",
+  "353b08f4363dbb2c": "Ausstehend",
+  "3693ebb773796fad": "Lautheit",
+  "369e037840d439ca": "Sprachgenerierung in der Cloud",
+  "36e7f8b0252703b4": "Breiteste GPU-Unterstützung unter Windows",
+  "3725d2153aaf8692": "Leitfäden",
+  "379408adb9909921": "Scrollposition der Seite",
+  "3925202bea6c45c6": "AMD-Beschleunigung über den Katalog",
+  "393e8f824873c6dc": "Verifizierung fehlgeschlagen",
+  "396724319b61da4d": "Zeitstempel auf Wortebene",
+  "39a0afcc4ad0d778": "Standardmäßig lokal · Cloud-Anbieter pro Verarbeitungsschritt optional zuschaltbar",
+  "39cd68e1989a9831": "Musik",
+  "3ae00309ad6dc21c": "Offenes Modellmanifest",
+  "3ae66c47b75ec1bf": "Manifest",
+  "3b28878accf137fb": "Unternehmen",
+  "3b33014636983282": "Ihre Projekte, Quellmedien und erzeugten Ergebnisse liegen in den von Ihnen gewählten Ordnern und bleiben dort, bis Sie sie löschen. Das App-Datenverzeichnis (Modellcache, Einstellungen und Protokolle) lässt sich bei der Deinstallation oder manuell unter %LOCALAPPDATA%\\Trackdub entfernen.",
+  "3ba5a300a6a271ce": "Nur für das jeweilige Projekt. Werden nie zum Trainieren eines gemeinsam genutzten Modells verwendet.",
+  "3bbcc1b826fef537": "Schnell",
+  "3bc8dd7d2340512c": "GPU der Klasse RTX 4080 / 5080, Ausführungspfad mit TensorRT RTX",
+  "3c7878007372b763": "Hauptnavigation",
+  "3d1cb4b814c349c9": "Das sieht nicht nach einer E-Mail-Adresse aus",
+  "3dce758e399d7515": "Erneut abstempeln",
+  "40c853fbe0c42b74": "Unterstützung für Qualcomm-NPUs und -GPUs auf kompatiblen Geräten",
+  "4108e654e13ef1b3": "Nicht veröffentlicht",
+  "41241bc65cc3d32e": "Windows 11 · AMD",
+  "437267056f31a29d": "Sprecher 3",
+  "43891478559ffda6": [
+    {
+      "c": [
+        "Zuerst Bescheid wissen ",
+        {
+          "c": "→",
+          "i": 2,
+          "t": "span"
+        }
+      ],
+      "i": 1,
+      "t": "InkButton"
+    },
+    {
+      "c": [
+        "Workflow entdecken ",
+        {
+          "c": "→",
+          "i": 4,
+          "t": "span"
+        }
+      ],
+      "i": 3,
+      "t": "InkButton"
+    }
+  ],
+  "43897021ad882c96": "MIGraphX",
+  "445831c2ec54fe3d": "Moderne x64-CPU mit 8 Kernen oder ARM64-CPU der Snapdragon-X-Klasse",
+  "447e2b7e40d66a6d": "Sprechabschnitte für die Sprecherdiarisierung",
+  "44a3e68a9641b4e2": "CUDA",
+  "451bb96ccd44f765": "Presse",
+  "45359caf253a59ff": "Läuft auf der Hardware, die Sie bereits haben.",
+  "45a57bd6318573e9": "Bleiben auf dem Datenträger. Werden nie zum Trainieren eines gemeinsam genutzten Modells verwendet.",
+  "46b3ecaee4e561b9": "Windows, macOS oder Linux · x64 oder ARM64",
+  "48920a14ef7ae776": "Eintragung in die Liste fehlgeschlagen. Versuchen Sie es in Kürze noch einmal.",
+  "48b66c2610828825": "Beim Start · deaktivierbar",
+  "4969e01042a603e2": "Animationen: aus",
+  "498543715c27b2c2": [
+    "Frühe Vorschau · ",
+    {
+      "c": "Verfolgen Sie unsere Entwicklung →",
+      "i": 1,
+      "t": "a"
+    }
+  ],
+  "4a593cc41479ad0c": "Bei der Installation deaktiviert",
+  "4aa50bc3c75c52ef": "Korrigieren Sie es im Transkript. Die Übersetzung dieser Zeile wird als ungültig markiert, die Spracherzeugung für diese Zeile wird zur erneuten Erzeugung vorgemerkt, und alles andere bleibt unverändert. Jeder Verarbeitungsschritt deklariert seine Eingaben, sodass Änderungen genau so weit weitergegeben werden wie nötig.",
+  "4add1139ae8ec5c1": "Kontakt",
+  "4c0c074b0a21a709": "Projektdateien",
+  "4c2819f3004da667": "Konfiguration 03 · Der Studio-Rechner",
+  "4c3a269e8980d30f": "Alle Plattformen",
+  "4c7d82e327f6e49a": [
+    {
+      "c": "Tab. 02 · Was lokal gespeichert wird und wie lange",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "+",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "4cdba01e7f12659d": "Ja, in Dubbing Studio",
+  "4cddb113864c72e0": [
+    "Sie möchten wissen, wie KI-Synchronisation Verarbeitungsschritt für Verarbeitungsschritt funktioniert? Lesen Sie den ",
+    {
+      "c": "Leitfaden zur KI-Synchronisation",
+      "i": 1,
+      "t": "Link"
+    },
+    ". Alle Details zum Umgang mit Daten finden Sie in der ",
+    {
+      "c": "Datenschutzerklärung",
+      "i": 2,
+      "t": "Link"
+    },
+    "."
+  ],
+  "4cf18c29e3312244": "Nach Bearbeitung von Text und Prosodie",
+  "4d487f2802c108e8": "Trackdub im Vergleich zu gängigen Synchronisationsverfahren.",
+  "4dc294516110b2e5": "Wird über den Provider-Katalog von Windows ML installiert; die Verfügbarkeit hängt vom Modell und vom Gerät ab.",
+  "4e3d435e7527af7e": "Windows · beliebige DirectX-12-GPU · 4 GB+ VRAM",
+  "4ec1d9a36249339a": "Dieselbe Pipeline wie in der App lässt sich per Skript für Stapelverarbeitung, CI oder On-Premises-Automatisierung nutzen.",
+  "50432d6e58445081": "Offenes Manifest",
+  "50a08c6237d2e48f": "Generiertes Audio",
+  "50a58212955a60e0": "manuelles Zusammenführen / Aufteilen",
+  "50fa11060f20e18d": "Windows 11 24H2+ · unterstützte AMD-GPU",
+  "510a4af3e34cb659": "Zeitgenaues Transkript der Ausgangssprache mit Sprecherwechseln.",
+  "5156a11ec0daa5ea": "Jedes mitgelieferte Modell ist im Modellmanifest mit Quelle, Prüfsumme und Einstufung für die kommerzielle Nutzung aufgeführt. Modelle mit unbekannten oder auf Forschungszwecke beschränkten Lizenzen gelten nicht als unbedenklich und werden daher nicht standardmäßig mitgeliefert.",
+  "517bf0e864bad7d7": "Eine Desktop-Workstation für die Videosynchronisation. Vorrangig lokal. In jedem Verarbeitungsschritt bearbeitbar.",
+  "5197d57d1ffb829e": "Sicherheitsprüfung wiederholen",
+  "51aa36f9ad2a3e24": "Zeilenweise neu erzeugen",
+  "52034386af0a797b": "Stimme",
+  "547abd8510b16bb8": "Original-Video- und Audiodateien, Proxydateien und extrahierte Stems.",
+  "54879ca6890a9be8": "Modellmanifest",
+  "555d5c129ec890df": [
+    {
+      "c": "Zeile 42 · Anna",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "Dauer 3.14 s / Ziel 3.20 s",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "5692b3d251f7d53a": "Verarbeitungsschritt",
+  "57e1641e95b5e917": "Generieren Sie eine einzelne Dialogzeile, alle Zeilen eines Sprechers oder einen Verarbeitungsschritt neu. Eine kleine Korrektur erfordert nie eine komplette Neuberechnung des Projekts.",
+  "57ec1d3c4e44ffcb": "Szenen",
+  "58b9d79f2aaf054d": "Beenden Sie die App mitten im Durchlauf. Öffnen Sie das Projekt erneut. Setzen Sie die Verarbeitung nach dem letzten abgeschlossenen Verarbeitungsschritt fort.",
+  "5ad6ef4b7b4fda44": {
+    "c": [
+      {
+        "i": 2,
+        "t": "th"
+      },
+      {
+        "c": "Trackdub",
+        "i": 3,
+        "t": "th"
+      },
+      {
+        "c": "Descript",
+        "i": 4,
+        "t": "th"
+      },
+      {
+        "c": "ElevenLabs Dubbing",
+        "i": 5,
+        "t": "th"
+      },
+      {
+        "c": "Eigenlösung (Whisper + TTS + DAW)",
+        "i": 6,
+        "t": "th"
+      }
+    ],
+    "i": 1,
+    "t": "tr"
+  },
+  "5b9f5dcbe979994e": [
+    "Abb. ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " · Ansicht: ",
+    {
+      "i": 2,
+      "k": "_gt_value_2",
+      "v": "v"
+    }
+  ],
+  "5c36c8ddca31e3ef": "Interessiert an Trackdub? Tragen Sie sich in die Launch-Liste ein und erfahren Sie als Erste, wenn Downloads, Versionshinweise und Einladungen zur Vorschau bereitstehen.",
+  "5c51a6d3fd1b9942": "Durch sprecherbezogenes Stimmklonen wird jede Zeile mit der vorgesehenen Dauer erzeugt. Die Prosodie lässt sich anpassen (Tempo, Betonung, Pausen), und jede Zeile kann einzeln neu erzeugt werden, ohne den Rest erneut zu verarbeiten.",
+  "5c86c5aa18fd9ded": "CPU-Fallback – immer verfügbar",
+  "5cf58c81cc989ecb": "Synchronisieren Sie das auf Spanisch. Behalten Sie die Originalmusik bei. Generieren Sie Zeile 42 mit langsamerer Prosodie neu. Liefern Sie alles noch vor der Mittagspause.",
+  "5dde67a3df456d8a": "mp4 / h264 / aac",
+  "5f56c5e0a555440f": "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU",
+  "5f62877b100726c0": "10 GB für App + mitgelieferte Modelle",
+  "5fb141a999fb5a80": "Trackdub ist für Windows, macOS und Linux konzipiert und nutzt auf allen drei Plattformen dasselbe Projektformat. Welche Beschleunigungsanbieter verfügbar sind, hängt von Betriebssystem und Hardware ab. Die Ausführung auf der CPU bleibt jedoch der plattformübergreifende Fallback.",
+  "5fb46803afbc9054": "Menü ein-/ausblenden",
+  "609ff1db0952fb56": "Schnitt- und Stilleerkennung",
+  "615f4451219cc1b4": "TTS-Ausgabe pro Zeile, Mix-Stems und exportierte Endergebnisse.",
+  "624b4ceabacc62fe": "Fortsetzbare Aufträge",
+  "625579c61498276e": "Anna (EN)",
+  "62570d4bfe4ab517": "Manuell",
+  "6265f7fb9f446de3": "Wird mein Video irgendwo hochgeladen?",
+  "639a6f6bbf83d5b7": [
+    {
+      "c": {
+        "i": 2,
+        "t": "img"
+      },
+      "i": 1,
+      "t": "figure"
+    },
+    {
+      "c": "Abb. 02 · Tatsächliche Desktop-Oberfläche, frühe Version. Vorabversion der Benutzeroberfläche; Bedienelemente und Texte ändern sich noch.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "642459faa47a5674": "RAM",
+  "6487c80ab6bb1372": "Stimmklonen pro Sprecher",
+  "65964946aced5181": "CPU",
+  "65dc536dc401c7bb": "Entwickler",
+  "664bbd27d3635e35": "Werden nie hochgeladen. Sie wählen den Ordner und können ihn jederzeit vollständig löschen.",
+  "665cbb7042a42206": "Übersetzen",
+  "66769786996a90cd": "DirectML",
+  "6686cba3be3db999": "Hintergrundmusik",
+  "66bd3142519d2858": "Cloud-Übersetzung",
+  "66d40eb84aa4527e": {
+    "c": "Alle Preise, Lizenzbedingungen und häufig gestellten Fragen →",
+    "i": 1,
+    "t": "Link"
+  },
+  "67262047483e8e87": "Sprecher-Clustering",
+  "67b29e3aace8a557": "Trackdub führt jedes mitgelieferte Modell in einem Manifest auf: Quelle, Prüfsumme, Lizenzkategorie. Dasselbe Prinzip gilt hier für das Produkt selbst: der gesamte Lieferumfang, einzeln aufgelistet.",
+  "67eb3177fbcb4ae5": "Windows 11 24H2+ · unterstützte Intel-CPU, -GPU oder -NPU",
+  "68c537cb4a6497af": "Wird über den Provider-Katalog von Windows ML installiert und nur für kompatible Verarbeitungsschritte verwendet.",
+  "69fc026b1720d5c2": "E-Mail-Adresse konnte nicht gespeichert werden",
+  "6a48fd0a37e725a1": "Rechtliches",
+  "6a99520c3c666d84": "Bearbeitbares Transkript",
+  "6b6a99f6ee7ce3e1": {
+    "c": "Schließen Sie die Sicherheitsprüfung ab, um die Anmeldeschaltfläche zu aktivieren.",
+    "d": {
+      "b": {
+        "error": {
+          "c": "Die Sicherheitsprüfung erfordert Ihre Aufmerksamkeit. Versuchen Sie es unten erneut.",
+          "i": 2,
+          "t": "C2"
+        },
+        "ready": {
+          "c": "Sicherheitsprüfung abgeschlossen. Sie können sich jetzt in die Liste eintragen.",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "6bb8b9e57f7eedef": [
+    {
+      "c": "Modelle aufgeführt in bundled-models.manifest.json · Quelle · Prüfsumme · Lizenzkategorie",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "Keine nur für Forschungszwecke zugelassenen Modelle im Standardumfang",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "6c0ce492a92cce23": [
+    {
+      "d": {
+        "alt": ""
+      },
+      "i": 1,
+      "t": "img"
+    },
+    {
+      "c": [
+        "Trackdub",
+        {
+          "c": ".",
+          "i": 3,
+          "t": "span"
+        }
+      ],
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "6c2470fb8ab6b4f1": "Zeile 42 einzeln neu erzeugen",
+  "6c5271ae5e29f51f": "Sprecher",
+  "6d33776c58a4c00a": "Generiertes Audio & Stems",
+  "6da33029d1b611bb": "Vor der Bearbeitung",
+  "6da8d6ef23a2481a": "Audio",
+  "6db7375fa74b859e": "Wie funktioniert das Stimmklonen?",
+  "6ef6aba8e4387a76": [
+    {
+      "c": {
+        "i": 2,
+        "t": "img"
+      },
+      "i": 1,
+      "t": "a"
+    },
+    {
+      "c": "© 2025 NVIDIA, das NVIDIA-Logo, CUDA, RTX und TensorRT sind Marken und/oder eingetragene Marken der NVIDIA Corporation in den USA und anderen Ländern.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "6fdb420b12741a5a": "Sprecher zuordnen",
+  "7043712b4d73b545": [
+    "Einträge: ",
+    {
+      "i": 1,
+      "k": "_gt_n_1",
+      "v": "n"
+    },
+    " · Stand: frühe Vorschau"
+  ],
+  "708cba1d12325958": "Heruntergeladene ONNX-Modelle und kompilierte Engine-Caches.",
+  "70cd10ee2e0047bf": "Lautheitsreferenz (LUFS)",
+  "73e2485222d94b65": "Ausgangstext der Zeilen, die Sie an einen gehosteten Provider weiterleiten.",
+  "73e770f60f061d36": "Erfordert ein kompatibles Modell, einen passenden Treiber und ein installiertes Provider-Paket. Beim ersten Durchlauf kann ein Engine-Cache kompiliert werden.",
+  "74022c028692b769": "Ubuntu 22.04+ / Debian 12+ oder eine vergleichbare glibc-Distribution, x64 oder arm64. Beschleunigung über NVIDIA CUDA, ansonsten Ausführung auf der CPU.",
+  "7416b7e8a119ac3c": [
+    {
+      "c": "© 2026 Trackdub",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": [
+        {
+          "i": 3,
+          "t": "Github"
+        },
+        " GitHub"
+      ],
+      "i": 2,
+      "t": "a"
+    }
+  ],
+  "755d296440d29392": "Transkribieren",
+  "75baf3aad054b5fe": [
+    "Quelltranskript · ",
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    }
+  ],
+  "75f6cd8e71f906ba": "Das Manifest",
+  "768fde7e1fd1f925": [
+    {
+      "c": "Wählen Sie Ihre Ausstattung.",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Tab. 03 · Systemanforderungen",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "77d5b06bb2fc5c6d": "Preise",
+  "785c1e9e69cf0d68": "Kein Konto erforderlich",
+  "78a7e3f8b9b9b14c": "CLI + SDK",
+  "7982b3041b9ae1d0": "Dauer",
+  "7a22786e4bde489b": "Werden als lokale Dateien gespeichert. Keine Cloud-Synchronisierung, sofern Sie sie nicht einrichten.",
+  "7b95a2eafcb34537": [
+    {
+      "c": [
+        {
+          "c": [
+            {
+              "i": 3,
+              "t": "span"
+            },
+            {
+              "i": 4,
+              "t": "span"
+            },
+            {
+              "i": 5,
+              "t": "span"
+            }
+          ],
+          "i": 2,
+          "t": "span"
+        },
+        {
+          "c": "Projekt Kyoto Doc",
+          "i": 6,
+          "t": "span"
+        }
+      ],
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": [
+        {
+          "c": "ja → en · 24 fps",
+          "i": 8,
+          "t": "span"
+        },
+        {
+          "c": "Automatisch gespeichert 10:42:11 ●",
+          "i": 9,
+          "t": "span"
+        }
+      ],
+      "i": 7,
+      "t": "div"
+    }
+  ],
+  "7c102ef7ac17682b": "Benachrichtigung zum Start",
+  "7d37d13ae87e059f": "SDK",
+  "7e59370f73695a66": "VRAM",
+  "7e5d32a73a2011b3": [
+    {
+      "c": "Tab. 04 · Beschleunigungsoptionen im Detail",
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": "+",
+      "i": 2,
+      "t": "span"
+    }
+  ],
+  "7f3add9ecb2a821e": "Funktionsumfang von Descript und ElevenLabs Dubbing gemäß der öffentlich zugänglichen Dokumentation der jeweiligen Anbieter, geprüft im Juli 2026. Der Funktionsumfang kann sich ändern; prüfen Sie vor Ihrer Entscheidung den aktuellen Stand.",
+  "7f7a17a1d7f0ef76": "Werden im Projektordner Ihrer Wahl gespeichert. Beim Löschen des Projekts werden sie ebenfalls gelöscht.",
+  "7fbb2cefc22d488b": "Server falsch konfiguriert",
+  "7fdd0fd1819e0639": [
+    {
+      "c": "Ihre Medien gehören Ihnen. Hier sehen Sie alle Datenwege.",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Standardmäßig läuft jeder Verarbeitungsschritt auf Ihrem Rechner. Einen Cloud-Provider binden Sie gezielt pro Verarbeitungsschritt ein – Ihre Medien landen dort niemals unbemerkt.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "7ff7a969724b475b": "Transkripte & Übersetzungen",
+  "81167a8df84034bb": {
+    "c": [
+      {
+        "c": "Daten",
+        "i": 2,
+        "t": "th"
+      },
+      {
+        "c": "Beschreibung",
+        "i": 3,
+        "t": "th"
+      },
+      {
+        "c": "Aufbewahrungsdauer",
+        "i": 4,
+        "t": "th"
+      }
+    ],
+    "i": 1,
+    "t": "tr"
+  },
+  "81d7078b069c5f54": "Medienanalyse mit ffprobe",
+  "821fa43e26e238fe": "Windows, macOS, Linux. Dasselbe Projektformat. Dasselbe Ergebnis.",
+  "829051bc7b0a2e20": "Nein. Die Ausführung auf der CPU ist die plattformübergreifende Basis. Auf kompatibler Hardware kann jeder Verarbeitungsschritt TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO oder QNN nutzen, mit automatischem Fallback, wenn ein Provider oder eine Modellkombination nicht verfügbar ist.",
+  "82f70a50364b9d1d": "Zeitleiste",
+  "83a636fd4edd2f70": "220 ms",
+  "8466b4072e134859": "Pipeline",
+  "85962fdfb2bb766d": "Breite Hardwareunterstützung",
+  "861a366527caee7f": "Eine Workstation, nicht bloß eine Oberfläche für ein Modell.",
+  "863236a311da83e5": "Was passiert mit meinen Daten, wenn ich Trackdub deinstalliere?",
+  "8632e1f71130db0b": "Domäne, Anwendung, Inferenz, SDK und CLI werden unter Apache 2.0 veröffentlicht. Bei der Desktop-App und der Lizenzierungsschicht ist der Quellcode einsehbar.",
+  "8675abcc6bfb6c9c": "Sprecher zuordnen. Jedem eine Stimmreferenz zuweisen.",
+  "86c0c64ab3d35ba2": "API, Warteliste für Unternehmen",
+  "8780d6603f08b2d9": "Die Verfügbarkeit im Katalog und die Modellunterstützung bestimmen, ob ein Verarbeitungsschritt den QNN-Ausführungspfad nutzen kann.",
+  "87f08d8053749cc9": "Verifizierung abgelaufen. Bitte führen Sie sie erneut durch.",
+  "8855be12fc2f4d69": "Für den Launch vormerken",
+  "887be83f180b104e": "CLI",
+  "8abe68bc0e59790c": "−14.1 LUFS",
+  "8b2da7524e9c8d04": "Ja, manuelle Zuordnung Sprecher→Stimme",
+  "8c16445932c3c091": "Container",
+  "8d8d909099f728ec": "64 GB",
+  "8f34db7ec1fb1ab8": "SSD · 50 GB frei für Modell- und Engine-Cache",
+  "911c28b61c54fc49": "Schauen Sie bei jedem Verarbeitungsschritt unter die Haube.",
+  "913a5f5bc3ad1d5a": "Lesen →",
+  "922a35c6dca4ebd6": "Windows 11 · Intel",
+  "92d8a3e3d6941100": "macOS 14 Sonoma oder neuer. Apple Silicon empfohlen. Der CoreML-Ausführungspfad nutzt die Neural Engine; Intel-Macs verwenden den CPU-Ausführungspfad.",
+  "935a20793a00dc73": "Neu generiert · Tempo 0.94× · Pause 320 ms · nur diese Zeile",
+  "939029f6aac24ecf": "Häufige Fragen",
+  "93de8902b7a3be7f": "Kann ich auswählen, welchen Hardwarebeschleuniger Trackdub verwendet?",
+  "93f3113f477f8d8a": {
+    "d": {
+      "b": {
+        "one": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " Redebeitrag · 4.2s Referenz"
+          ],
+          "i": 2,
+          "t": "C2"
+        },
+        "other": {
+          "c": [
+            {
+              "i": 3,
+              "k": "_gt_n_3",
+              "v": "n"
+            },
+            " Redebeiträge · 4.2s Referenz"
+          ],
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "p"
+    },
+    "i": 1,
+    "t": "Plural"
+  },
+  "94dd445417b89798": "Schneller, vielseitiger NVIDIA-Ausführungspfad",
+  "9573917d101ff42d": "Ducking für Musik / SFX",
+  "9619b582cd03e49b": "Vorrangig lokal",
+  "97163091024e0bde": "Lautheit",
+  "9735baecc99c74b8": "mp4 + Stems",
+  "9756b09ffd8a55c6": "In Bearbeitung",
+  "975f63eb70759d08": "QNN",
+  "97cf3b0d42fcb93b": "Dauer",
+  "97f7dc350050087c": "macOS",
+  "983a52e1b633c340": "Konfiguration 02 · Für den Alltag",
+  "986935b281da8893": "Windows · jede DX12-GPU",
+  "987f6bc062f1c1c9": "[ Zeile neu generieren ] [ Alle Zeilen des Sprechers neu generieren ]",
+  "998a95f1c5cc46c0": {
+    "c": [
+      {
+        "c": "Volle Kontrolle in jedem Verarbeitungsschritt.",
+        "i": 2,
+        "t": "h2"
+      },
+      {
+        "c": "Prüfen Sie jede Zeile. Passen Sie jede Aufnahme an. Führen Sie nur das erneut aus, was sich geändert hat. Sie behalten jederzeit die Kontrolle.",
+        "i": 3,
+        "t": "p"
+      }
+    ],
+    "i": 1,
+    "t": "div"
+  },
+  "99ab764badc13bb8": "Architektur",
+  "99cc9fe75bc6ca8f": "Anforderungen",
+  "9aff26336546eab2": "Jedem erkannten Sprecher wird ein kurzer Referenzclip zugeordnet, den Sie prüfen oder ersetzen können. Der Verarbeitungsschritt zur Spracherzeugung nutzt diese Referenz: eine Stimme pro Person, nicht eine einzige „KI-Stimme“ für das gesamte Video. Die Referenzen bleiben auf Ihrer Festplatte.",
+  "9c6ade88deb99ba0": "Trackdub ist eine Desktop-Workstation zum Übersetzen, Vertonen und Mischen von Videos. Jeder Verarbeitungsschritt der Pipeline lässt sich einsehen, bearbeiten und erneut ausführen – vom Transkript bis zur fertigen Mischung. Ihre Medien verlassen Ihren Rechner nur, wenn Sie es erlauben.",
+  "9d5673ff5fec5a77": "12 Kerne oder mehr",
+  "9da0c7ba5ba09980": "Linux oder erweiterte Windows-Konfiguration · NVIDIA-GPU",
+  "9f79906a70ac933c": "Manifest",
+  "9f9f35ccb059f021": "Abb. 05 · Fallback-Reihenfolge pro Verarbeitungsschritt, von der schnellsten bis zur am breitesten unterstützten Option. Dargestellt ist die Reihenfolge, nicht der gemessene Durchsatz; Benchmarks werden vor v1 über DubBench veröffentlicht.",
+  "a16f0dd5a9a4bf17": "Werden im App-Datenverzeichnis gespeichert. In den Einstellungen löschbar.",
+  "a17c71d4c607b126": "Windows 11 24H2 (Build 26100)",
+  "a26bd62613991d46": "Kann ich Trackdub automatisieren?",
+  "a2f15d2ba928021a": "Programmgesteuerter Zugriff",
+  "a313b432baedf065": "Ihr Rechner",
+  "a322fa9cba3b0d35": "Windows · RTX 30/40/50",
+  "a3e136f0c08b64be": [
+    {
+      "c": "Sie ändern eine Zeile. Nur diese wird neu generiert.",
+      "i": 1,
+      "t": "h2"
+    },
+    {
+      "c": "Ändern Sie eine Zeile, wird die zugehörige Übersetzung als veraltet markiert. Die betroffene Sprachaufnahme wird zur Neugenerierung vorgemerkt. Alle anderen Zeilen bleiben genau so, wie sie waren: dieselbe Aufnahme, dasselbe Timing, dieselbe Mischung. Genau darum geht es.",
+      "i": 2,
+      "t": "p"
+    }
+  ],
+  "a49d4734f538c6f0": "Erkannte Sprecher",
+  "a5084e15af6429d7": [
+    {
+      "c": [
+        "Quelle · ",
+        {
+          "i": 2,
+          "k": "_gt_value_2",
+          "v": "v"
+        }
+      ],
+      "i": 1,
+      "t": "span"
+    },
+    {
+      "c": [
+        "Ziel · ",
+        {
+          "i": 4,
+          "k": "_gt_value_4",
+          "v": "v"
+        }
+      ],
+      "i": 3,
+      "t": "span"
+    }
+  ],
+  "a549e57a361efcfd": "Mischen",
+  "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
+  "a6ff5ae62f4e0491": "Am schnellsten auf unterstützter Hardware",
+  "a98bc616cbb633ad": "Abb. 06 · Die standardmäßigen Datenwege. Nichts überschreitet die gestrichelte Linie, es sei denn, Sie leiten es gezielt dorthin – für jeden Verarbeitungsschritt einzeln.",
+  "a9e01b356234a1aa": "Ausrichten, Musik absenken, die fertige Datei multiplexen.",
+  "aa0f9aa9f2d322af": "Werden nie hochgeladen. Dekodierung, Analyse und Export erfolgen lokal.",
+  "aa458fa097023a4e": "Bearbeitbare Skriptdokumente, Glossare und Sprecherzuordnungen.",
+  "aa6aa0776d2eb78f": "Werden im Ausgabeordner Ihres Projekts gespeichert. Sie gehören Ihnen und bleiben unter Ihrer Kontrolle.",
+  "aa78882e870cf9b2": "Bleibt auf dieser Seite der Linie",
+  "ab8d96b4c819d710": "Brauche ich eine GPU?",
+  "abbc11b9a760ec1f": "NVMe-SSD · 100 GB frei",
+  "ac59b9f0267c0eb3": "Modellcache",
+  "ac794cc44fcae3b6": "ONNX-Modelle und Engine-Caches. In den Einstellungen löschbar.",
+  "ad7d541bed3361d2": "Intel-Beschleunigung über den Katalog",
+  "ae00e5922a0d9149": "Nicht zutreffend",
+  "ae2c7d62cc279450": "E-Mail-Adresse ist zu lang",
+  "af847848672f3f8a": "Nur App-Version und Betriebssysteminformationen. Keine Medien, keine Projektdaten.",
+  "af8e9a47e1094565": "Ja. Sie können Übersetzung oder Spracherzeugung an einen von Ihnen konfigurierten Provider weiterleiten, während Import, Transkription, zeitliche Abstimmung, Mischung und der Rest des Projekts lokal bleiben.",
+  "b1302633b3229940": "Quellentrennung",
+  "b16f1d5008775285": "Bilder/s",
+  "b2d8a3c0391b2819": "ASR in der Ausgangssprache mit Zeitstempeln auf Wortebene. Das Transkript ist ein echtes, bearbeitbares Dokument, kein undurchsichtiges Zwischenergebnis. Korrigieren Sie hier ein Wort, und jeder nachfolgende Verarbeitungsschritt übernimmt die Änderung.",
+  "b327e926f814f8fc": "Mitgliedsabzeichen des NVIDIA Inception Program",
+  "b33497158ae56954": "Darf ruhig überdimensioniert sein ✓",
+  "b339c19dc70f4312": "Wird verwendet, wenn die passende native ONNX Runtime und die erforderlichen CUDA-Abhängigkeiten verfügbar sind.",
+  "b36eacddababc9b6": "Beschleunigt",
+  "b370e3ee964af29f": "CLI und SDK",
+  "b4829cbdd68a2c91": "Voraussetzung",
+  "b4ee73c27153c899": "Trackdub ist eine vorrangig lokal arbeitende Desktop-Workstation zur Synchronisation von Videos in andere Sprachen. Bearbeitbare Verarbeitungsschritte, deterministische Durchläufe – Ihre Medien bleiben auf Ihrem Rechner.",
+  "b6403816f110b442": "Immer verfügbar. Projekte lassen sich auch ohne Hardwarebeschleuniger abschließen.",
+  "b77ea82b4bf9fe64": "Sprache",
+  "b7b15ab6653f6eff": "Keine erforderlich. CPU-Inferenz oder Auslagerung rechenintensiver Verarbeitungsschritte an einen Cloud-Provider",
+  "b7bc36de32157704": "Wie werden Modelllizenzen gehandhabt?",
+  "b8115ae9b3917292": "NVIDIA Inception Program",
+  "b97c3e3196b4dab8": "Werden im Ausgabeordner Ihrer Wahl gespeichert.",
+  "bab590de844c94df": "Leitfaden zur KI-Synchronisation",
+  "bacd8e8d2e13c5e1": "CPU-Fallback",
+  "bb263cc8fed21a95": "32 GB",
+  "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (Build 19044) oder Windows 11",
+  "bcc9a4b1c42d2680": "Start",
+  "bdc029076778ded6": "Schnellste unterstützte Leistungsstufe",
+  "bdc544fff8b0161e": "Betriebssystem",
+  "bf4dbd7280164dbd": [
+    {
+      "i": 1,
+      "t": "Github"
+    },
+    " GitHub"
+  ],
+  "bfd26db3588a4a52": "Ja. Der automatische Modus wählt für jeden Verarbeitungsschritt den besten kompatiblen Provider, während Sie über eine Ausführungsrichtlinie Provider bevorzugen oder ausschließen können. Ein Verarbeitungsschritt kann auf einen Fallback zurückgreifen, ohne den Rest des Projekts zu verändern.",
+  "c0242706b34d90a6": "84% (VAD)",
+  "c0da923bb9251762": "Das absolute Minimum",
+  "c1348d46998fa2de": "8 GB",
+  "c1955dd729aa1afa": "Sie stehen auf der Liste.",
+  "c1d11fd61b62513e": "Ihre Festplatte, Ihre Dateien",
+  "c23d04f37cae3c25": "CoreML",
+  "c2f3340c5fc9d5b2": "Vorrangig lokale Synchronisation, Verarbeitungsschritt für Verarbeitungsschritt. Bearbeitbares Skript, Stimme pro Zeile, zeitliche Ausrichtung, Mischung: alles überprüfbar.",
+  "c31717190ed45ec7": "Komfortables Arbeiten mit 1080p-Projekten.",
+  "c3ad43fb8c725db5": "Konfiguration 01 · Nur CPU oder Cloud-Verarbeitung",
+  "c3bfb24e8ef886ac": "Dialog EN",
+  "c59720248f69d5aa": "Empfohlen",
+  "c80123f6301ac7c6": "Bearbeitbare lokale Dateien, dazu Glossar und Sprecherzuordnungen.",
+  "c98f874c1ffe70ad": "Medienanalyse",
+  "c9a29a4982e8f839": "Ja. Die CLI ist in jedem Tarif enthalten, auch in Free. Die Pipeline der App lässt sich auch per Skript steuern – für die Lokalisierung im Stapelbetrieb, für CI oder über das SDK für einen On-Premises-REST-Worker.",
+  "ca080a1d56d4716a": "Kurze Audioclips der Sprecher für das Stimmklonen.",
+  "ce083b4711793d10": "Windows oder Linux · NVIDIA RTX der Serien 30 / 40 / 50",
+  "cec3c8e41a4ec977": "Jenseits der Linie · nur mit ausdrücklicher Zustimmung",
+  "cf10d7f3d4f07e94": "Medien analysieren. Szenen, Stille und Sprache erkennen.",
+  "cf81ff9be4f2287b": "0.98×",
+  "d1e7c13a89a53ac8": [
+    "Für die kommerzielle Nutzung geeignet",
+    {
+      "i": 1,
+      "t": "br"
+    },
+    "in allen Tarifen ✓"
+  ],
+  "d2a4c751fe055ac5": "Nein",
+  "d3544a84f155f638": "Im Vergleich",
+  "d35a37d9003b221a": "Eine kurze Stimmreferenz pro Sprecher. Keine einheitliche „KI-Stimme“ für das ganze Video.",
+  "d42fd7212c18a22a": "SQLite-Projektzustand, Manifeste und Momentaufnahmen der Verarbeitungsschritte.",
+  "d47bcecde337c69a": "Betonung",
+  "d65fbc8cdb01c2d9": "Gezielt korrigieren – ohne alles neu zu machen",
+  "d6f8d0a9f97158d8": "Vorrangig lokal – als Karte dargestellt",
+  "d7153993667e9efb": [
+    {
+      "c": "Sechs Verarbeitungsschritte. Jeder bearbeitbar und erneut ausführbar.",
+      "i": 1,
+      "t": "h3"
+    },
+    {
+      "c": "Ein synchronisiertes Video entsteht nicht einfach auf Knopfdruck. Dahinter steht eine Kette von Entscheidungen: Was wurde gesagt, wie soll es in der Zielsprache lauten, mit welcher Stimme wird es gesprochen und wie fügt es sich in die Mischung ein? Trackdub macht diese Kette sichtbar, damit Sie jedes Glied prüfen und direkt anpassen können.",
+      "i": 2,
+      "t": "p"
+    },
+    {
+      "c": "Jeder Verarbeitungsschritt legt offen, welche Ergebnisse des vorherigen Schritts er benötigt. Wenn Sie das Transkript bearbeiten, wird die zugehörige Übersetzung als veraltet markiert. Wenn Sie die Stimmreferenz einer Person ändern, werden nur deren Zeilen neu generiert. Nichts wird unnötig neu berechnet.",
+      "i": 3,
+      "t": "p"
+    }
+  ],
+  "d7f57ed2b5c750b2": "Die Benutzeroberfläche entsteht rund um die Pipeline: Quellmedien, bearbeitbare Verarbeitungsschritte und der genaue Status jedes Durchlaufs an einem Ort.",
+  "d8f6c0f7ff99a277": "Plattformunabhängige Basis",
+  "d944bbb29cd94b9d": "Windows ARM64 · kompatibles Snapdragon-Gerät",
+  "d994b73a187805dd": {
+    "d": {
+      "b": {
+        "false": {
+          "c": "Menü",
+          "i": 2,
+          "t": "C2"
+        },
+        "true": {
+          "c": "Schließen",
+          "i": 2,
+          "t": "C2"
+        }
+      },
+      "t": "b"
+    },
+    "i": 1,
+    "t": "Branch"
+  },
+  "daea603e2b1cbaa0": "Nutzt Apple Neural Engine und GPU, sofern unterstützt",
+  "dbfe36d2b6baf944": "Trackdub gruppiert Sprachsegmente nach Sprechern. Diese Zuordnungen können Sie anschließend benennen, zusammenführen oder aufteilen. Jeder Sprecher erhält einen kurzen Referenzclip, an dem sich die Spracherzeugung orientiert: ein Stimmklon pro Person, nicht eine Stimme für das gesamte Video.",
+  "dc5d1e290a042f6d": "Wird ausgewählt, wenn Modell und RTX-Laufzeitumgebung kompatibel sind",
+  "dcd404de1af2eff3": "Kann die gesamte Pipeline offline laufen?",
+  "dd2f9d599b88a0e8": "Läuft lokal",
+  "dd3f019dd4a099fb": "Fragen",
+  "dea5973142beab92": "Beliebige 64-Bit-CPU mit x64- oder ARM64-Architektur",
+  "deb1b32812bbc1a1": "Sprache erzeugen",
+  "dee8a2bed5fa47ca": "Die Pipeline",
+  "def9cfcf29316966": "Klare Antworten.",
+  "df0baf9ef3d5fb71": "NVIDIA-Fallback, wenn TensorRT RTX nicht verfügbar ist",
+  "df66b859e1647302": "Dialog",
+  "df9230f45bba94a0": "Pause danach",
+  "e0315c1971520881": "Telemetrie",
+  "e05ad7807e2a4f20": "Vorrangig lokal arbeitende Desktop-Workstation für KI-Videosynchronisation unter Windows, macOS und Linux.",
+  "e251680f0235d1cd": "Die Übersetzung erfolgt zeilenweise, nicht dateiweise. Redewendungen, Namen und Fachbegriffe werden in einem Projektglossar hinterlegt. Das Zielskript behält die zeitliche Struktur der Quelle bei, damit sich spätere Verarbeitungsschritte daran ausrichten können.",
+  "e397bbee93c06e36": "Transkript und Übersetzung sind echte Dokumente mit Glossar, keine undurchsichtigen Zwischenergebnisse.",
+  "e3c60a8ba9fc76f6": "Beschleunigung über Qualcomm-NPU/GPU",
+  "e3ca3cddf328b767": [
+    "Ihre Frage ist noch offen? Schreiben Sie an ",
+    {
+      "c": "hello@trackdub.com",
+      "i": 1,
+      "t": "TextLink"
+    },
+    "."
+  ],
+  "e3ffbb156b9e1e20": "Ressourcen",
+  "e439b47a90578ee7": "Neugenerierung pro Zeile / Clip",
+  "e58a767100a9d293": "nicht erforderlich",
+  "e61504b1e7c2d5bb": "SFX",
+  "e649279548008790": "Standardmäßig deaktiviert · pro Projekt und Verarbeitungsschritt",
+  "e70890d72f30e576": "Ja, in jedem Tarif, auch Free. Exporte im Tarif Free tragen ein kleines Wasserzeichen und sind auf 5 Minuten begrenzt; bei Pro entfallen beide Einschränkungen. Laut Manifest ist jedes mitgelieferte Modell für die kommerzielle Nutzung geeignet. Modelle, die nur für Forschungszwecke zugelassen sind, werden daher niemals geladen.",
+  "e717c407a86d5f06": "CPU (ONNX Runtime)",
+  "e7d756ecad12dd76": "Fortsetzen",
+  "e8591734b1e56d65": "Schließen Sie die Sicherheitsprüfung unten ab, um sich in die Launch-Liste einzutragen.",
+  "e91e30033a833aaf": "Leistung",
+  "e953997d7b8c9c60": "Ja, Stimmklonen pro Clip oder Spur",
+  "ea124823bd95851a": "Originalreferenz",
+  "ea7c857d726ee352": "Video + Stems + Untertitel",
+  "eae6f55ed460a001": "Trackdub kann pro Verarbeitungsschritt TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN oder CPU auswählen. Legen Sie eine Auswahlregel fest oder überlassen Sie Trackdub die Auswahl. Die folgenden Leistungsstufen dienen als Orientierung; gemessene Benchmark-Ergebnisse werden vor der Veröffentlichung von v1 über DubBench bereitgestellt.",
+  "ec8e528936b96b22": "Sicherheit",
+  "ecb625bc5f1e5646": "Gleiches Projektmanifest + gleiche Modelle = gleiches Ergebnis. Jeder Verarbeitungsschritt protokolliert seine Eingaben.",
+  "ece15ce7955e5f0e": "Sie stehen auf der Liste. Wir benachrichtigen Sie per E-Mail, sobald Trackdub erscheint.",
+  "ed5e16b03e8717b7": "Plattformen",
+  "ed72225c302b8bb1": "Über den Katalog bereitgestellte Unterstützung für Intel-CPUs, -GPUs und -NPUs",
+  "eeb65e3e78be9c85": "Ungültige E-Mail-Adresse",
+  "ef8139080e5db3b2": "Server nicht erreichbar. Versuchen Sie es in Kürze noch einmal.",
+  "efc6741f5800696b": "Zero-Shot-TTS. Jede Zeile einzeln neu erzeugen.",
+  "f02b226d6de5f1f0": "Ein klarer, nachvollziehbarer Weg von den Quellmedien bis zur fertigen Mischung. Nichts bleibt verborgen.",
+  "f043b2c5d1f95e56": "bearbeitbares Transkript",
+  "f07aff8d64b7e77b": "Die Modellkompatibilität entscheidet, ob ein Verarbeitungsschritt weiterhin über CoreML ausgeführt wird oder auf die CPU zurückgreift.",
+  "f2cfd211a6a09388": "Wählen Sie in Trackdub eine Datei oder einen Ordner aus. Trackdub liest den Mediencontainer aus, extrahiert die Audiospur und erkennt Schnittgrenzen sowie Sprachaktivität. So entsteht die Grundlage für alle nachfolgenden Verarbeitungsschritte.",
+  "f2e393e1419f8c99": "Dokumentation",
+  "f310f1406a3ff9ff": [
+    {
+      "i": 1,
+      "k": "_gt_value_1",
+      "v": "v"
+    },
+    " von 06"
+  ],
+  "f6750fb4edac7f1e": "4K, lange Formate, viele Sprecher, keine Wartezeit.",
+  "f68afb6225ff5be8": [
+    {
+      "c": "Skript · Zeile 42",
+      "i": 1,
+      "t": "div"
+    },
+    {
+      "c": "S1 Anna · 00:42.180",
+      "i": 2,
+      "t": "div"
+    }
+  ],
+  "f75bd3576a170a71": "Apple Neural Engine + GPU",
+  "f76fe6fca89853f3": "Medien, Transkripte, Stimmreferenzen und generierte Audiodateien bleiben auf Ihrer Festplatte. Die Cloud schalten Sie pro Projekt und Verarbeitungsschritt ausdrücklich zu.",
+  "f7b8371dee79d7f5": "Trackdub-Startseite",
+  "f9097401d0cbdd63": "Stimm- und Instrumental-Stems werden getrennt und bleiben erhalten. Die Absenkung während des Dialogs erfolgt automatisch – oder manuell, wenn Sie möchten.",
+  "f98fad4920db864b": "Zeile 004",
+  "f9ddaeacc9c7163f": "E-Mail-Adresse eingeben",
+  "fa7a2f89ec8d765d": "Absenkung",
+  "fbc54fbbd428380b": "Speicherplatz",
+  "fc7d44df4ecd976d": "Zu {section} springen",
+  "fc89bf0e1baeb927": "E-Mail-Adresse",
+  "fcff74cf3de471e7": "Ausrichten",
+  "fd95fdbeaea41d3f": "Über den Katalog bereitgestellte AMD-GPU-Unterstützung für kompatible ONNX-Graphen",
+  "fdc137aa9519a441": "Quellmedien",
+  "fe59f0da51464140": "Glossar · 12 Begriffe festgelegt",
+  "ff0abbcce5b9f0f9": "Abwärtskompatibler Fallback für Intel-, AMD- und NVIDIA-Hardware; die Modellunterstützung variiert je nach Verarbeitungsschritt.",
+  "ff6fb67a9eeaeaff": "Durchlauf",
+  "ffccb8ef524b4cec": "Timecode bleibt erhalten",
+  "fffc2c92e40de515": "Projektglossar"
+}
