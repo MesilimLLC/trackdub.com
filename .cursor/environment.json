@@ -1,6 +1,6 @@
 {
   "name": "trackdub.com",
-  "install": "bun install",
+  "install": "bun install --frozen-lockfile",
   "egressAllowlist": [
     "registry.npmjs.org",
     "api.cloudflare.com",
