@@ -6,12 +6,12 @@
   "scripts": {
     "build:company": "bun company/build.tsx",
     "build:company:preview": "bun company/build.tsx --preview",
-    "dev:company": "bun run build:company:preview && wrangler dev --config company/wrangler.jsonc --port 8787",
+    "dev:company": "bun run build:company:preview && bun install --cwd company --frozen-lockfile && cd company && npx cf dev --port 8787 --host 127.0.0.1",
     "test:company": "bun test company/tests",
     "smoke:company": "node company/smoke.mjs",
     "check:company": "tsc --noEmit --project company/tsconfig.json",
-    "deploy:company:preview": "bun run build:company:preview && wrangler deploy --config company/wrangler.jsonc --env preview",
-    "deploy:company": "bun run build:company && wrangler deploy --config company/wrangler.jsonc --env production",
+    "deploy:company:preview": "bun run build:company:preview && bun install --cwd company --frozen-lockfile && cd company && npx cf deploy --mode preview",
+    "deploy:company": "bun run build:company && bun install --cwd company --frozen-lockfile && cd company && npx cf deploy --mode prod",
     "dev": "vite dev",
     "build": "vite build",
     "build:dev": "vite build --mode development",
@@ -24,6 +24,7 @@
     "stage:sites": "pwsh scripts/stage-sites.ps1",
     "agent:dns": "node scripts/apply-agent-dns.mjs",
     "build:sites-proxy": "node sites-proxy/build.mjs",
+    "deploy:sites-proxy": "bun install --cwd sites-proxy --frozen-lockfile && cd sites-proxy && npx cf deploy",
     "test:sites-proxy": "node --test sites-proxy/proxy.test.mjs",
     "test:web-bot-auth": "bun test src/lib/web-bot-auth/web-bot-auth.test.ts"
   },
@@ -96,6 +97,7 @@
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^5.2.0",
+    "cf": "^1.1.0",
     "drizzle-kit": "0.x",
     "drizzle-orm": "0.x",
     "eslint": "^9.32.0",
@@ -111,7 +113,7 @@
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
     "vite": "^8.0.16",
-    "wrangler": "^4.114.0"
+    "wrangler": "^4.173.1"
   },
   "overrides": {
     "esbuild": "^0.25.0",

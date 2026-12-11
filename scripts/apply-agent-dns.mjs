@@ -2,7 +2,7 @@
 /**
  * Apply DNS-AID HTTPS records + ensure Markdown for Agents for trackdub.com.
  *
- * Requires Wrangler OAuth or CLOUDFLARE_API_TOKEN with:
+ * Requires `cf auth login` or CLOUDFLARE_API_TOKEN with:
  * - Zone:Read, Zone:Edit (DNS)
  * - Zone Settings:Edit (content_converter)
  *
@@ -18,7 +18,7 @@ function api(path, { method = "GET", body } = {}) {
   const token = process.env.CLOUDFLARE_API_TOKEN;
   if (!token) {
     throw new Error(
-      "CLOUDFLARE_API_TOKEN is required (run wrangler login, or export a Zone-capable token)",
+      "CLOUDFLARE_API_TOKEN is required (run cf auth login, or export a Zone-capable token)",
     );
   }
   return fetch(`https://api.cloudflare.com/client/v4${path}`, {
@@ -81,15 +81,15 @@ async function enableMarkdownForAgents(zoneId) {
 }
 
 async function main() {
-  // Prefer freshly logged-in wrangler token if env token lacks zone perms.
+  // Verify cf auth session if available; API calls still use CLOUDFLARE_API_TOKEN.
   try {
-    const whoami = execSync("npx wrangler whoami", {
+    const whoami = execSync("npx cf auth whoami", {
       encoding: "utf8",
       stdio: ["ignore", "pipe", "pipe"],
     });
     console.log(whoami.split("\n").slice(0, 12).join("\n"));
   } catch {
-    console.warn("wrangler whoami failed; continuing with CLOUDFLARE_API_TOKEN");
+    console.warn("cf auth whoami failed; continuing with CLOUDFLARE_API_TOKEN");
   }
 
   const zoneId = await getZoneId();

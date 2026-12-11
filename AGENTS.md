@@ -21,7 +21,7 @@ TanStack Start / Vite / Bun / Cloudflare. Local: `bun install`, then `bun run de
 
 - Install with Bun (lockfile is `bun.lock`), not npm.
 - Secrets often needed for full local/cloud runs: `WEB_BOT_AUTH_PRIVATE_JWK` (`.dev.vars`), plus `TURNSTILE_SECRET`, `SITE_KEY`, `RESEND_API_KEY` (`.env`). Put these in Cursor Secrets for cloud agents; do not commit values.
-- Deploy path: `bun run deploy` (build + wrangler). Prefer verifying with `bun run build` in agents unless deploy is explicitly requested.
+- Deploy path: `company/` (`deploy:company`, `deploy:company:preview`) and `sites-proxy/` (`deploy:sites-proxy`) use `cf` (`cloudflare.config.ts` + `@cloudflare/vite-plugin`); the root Nitro site (`trackdub-website`) deploys via `bun run deploy` (`bun run build && wrangler deploy --config .output/server/wrangler.json`) with `cf` for secrets and account/DNS commands. Prefer verifying with `bun run build` in agents unless deploy is explicitly requested.
 
 ## Website reliability
 
