@@ -94,7 +94,7 @@ try {
 if (-not (Test-Path .\.output\server\index.mjs)) { throw 'Build did not produce .output\server\index.mjs — check bun build errors above.' }
 
 # ---------- 4. Workers secrets ----------
-Step 'Workers secrets — each value piped to `wrangler secret put` via stdin'
+Step 'Workers secrets — each value piped to `cf workers secrets update` via stdin'
 $secretSpec = @(
     @{ Name = 'TURNSTILE_SECRET'  }
     @{ Name = 'RESEND_API_KEY'    }
