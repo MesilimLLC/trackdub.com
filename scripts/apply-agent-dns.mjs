@@ -11,7 +11,10 @@
  */
 import { execSync } from "node:child_process";
 
-const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID || "21cac5947e11018d571c18792118b8b0";
+const ACCOUNT_ID = process.env.CLOUDFLARE_ACCOUNT_ID;
+if (!ACCOUNT_ID) {
+  throw new Error("CLOUDFLARE_ACCOUNT_ID is required");
+}
 const ZONE_NAME = "trackdub.com";
 
 function api(path, { method = "GET", body } = {}) {
