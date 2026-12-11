@@ -1,4 +1,4 @@
-# =============================================================================
+﻿# =============================================================================
 # scripts/setup-deploy.ps1
 #
 # End-to-end Cloudflare Workers deploy for trackdub.com:
@@ -7,8 +7,8 @@
 #      — each via Read-Host -AsSecureString, never written to chat
 #   3. bun run build  (VITE_TURNSTILE_SITE_KEY inlined by Vite)
 #   4. Workers secrets: TURNSTILE_SECRET, RESEND_API_KEY, RESEND_FROM_EMAIL
-#      — values piped to `wrangler secret put` via stdin
-#   5. wrangler deploy --config .output/server/wrangler.json
+#      — values piped to `cf workers secrets update` via stdin
+#   5. wrangler deploy --config .output/server/wrangler.json (Nitro build output)
 #   6. Parse *.workers.dev URL; probe POST /api/waitlist with a dummy Turnstile
 #      token (expected: 403 with error="Verification failed" — proves the worker
 #      is live AND the TURNSTILE_SECRET binding works AND the route is reachable)
@@ -94,7 +94,7 @@ try {
 if (-not (Test-Path .\.output\server\index.mjs)) { throw 'Build did not produce .output\server\index.mjs — check bun build errors above.' }
 
 # ---------- 4. Workers secrets ----------
-Step 'Workers secrets — each value piped to `wrangler secret put` via stdin'
+Step 'Workers secrets — each value piped to `cf workers secrets update` via stdin'
 $secretSpec = @(
     @{ Name = 'TURNSTILE_SECRET'  }
     @{ Name = 'RESEND_API_KEY'    }
@@ -109,17 +109,17 @@ foreach ($s in $secretSpec) {
         'WEB_BOT_AUTH_PRIVATE_JWK' { 'WEB_BOT_AUTH_PRIVATE_JWK (Ed25519 private JWK JSON, one line)' }
     }
     $value = Read-Secret -Prompt $prompt
-    Write-Host "  -> wrangler secret put $($s.Name) ..." -ForegroundColor Gray
-    # Pipe the value into wrangler's stdin. wrangler reads the secret from
-    # stdin when no --text flag is given. The plaintext lives in
-    # process memory just for this invocation; nothing hits a file.
-    $value | & npx wrangler secret put $s.Name 2>&1 | Out-Host
-    if ($LASTEXITCODE -ne 0) { throw "wrangler secret put $($s.Name) failed (exit $LASTEXITCODE)" }
+    Write-Host "  -> cf workers secrets update $($s.Name) ..." -ForegroundColor Gray
+    # Pipe the value into cf's stdin. The plaintext lives in process memory
+    # just for this invocation; nothing hits a file.
+    $value | & npx cf workers secrets update $s.Name --worker trackdub-website --type secret_text 2>&1 | Out-Host
+    if ($LASTEXITCODE -ne 0) { throw "cf workers secrets update $($s.Name) failed (exit $LASTEXITCODE)" }
     # Best-effort scope scrub: drop reference so GC can collect.
     Remove-Variable value -ErrorAction SilentlyContinue | Out-Null
 }
 
 # ---------- 5. Deploy ----------
+# Nitro emits .output/server/wrangler.json, so root deploy uses Wrangler.
 Step 'Deploy (wrangler deploy --config .output/server/wrangler.json)'
 $deployLines = @()
 & npx wrangler deploy --config .output/server/wrangler.json 2>&1 | ForEach-Object {

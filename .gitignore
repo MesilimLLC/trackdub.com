@@ -26,6 +26,8 @@ dist-ssr
 
 # Wrangler / Cloudflare
 .wrangler/
+.cloudflare/
+.vite-out/
 .dev.vars
 
 # Editor directories and files
