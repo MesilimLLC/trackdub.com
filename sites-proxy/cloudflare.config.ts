@@ -1,7 +1,5 @@
 import { defineConfig, defineWorker } from "cf/config";
 
-const accountId = "21cac5947e11018d571c18792118b8b0";
-
 const proxyWorker = defineWorker({
   name: "trackdub-dev-proxy",
   entrypoint: "./index.js",
@@ -18,6 +16,5 @@ const proxyWorker = defineWorker({
 });
 
 export default defineConfig({
-  accountId,
   worker: proxyWorker,
 });

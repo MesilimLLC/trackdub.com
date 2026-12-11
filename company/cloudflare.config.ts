@@ -1,7 +1,5 @@
 import { bindings, defineConfig, defineWorker } from "cf/config";
 
-const accountId = "21cac5947e11018d571c18792118b8b0";
-
 const previewWorker = defineWorker({
   name: "mesalim-company-preview",
   entrypoint: "./worker.mjs",
@@ -44,8 +42,8 @@ const productionWorker = defineWorker({
 export default defineConfig(({ mode }) => {
   switch (mode) {
     case "prod":
-      return { accountId, worker: productionWorker };
+      return { worker: productionWorker };
     default:
-      return { accountId, worker: previewWorker };
+      return { worker: previewWorker };
   }
 });
