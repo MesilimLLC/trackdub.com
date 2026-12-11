@@ -17,9 +17,7 @@ const ZONE_NAME = "trackdub.com";
 function api(path, { method = "GET", body } = {}) {
   const token = process.env.CLOUDFLARE_API_TOKEN;
   if (!token) {
-    throw new Error(
-      "CLOUDFLARE_API_TOKEN is required (export a Zone-capable token)",
-    );
+    throw new Error("CLOUDFLARE_API_TOKEN is required (export a Zone-capable token)");
   }
   return fetch(`https://api.cloudflare.com/client/v4${path}`, {
     method,
