@@ -7,7 +7,7 @@
 #      — each via Read-Host -AsSecureString, never written to chat
 #   3. bun run build  (VITE_TURNSTILE_SITE_KEY inlined by Vite)
 #   4. Workers secrets: TURNSTILE_SECRET, RESEND_API_KEY, RESEND_FROM_EMAIL
-#      — values piped to `cf workers secrets update` via stdin
+#      — values piped to `wrangler secret put` via stdin
 #   5. wrangler deploy --config .output/server/wrangler.json (Nitro build output)
 #   6. Parse *.workers.dev URL; probe POST /api/waitlist with a dummy Turnstile
 #      token (expected: 403 with error="Verification failed" — proves the worker
@@ -71,7 +71,7 @@ if (-not (Test-Path .\migrations))    { throw 'migrations/ missing in repo root.
 
 # ---------- 2. Read credentials ----------
 Step 'Read credentials (each via SecureString)'
-$cfToken    = Read-Secret 'CLOUDFLARE_API_TOKEN (Account: D1:Edit on account 21cac5947e11018d571c18792118b8b0)'
+$cfToken    = Read-Secret 'CLOUDFLARE_API_TOKEN (needs D1:Edit and Workers Scripts:Edit on the target account)'
 $cfAccount  = Read-Secret 'CLOUDFLARE_ACCOUNT_ID'
 
 $siteKeyDefault = '0x4AAAAAAD9pNIBkKRhSY098'
@@ -109,11 +109,12 @@ foreach ($s in $secretSpec) {
         'WEB_BOT_AUTH_PRIVATE_JWK' { 'WEB_BOT_AUTH_PRIVATE_JWK (Ed25519 private JWK JSON, one line)' }
     }
     $value = Read-Secret -Prompt $prompt
-    Write-Host "  -> cf workers secrets update $($s.Name) ..." -ForegroundColor Gray
-    # Pipe the value into cf's stdin. The plaintext lives in process memory
+    Write-Host "  -> wrangler secret put $($s.Name) ..." -ForegroundColor Gray
+    # cf workers secrets update only accepts the value as a CLI flag (visible in process
+    # lists), so pipe it into wrangler's stdin instead. The plaintext lives in process memory
     # just for this invocation; nothing hits a file.
-    $value | & npx cf workers secrets update $s.Name --worker trackdub-website --type secret_text 2>&1 | Out-Host
-    if ($LASTEXITCODE -ne 0) { throw "cf workers secrets update $($s.Name) failed (exit $LASTEXITCODE)" }
+    $value | & npx wrangler secret put $s.Name --name trackdub-website 2>&1 | Out-Host
+    if ($LASTEXITCODE -ne 0) { throw "wrangler secret put $($s.Name) failed (exit $LASTEXITCODE)" }
     # Best-effort scope scrub: drop reference so GC can collect.
     Remove-Variable value -ErrorAction SilentlyContinue | Out-Null
 }
