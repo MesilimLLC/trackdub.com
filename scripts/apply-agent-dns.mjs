@@ -2,7 +2,7 @@
 /**
  * Apply DNS-AID HTTPS records + ensure Markdown for Agents for trackdub.com.
  *
- * Requires CLOUDFLARE_API_TOKEN with:
+ * Requires CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN with:
  * - Zone:Read, Zone:Edit (DNS)
  * - Zone Settings:Edit (content_converter)
  *
