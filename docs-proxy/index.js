@@ -20,6 +20,10 @@ const FORWARDED_REQUEST_HEADERS = [
   // Conditional headers let Docs7 answer 304 for assets the browser already has.
   "if-none-match",
   "if-modified-since",
+  // Range requests must reach Docs7, or it answers 200 and drops the 206 path
+  // the response allowlist already advertises (Accept-Ranges, Content-Range).
+  "if-range",
+  "range",
 ];
 
 // Only these upstream response headers are applied to the docs subdomain
@@ -143,7 +147,10 @@ function markdownResponse() {
 // POST answered with 301/302/303 is re-issued as GET, so it is not a repeat.
 function redirectRepeatsRequest(status, method) {
   if (status === 307 || status === 308) return true;
-  if ([301, 302, 303].includes(status)) return method === "GET" || method === "HEAD";
+  // 301/302 turn only POST into GET; every other method is re-issued unchanged.
+  if (status === 301 || status === 302) return method !== "POST";
+  // 303 turns every method except GET/HEAD into GET.
+  if (status === 303) return method === "GET" || method === "HEAD";
   return false;
 }
 
@@ -156,7 +163,11 @@ function rewriteLocation(location, upstreamUrl) {
   const path = subdomainPathFor(target.pathname) + target.search + target.hash;
   // Root-relative Locations stay relative to the docs subdomain; anything else
   // gets the public docs origin.
-  if (location.startsWith("/") && !location.startsWith("//")) return path;
+  // A path that begins with // would become a protocol-relative Location, which
+  // browsers resolve off-site, so it takes the absolute public-origin branch.
+  if (location.startsWith("/") && !location.startsWith("//") && !path.startsWith("//")) {
+    return path;
+  }
   return `${DOCS_PUBLIC_ORIGIN}${path}`;
 }
 
