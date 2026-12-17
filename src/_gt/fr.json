@@ -1,4 +1,6 @@
 {
+  "025110e6170b5e1d": "Les messages d’erreur précisent l’étape et la cause, au lieu d’afficher un simple « échec ».",
+  "027505f342265e49": "Critère",
   "02a0af296b97b348": "DirectML · RTX 4070",
   "03209b6468868fb3": "Lorsque vous relancez le même projet, les étapes déjà terminées sont ignorées ; seules celles concernées par des modifications sont réexécutées.",
   "03478bc79a30868f": "Corps de requête non valide",
@@ -8,6 +10,7 @@
   "03d39c2a87cfc100": "L’absence d’un fournisseur d’exécution pour une étape ne bloque pas le reste du pipeline : chaque étape choisit le fournisseur d’exécution le plus rapide compatible avec votre matériel et utilise sa propre solution de repli si nécessaire.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "API REST",
+  "04c5c72935b08474": "Le doublage par IA repose sur une chaîne de modèles qui transcrit la parole source, la traduit, identifie les locuteurs, génère les voix dans la langue cible et les mixe avec la musique et les effets d’origine. C’est un pipeline, pas un modèle unique.",
   "04cfd026df901620": "Voix générée",
   "05bb03bf4194da4c": "Chaque étape en détail",
   "0630509589f2bdd4": [
@@ -22,9 +25,11 @@
   "07c6be9ddc56c453": "Aucun accélérateur requis ; chaque étape dispose d’une solution de repli sur processeur. Un disque dur convient aussi ; il vous fera simplement patienter.",
   "086a65b9b3596a35": "Génération vocale adaptée à chaque locuteur",
   "08ba55da520606c4": "La solution de repli s’applique à chaque étape, pas à l’ensemble du projet.",
+  "09d8c79151086e55": "Atténuez les dialogues d’origine, conservez la musique et les effets, et générez un aperçu pour juger concrètement du résultat. Un mixage qui tient compte des stems fait toute la différence entre une démo et un livrable. Exportez une vidéo multiplexée, des stems ou des sous-titres à partir du même état du projet.",
   "09dddf11b89ce71e": "Références vocales",
   "0b5795833e7da810": "Moteur open-core",
   "0b91bed6338818a6": "En local par défaut",
+  "0c0b9d002f59cc89": "Oui — c’est tout l’intérêt d’un processus donnant la priorité au traitement local. Les médias, les transcriptions et les empreintes vocales restent sur votre machine. Le recours au cloud doit être activé explicitement pour chaque projet et chaque étape : il ne se fait jamais à votre insu.",
   "0c1c3c83a17f1148": "Haut de gamme",
   "0c56aa61e7ca3a68": "Contrôle",
   "0c66f54d3cffeb14": "Linux",
@@ -57,6 +62,8 @@
   "16fe64c5bf428e81": "Chargement de Trackdub en cours",
   "1756a7226ae6678d": "Autres plateformes · informations provisoires jusqu’à la sortie des versions correspondantes",
   "17b186b90b83e27a": "La station de travail",
+  "18a1170b665be141": "Le doublage par IA en 2026 : guide pratique du doublage vidéo par IA avec priorité au traitement local",
+  "19632a3d867c9f34": "Transcription par IA (RAP)",
   "19f3a5477f99b4ad": "Trackdub sur GitHub",
   "1a55f3b76f962dfd": "42 détectées",
   "1b077b1769298ec1": "Multiplateforme",
@@ -95,9 +102,11 @@
   "22a7e24957e1c710": "alignement sur la timeline",
   "2300f014980eba11": "Rapports de plantage anonymes et compteurs d’utilisation.",
   "239b1d7ba8a69c10": "TensorRT RTX",
+  "2446be46629bd64d": "Tout ce qui se passe entre une vidéo source et un doublage finalisé : le fonctionnement du doublage vidéo par IA moderne, étape par étape, les problèmes rencontrés et les raisons qui poussent les équipes exigeantes à délaisser les services cloud pour des logiciels de doublage par IA sur des stations de travail locales.",
   "255624ca3232b204": "Oui",
   "2570c2c3175e864e": "TA par ligne",
   "25dd91edfcaeec74": "Générer les voix",
+  "26388507461dac72": "Tâches pouvant être reprises, erreurs classées par type",
   "26b4fdd970ea51df": "Oui. Une fois les modèles sélectionnés téléchargés, toutes les étapes incluses peuvent s’exécuter sans connexion Internet. Le recours à des services hébergés de traduction ou de génération vocale est facultatif et se configure étape par étape.",
   "270517c5563ceb16": "16 Go+",
   "271fddf3b3ba1735": "La documentation de référence complète de l’API et du SDK sera disponible avec la v1.",
@@ -137,6 +146,7 @@
     "t": "Branch"
   },
   "295fd6f0c4504c8f": "référence vocale par locuteur",
+  "29c7b9517cd0882f": "Traduisez la transcription dans la langue cible en tenant compte du contexte : expressions idiomatiques, registre, texte à l’écran et glossaire de marque. La TA mot à mot produit des doublages peu naturels. Les meilleurs outils vous permettent de verrouiller la terminologie, de réécrire une réplique pour en ajuster la longueur et de régénérer uniquement l’audio de cette réplique.",
   "29dcd99873ec9c92": [
     {
       "c": "Forme d’onde",
@@ -152,6 +162,7 @@
   "2a4ef55be53e8064": "Débit",
   "2a7772ce43199a72": "Recherche de mises à jour",
   "2a85b1847d2c7ecd": "Génération automatique · débit 1.00× · pause 200 ms",
+  "2b1578b4f284325e": "Afficher un aperçu de la liste de contrôle au format PDF dans un nouvel onglet",
   "2b78708c991661e1": "−9 dB",
   "2bc314b37d0e9f74": "Quels systèmes d’exploitation sont pris en charge ?",
   "2c9f15303f6643dd": "Fournisseur",
@@ -176,6 +187,7 @@
     " et nous vous tiendrons au courant des prochaines disponibilités."
   ],
   "2d19d0cfa26ba12a": "Export",
+  "2d2957593e33dc4d": "Les sous-titres coûtent moins cher et préservent l’interprétation d’origine, mais ils ne conviennent pas lorsque le public ne peut pas ou ne veut pas lire. Le doublage par IA touche un public plus large et permet de garder les yeux sur l’image, mais il nécessite de pouvoir intervenir à chaque étape pour ajuster les noms, le ton et le calage temporel. De nombreuses équipes livrent les deux : un mixage doublé pour l’immersion et des sous-titres pour l’accessibilité.",
   "2d2966dae08925dd": "Toujours disponible comme solution de repli pour chaque étape. Il y a toujours une option qui fonctionne.",
   "2da1d208a1f62245": "Tous les modèles inclus sont répertoriés dans un seul fichier JSON, avec leur catégorie de licence et leur somme de contrôle.",
   "2e9d2135995807a9": "Données",
@@ -186,8 +198,16 @@
     "i": 1,
     "t": "TextLink"
   },
+  "2f4dd3225835bdf6": "Trackdub est une station de travail sur votre ordinateur conçue autour de cette philosophie : le doublage par IA doit être un pipeline que vous pilotez, pas un service auquel vous vous soumettez. Déposez un extrait, choisissez une langue cible et Trackdub exécute l’importation, la RAP, la traduction, la diarisation, le doublage vocal par IA et le mixage sous forme d’étapes distinctes que vous pouvez examiner. Corrigez une réplique, réattribuez un locuteur, changez une voix : le reste du projet demeure intact. Vos médias restent en local, sauf si vous choisissez explicitement d’utiliser un modèle cloud pour une étape.",
+  "2fc600d10c1557df": "Station de travail locale de doublage par IA",
+  "31059e40f46dc26a": "Comment doubler une vidéo avec l’IA dans Trackdub",
   "3125988b84a40c72": "Priorité au traitement local : liste de contrôle",
   "3148fc80764202cb": "OpenVINO",
+  "314bd8cd0d81f926": {
+    "c": "Guides",
+    "i": 1,
+    "t": "Link"
+  },
   "315aed33dad15199": "Point de vigilance",
   "3188bc3b3c4508bc": "Politique de confidentialité",
   "31a622009903ebec": "Texte cible et référence vocale facultative du locuteur pour la TTS hébergée.",
@@ -233,6 +253,7 @@
   "3ba5a300a6a271ce": "Utilisées uniquement pour le projet concerné. Jamais utilisées pour entraîner un modèle partagé.",
   "3bbcc1b826fef537": "Rapide",
   "3bc8dd7d2340512c": "Carte de catégorie RTX 4080 / 5080, accélération TensorRT RTX",
+  "3c584fd0acfe083d": "Comment fonctionne le doublage vidéo par IA : les six étapes",
   "3c7878007372b763": "Principale",
   "3c888047e68f562f": "Regrouper les locuteurs et attribuer une référence vocale à chacun.",
   "3d1cb4b814c349c9": "Cette adresse e-mail ne semble pas valide",
@@ -241,6 +262,7 @@
   "4108e654e13ef1b3": "Non publié",
   "41241bc65cc3d32e": "Windows 11 · AMD",
   "428bdce2dc352e82": "Synthèse vocale zero-shot par locuteur. Chaque réplique peut être régénérée indépendamment.",
+  "42f8084e45cb816a": "Le doublage par IA en 2026 : guide pratique du doublage vidéo par IA avec priorité au traitement local",
   "437267056f31a29d": "Locuteur 3",
   "43891478559ffda6": [
     {
@@ -274,9 +296,12 @@
   "44a3e68a9641b4e2": "CUDA",
   "451bb96ccd44f765": "Presse",
   "45359caf253a59ff": "Fonctionne sur le matériel que vous possédez déjà.",
+  "457ade94a7cd01fa": "Contrôle",
   "45a57bd6318573e9": "Restent sur le disque. Jamais utilisés pour entraîner un modèle partagé.",
+  "45f39c3c6b731ff4": "Liste de contrôle du processus de doublage avec priorité au traitement local",
   "46b3ecaee4e561b9": "Windows, macOS ou Linux · x64 ou ARM64",
   "472f3c7b3f5aacbc": "Voici une première version de la documentation : utilisation de la CLI, étapes du pipeline, fournisseurs d’exécution et manifeste des modèles. Une documentation de référence complète sera disponible avec la v1.",
+  "486a9630739933dc": "Les critères à examiner",
   "48920a14ef7ae776": "Impossible de vous inscrire à la liste. Réessayez dans un instant.",
   "48b66c2610828825": "Au démarrage · peut être désactivée",
   "4969e01042a603e2": "Animations : désactivées",
@@ -323,21 +348,27 @@
     "."
   ],
   "4cf18c29e3312244": "Après modification du texte et de la prosodie",
+  "4cf65c4757d3116e": "Fiabilité",
   "4d487f2802c108e8": "Trackdub face aux méthodes de doublage habituelles.",
   "4dc294516110b2e5": "Installation via le catalogue de fournisseurs d’exécution Windows ML ; la disponibilité dépend du modèle et de l’appareil.",
   "4e3d435e7527af7e": "Windows · tout GPU DirectX 12 · 4 Go+ de VRAM",
   "4ec1d9a36249339a": "Le pipeline de l’application est aussi pilotable par script pour le traitement par lots, l’intégration continue ou l’automatisation sur site.",
+  "4f09b30cf74d67cd": "Télécharger la liste de contrôle du processus de doublage avec priorité au traitement local (PDF, 2 pages)",
   "50432d6e58445081": "Manifeste ouvert",
   "50a08c6237d2e48f": "Audio généré",
   "50a58212955a60e0": "fusion / séparation manuelles",
   "50fa11060f20e18d": "Windows 11 24H2+ · GPU AMD pris en charge",
   "510a4af3e34cb659": "Transcription source au calage temporel précis, avec tours de parole.",
+  "514b848341235dca": "Le doublage vocal par IA est-il assez précis pour un usage professionnel ?",
   "5156a11ec0daa5ea": "Chaque modèle inclus figure dans le manifeste des modèles avec sa source, sa somme de contrôle et ses conditions d’utilisation commerciale. Les modèles dont la licence est inconnue ou réservée à la recherche ne sont pas considérés comme suffisamment sûrs pour être inclus par défaut.",
   "517bf0e864bad7d7": "Une station de travail sur votre ordinateur pour le doublage vidéo. Priorité au traitement local. Tout est modifiable à chaque étape.",
   "5197d57d1ffb829e": "Relancer la vérification de sécurité",
   "51aa36f9ad2a3e24": "Régénération par ligne",
   "52034386af0a797b": "Voix",
+  "532d77c8c89a8d06": "Puis-je doubler une vidéo par IA en local sur mon propre PC ?",
+  "53d2443383a9badb": "Modèle tarifaire",
   "547abd8510b16bb8": "Vidéo/audio d’origine, médias proxy et stems extraits.",
+  "5486226051f539f2": "Guide · Doublage par IA",
   "54879ca6890a9be8": "Manifeste des modèles",
   "54f51c0121b7c017": "Chaque modèle inclus est explicitement indiqué. Rien à deviner.",
   "555d5c129ec890df": [
@@ -352,9 +383,13 @@
       "t": "span"
     }
   ],
+  "5579b6a28cf9f38f": "Doublage par IA ou sous-titres : que choisir ?",
   "5638b0d2c53d3fa4": "La CLI exécute le même pipeline que l’application de bureau.",
   "5692b3d251f7d53a": "Étape",
+  "5736fb340a55163c": "Partage et adaptation libres avec mention de la source.",
   "57e1641e95b5e917": "Régénérez une ligne vocale, les lignes d’un locuteur ou une étape. Inutile de relancer tout le projet pour une petite correction.",
+  "57e3ece38aecbc17": "Le doublage par IA en local préserve-t-il la confidentialité de mes vidéos ?",
+  "57e80016962f2b2f": "Chaque étape est modifiable, pas seulement la sortie finale.",
   "57ec1d3c4e44ffcb": "scènes",
   "58b9d79f2aaf054d": "Forcez l’arrêt de l’application en pleine exécution. Rouvrez le projet. Reprenez là où vous en étiez, après la dernière étape terminée.",
   "5ad6ef4b7b4fda44": {
@@ -405,8 +440,12 @@
   "5c36c8ddca31e3ef": "Trackdub vous intéresse ? Inscrivez-vous à la liste de lancement pour savoir en priorité quand les téléchargements, les notes de version et les invitations à l’avant-première seront disponibles.",
   "5c51a6d3fd1b9942": "Le clonage vocal par locuteur génère chaque ligne en respectant sa durée cible. La prosodie est modifiable (débit, accentuation, pauses), et chaque ligne peut être régénérée indépendamment sans refaire le reste.",
   "5c86c5aa18fd9ded": "Solution de repli sur processeur, toujours disponible",
+  "5cddcb52d44a0a9c": "Les limites, sans détour",
   "5cf58c81cc989ecb": "Doublez cette vidéo en espagnol. Gardez la musique d’origine. Régénérez la ligne 42 avec une prosodie plus lente. Livrez le tout avant le déjeuner.",
   "5dde67a3df456d8a": "mp4 / h264 / aac",
+  "5e521a6cb0292211": "Si vous devez livrer d’ici demain matin une vidéo face caméra avec une synchronisation parfaite des lèvres en vingt langues, une solution cloud axée sur la synchronisation labiale peut être un bon point de départ. Si vous devez livrer une saison couverte par un accord de confidentialité, avec maîtrise du glossaire et corrections par ligne, une station de travail de doublage audio avec priorité au traitement local est le choix durable.",
+  "5ed19c3790ec25c7": "Restent sur votre machine, sauf accord explicite de votre part",
+  "5eef6d5b0f42ffd7": "Synthétisez chaque réplique avec une voix adaptée au locuteur et au temps disponible dans le plan. La prosodie, le débit et l’identité vocale comptent davantage que la seule clarté. Les processus professionnels permettent de régénérer une seule prise sans avoir à recalculer les répliques voisines ni le mixage.",
   "5f56c5e0a555440f": "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · processeur",
   "5f62877b100726c0": "10 Go pour l’application + les modèles inclus",
   "5fb141a999fb5a80": "Trackdub est conçu pour Windows, macOS, et Linux avec un même format de projet. Les fournisseurs d’accélération disponibles varient selon le système d’exploitation et le matériel, mais l’exécution sur processeur reste la solution de repli commune à toutes les plateformes.",
@@ -434,14 +473,21 @@
     }
   ],
   "642459faa47a5674": "Mémoire vive",
+  "64552c3e26c92704": "Oui. Un GPU grand public récent avec DirectML ou TensorRT RTX exécute toute la chaîne de doublage vidéo par IA — RAP, traduction, TTS et mixage — plus vite qu’en temps réel. Le processeur constitue une solution de repli qui permet aussi de travailler sur un ordinateur portable pour les tâches plus courtes.",
+  "647558003c5ba85a": "Traduction par IA",
   "6487c80ab6bb1372": "Clonage vocal par locuteur",
+  "6493abc423975d00": "Les outils cloud facturent généralement chaque minute de sortie, souvent aussi longtemps que vous les utilisez. Le doublage traditionnel en studio peut coûter des dizaines de dollars par minute finalisée. L’offre Free de Trackdub comporte un filigrane et se limite à cinq minutes ; la licence Pro coûte $149 en paiement unique et permet des traitements locaux illimités, sans frais à la minute.",
   "64e3491a7ce31a52": "Traduction",
+  "6501acd419fa3211": "Service de doublage par IA dans le cloud",
+  "65623c67b52b5921": "Diarisation et attribution des locuteurs",
   "65964946aced5181": "Processeur",
   "65dc536dc401c7bb": "Développeurs",
+  "6604334a5c5732bc": "Une liste de contrôle imprimable, étape par étape, pour livrer des vidéos doublées par IA sans perdre le contrôle. Huit sections couvrent l’importation, la RAP, la traduction, la diarisation, la TTS, le mixage, la fiabilité et la confidentialité — chaque point correspond à une vérification concrète à effectuer avant de considérer un pipeline comme prêt pour la production.",
   "664bbd27d3635e35": "Jamais envoyés en ligne. Vous choisissez le dossier et pouvez le vider à tout moment.",
   "665cbb7042a42206": "Traduire",
   "66769786996a90cd": "DirectML",
   "6686cba3be3db999": "Fond musical",
+  "668d43c9f227822c": "Qu’est-ce que le doublage par IA ?",
   "66bd3142519d2858": "Traduction dans le cloud",
   "66d40eb84aa4527e": {
     "c": "Tarifs détaillés, conditions de licence et FAQ →",
@@ -462,10 +508,19 @@
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · processeur, GPU ou NPU Intel pris en charge",
   "6825c3e780614781": "La page que vous recherchez n’existe pas ou a été déplacée.",
   "68c537cb4a6497af": "Installation via le catalogue de fournisseurs d’exécution Windows ML ; utilisation limitée aux étapes compatibles.",
+  "68f95bfabbf06b23": "Définir un nouveau processus local de doublage par IA en partant de zéro.",
   "69d573c65565933e": "Traduire",
   "69fc026b1720d5c2": "Impossible d’enregistrer l’adresse e-mail",
   "6a48fd0a37e725a1": "Mentions légales",
   "6a99520c3c666d84": "Transcription modifiable",
+  "6afd6051dbdb2685": [
+    {
+      "c": "Suites de montage avec fonctions de doublage simples",
+      "i": 1,
+      "t": "strong"
+    },
+    " (de type Descript) : formats courts dans un environnement de montage existant, plutôt que localisation à grande échelle."
+  ],
   "6b6a99f6ee7ce3e1": {
     "c": "Effectuez la vérification de sécurité pour activer le bouton d’inscription.",
     "d": {
@@ -554,6 +609,7 @@
   "70cd10ee2e0047bf": "référence de sonie (LUFS)",
   "73e2485222d94b65": "Texte source des lignes que vous envoyez à un fournisseur de services hébergés.",
   "73e770f60f061d36": "Nécessite un modèle et un pilote compatibles, ainsi que l’installation du pack du fournisseur d’exécution. Un cache du moteur peut être compilé lors de la première exécution.",
+  "7401a95dca5e0899": "Quelle solution pour quel usage",
   "74022c028692b769": "Ubuntu 22.04+ / Debian 12+ ou distribution équivalente utilisant glibc, x64 ou arm64. Accélération via NVIDIA CUDA; exécution sur processeur sinon.",
   "7416b7e8a119ac3c": [
     {
@@ -573,6 +629,7 @@
       "t": "a"
     }
   ],
+  "7469a46be5363b3e": "Les critères de choix d’un outil de doublage par IA",
   "755d296440d29392": "Transcrire",
   "75baf3aad054b5fe": [
     "Transcription source · ",
@@ -583,6 +640,20 @@
     }
   ],
   "75f6cd8e71f906ba": "Le manifeste",
+  "75f9f8ffffc135aa": [
+    "Vous souhaitez partager un lien vers cette liste de contrôle ? Utilisez ",
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    "."
+  ],
+  "766a0a479a05cafb": "Regroupez les tours de parole par locuteur pour que la bonne voix lise les bonnes répliques. Les tables rondes, les entretiens et les dialogues qui se chevauchent sont les cas les plus difficiles. Si les attributions de locuteurs ne sont pas modifiables, une seule erreur oblige à refaire tout le doublage. Les stations de travail locales doivent afficher ces attributions et vous permettre de scinder, de fusionner ou de réattribuer les tours de parole.",
   "768fde7e1fd1f925": [
     {
       "c": "Choisissez votre niveau d’équipement.",
@@ -595,8 +666,10 @@
       "t": "span"
     }
   ],
+  "7794ed04726fb21a": "Le meilleur logiciel de doublage par IA dépend du travail à réaliser. Les services cloud conviennent aux courtes vidéos ponctuelles pour les réseaux sociaux. Pour les productions en série, les vidéos couvertes par un accord de confidentialité ou les projets clients en attente, un outil de doublage par IA donnant la priorité au traitement local comme Trackdub vous offre un contrôle sur chaque étape, des traitements qui peuvent être interrompus puis repris et aucune facturation à la minute.",
   "77d5b06bb2fc5c6d": "Tarifs",
   "785c1e9e69cf0d68": "Aucun compte requis",
+  "7889c7830434f9b2": "Combien coûte le doublage par IA ?",
   "78a7e3f8b9b9b14c": "CLI + SDK",
   "791d5e78758a36bc": "Démarrage rapide avec la CLI",
   "7982b3041b9ae1d0": "Durée",
@@ -648,7 +721,9 @@
       "t": "div"
     }
   ],
+  "7b9dd87156c3e2d8": "Doublage par IA",
   "7c102ef7ac17682b": "Liste d’attente pour le lancement",
+  "7cf485ba13d0ad82": "Auditer un pipeline de doublage par IA existant selon un cahier des charges précis.",
   "7d37d13ae87e059f": "SDK",
   "7e59370f73695a66": "VRAM",
   "7e5d32a73a2011b3": [
@@ -663,8 +738,10 @@
       "t": "span"
     }
   ],
+  "7e6fca5c143fe0ee": "Sur cette page",
   "7f3add9ecb2a821e": "Fonctionnalités de Descript et d’ElevenLabs Dubbing d’après la documentation publique de chaque fournisseur, consultée en juillet 2026. Les fonctionnalités évoluent ; vérifiez l’offre actuelle avant de vous décider.",
   "7f7a17a1d7f0ef76": "Conservés dans le dossier de projet de votre choix. Supprimés lorsque vous supprimez le projet.",
+  "7f8f7be485660528": "Qu’est-ce que le doublage par IA ?",
   "7fbb2cefc22d488b": "Serveur mal configuré",
   "7fdd0fd1819e0639": [
     {
@@ -704,16 +781,19 @@
   "81d7078b069c5f54": "analyse des médias avec ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Même format de projet. Même résultat.",
   "829051bc7b0a2e20": "Non. L’exécution sur processeur est la base commune à toutes les plateformes. Avec du matériel compatible, chaque étape peut utiliser TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, ou QNN, avec recours automatique à une solution de repli lorsqu’un fournisseur ou une combinaison avec un modèle n’est pas disponible.",
+  "82a313262a8242a0": "Les frontières entre catégories sont floues. Évaluez les outils sur vos propres séquences, pas sur les démonstrations des fournisseurs — en prêtant une attention particulière aux noms, aux échanges entre plusieurs locuteurs et aux fonds musicaux.",
   "82d7aa18448072d0": "Toujours disponible. Aucun GPU requis pour mener un projet à terme.",
   "82f70a50364b9d1d": "Chronologie",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Pipeline",
+  "852370558d34bc2a": "Une erreur passagère fait échouer toute la tâche",
   "85962fdfb2bb766d": "Large compatibilité",
   "861a366527caee7f": "Une station de travail, pas une simple interface autour d’un modèle.",
   "863236a311da83e5": "Que deviennent mes données si je désinstalle l’application ?",
   "8632e1f71130db0b": "Les composants de domaine, d’application et d’inférence, ainsi que le SDK et la CLI, sont distribués sous licence Apache 2.0. L’application de bureau et la couche de gestion des licences sont à code source consultable.",
   "8675abcc6bfb6c9c": "Identifiez les locuteurs. Associez une référence vocale à chacun.",
   "86c0c64ab3d35ba2": "API, liste d’attente pour les entreprises",
+  "86f15bbf0ecbcb3f": "Considérez chaque étape comme un contrat aux entrées et sorties clairement définies. Si quelque chose sonne faux dans le mixage final, la correction se fait presque toujours à l’une de ces six étapes, plutôt qu’en régénérant tout.",
   "8780d6603f08b2d9": "La disponibilité dans le catalogue et la prise en charge du modèle déterminent si une étape peut s’exécuter via QNN.",
   "87f08d8053749cc9": "La vérification a expiré. Veuillez la recommencer.",
   "8855be12fc2f4d69": "S’inscrire pour le lancement",
@@ -723,8 +803,12 @@
   "8b2da7524e9c8d04": "Oui, association manuelle locuteur→voix",
   "8c16445932c3c091": "conteneur",
   "8cbf88ad463a8be1": "Six étapes. Chacune produit un résultat concret et vérifiable.",
+  "8d088a9a26ac644e": "Tarifs",
+  "8d3de537508d7443": "Les six étapes",
   "8d8d909099f728ec": "64 Go",
+  "8e52d8e628024533": "Quelle solution pour quel usage",
   "8f34db7ec1fb1ab8": "SSD · 50 Go libres pour le modèle + le cache du moteur",
+  "90013eaf8d5ef73f": "Données",
   "911c28b61c54fc49": "Découvrez les rouages de chaque étape.",
   "913a5f5bc3ad1d5a": "Lire →",
   "922a35c6dca4ebd6": "Windows 11 · Intel",
@@ -779,6 +863,9 @@
   },
   "94dd445417b89798": "Exécution NVIDIA rapide et polyvalente",
   "9573917d101ff42d": "atténuation automatique de la musique / des effets sonores",
+  "9588289bb956e0d6": "Documentation",
+  "958cc72c70f393d9": "Découvrez le processus complet sur la page d’accueil de Trackdub →",
+  "960e67ffe0e06384": "Un seul bouton, un pipeline opaque",
   "9619b582cd03e49b": "Priorité au traitement local",
   "97163091024e0bde": "Sonie",
   "9735baecc99c74b8": "mp4 + stems",
@@ -789,6 +876,7 @@
   "983a52e1b633c340": "Configuration 02 · Pour le quotidien",
   "986935b281da8893": "Windows · tout GPU DX12",
   "987f6bc062f1c1c9": "[ Régénérer la réplique ]   [ Régénérer les répliques du locuteur ]",
+  "996b16933eea5078": "Transformez la parole source en texte horodaté. C’est à cette étape que les noms, le jargon, les accents et les paroles qui se chevauchent risquent d’être mal interprétés. Corrigez les erreurs dès ce stade : un nom propre incorrect faussera la traduction et la TTS. Des transcriptions modifiables avec un calage temporel par ligne valent mieux que des « scores de confiance » opaques qui ne vous permettent pas d’agir.",
   "998a95f1c5cc46c0": {
     "c": [
       {
@@ -808,6 +896,7 @@
   "99ab764badc13bb8": "Architecture",
   "99cc9fe75bc6ca8f": "Configuration requise",
   "9aff26336546eab2": "Chaque locuteur détecté dispose d’un court extrait de référence que vous pouvez écouter ou remplacer. L’étape de génération vocale utilise cette référence : une voix par personne, et non une seule « voix IA » pour toute la vidéo. Les références restent sur votre disque.",
+  "9be6854f39e5aec7": "Des limites annoncées sans détour",
   "9c6ade88deb99ba0": "Trackdub est une station de travail sur votre ordinateur dédiée à la traduction, à la génération vocale et au mixage vidéo. Chaque étape du pipeline peut être examinée, modifiée et relancée, de la transcription au mixage final. Vos médias ne quittent jamais votre machine sans votre accord.",
   "9d5673ff5fec5a77": "12 cœurs ou plus",
   "9da0c7ba5ba09980": "Linux ou configuration avancée sous Windows · GPU NVIDIA",
@@ -861,8 +950,13 @@
   "a549e57a361efcfd": "Mixage",
   "a5f5ae053243a1e9": "Utilisé sur les cartes NVIDIA non RTX.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
+  "a6bba7aa7ee41420": "Les langues prises en charge dépendent des modèles de RAP, de TA et de TTS sous-jacents. Trackdub propose dès son lancement des dizaines de langues sources et cibles, et en ajoute à mesure que ces modèles progressent.",
   "a6ff5ae62f4e0491": "Performances maximales sur le matériel pris en charge",
   "a76e3ae104cb075e": "Retour à l’accueil",
+  "a77846da344f556b": "Chaque étape peut être examinée et réexécutée",
+  "a78b3a209ee30ba6": "Liste de contrôle du processus",
+  "a9735b0520c93fe2": "Tout est généralement réexécuté",
+  "a97ad187e492b586": "Doublage vocal par IA (TTS)",
   "a98bc616cbb633ad": "Fig. 06  ·  Le plan de données par défaut. Rien ne franchit la réplique pointillée sans que vous l’y dirigiez, étape par étape.",
   "a9e01b356234a1aa": "Alignez, atténuez la musique, multiplexez le fichier final.",
   "aa0f9aa9f2d322af": "Jamais envoyés en ligne. Le décodage, l’analyse et l’exportation se font en local.",
@@ -871,12 +965,14 @@
   "aa78882e870cf9b2": "Ce qui reste de ce côté de la réplique",
   "aaa1b93abd354e88": "Comment fonctionne concrètement le pipeline.",
   "ab1bcbb3e6db2d7e": "Le chargement prend plus de temps que d’habitude. Le site est peut-être en cours de redémarrage. Essayez de recharger la page : il devrait être disponible dans un instant.",
+  "ab336e37b770cb09": "Les services de doublage par IA dans le cloud sont pratiques pour traiter une vidéo de temps à autre. Pour une production soutenue — une série, des commandes clients en attente, des séquences couvertes par un accord de confidentialité — leurs inconvénients par rapport à un outil local de doublage par IA s’accumulent vite.",
   "ab8d96b4c819d710": "Ai-je besoin d’un GPU ?",
   "abbc11b9a760ec1f": "SSD NVMe · 100 Go disponibles",
   "ac59b9f0267c0eb3": "Cache des modèles",
   "ac794cc44fcae3b6": "Modèles ONNX et caches du moteur. Suppression possible dans les préférences.",
   "ad7d541bed3361d2": "Accélération Intel via le catalogue",
   "ae00e5922a0d9149": "Sans objet",
+  "ae0ebdd90d21833b": "La correction d’une réplique n’invalide pas le reste du projet.",
   "ae2c7d62cc279450": "L’adresse e-mail est trop longue",
   "af847848672f3f8a": "Version de l’application et informations sur le système d’exploitation uniquement. Aucun média, aucune donnée de projet.",
   "af8e9a47e1094565": "Oui. Vous pouvez confier la traduction ou la génération vocale à un fournisseur que vous configurez, tout en conservant l’importation, la transcription, le calage temporel, le mixage et le reste du projet en local.",
@@ -891,21 +987,42 @@
   "b370e3ee964af29f": "CLI et SDK",
   "b4829cbdd68a2c91": "Prérequis",
   "b4ee73c27153c899": "Trackdub est une station de travail pour doubler des vidéos dans d’autres langues, avec priorité au traitement local. Étapes modifiables, exécutions déterministes : vos médias restent sur votre machine.",
+  "b5a0e8fc4c4acc6e": "Démultiplexez la source, normalisez la fréquence d’échantillonnage et conservez l’image d’origine intacte. Une bonne importation préserve les stems et les métadonnées temporelles pour éviter que les étapes suivantes ne créent des problèmes de synchronisation. À ce stade, les défaillances se traduisent par des canaux manquants, des fréquences d’images incorrectes ou des exports qui se décalent par rapport à la ligne de temps.",
   "b6403816f110b442": "Toujours disponible. Aucun accélérateur n’est nécessaire pour mener un projet à bien.",
   "b77ea82b4bf9fe64": "parole",
   "b7b15ab6653f6eff": "Aucun. Inférence sur processeur ou étapes gourmandes en ressources déportées vers un fournisseur de services cloud",
   "b7bc36de32157704": "Comment les licences des modèles sont-elles gérées ?",
   "b8115ae9b3917292": "NVIDIA Inception Program",
+  "b8a461cfd622e1d7": "À la minute, indéfiniment",
   "b97c3e3196b4dab8": "Enregistrés dans le dossier de sortie de votre choix.",
   "bab590de844c94df": "Guide du doublage par IA",
   "bacd8e8d2e13c5e1": "Solution de repli sur processeur",
+  "bae4fceabda94406": "Correction d’une réplique",
   "bb263cc8fed21a95": "32 Go",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (build 19044) ou Windows 11",
+  "bc6d87f230091b41": "Logiciels de doublage par IA dans le cloud ou stations de travail avec priorité au traitement local",
   "bcc9a4b1c42d2680": "Début",
+  "bd371561062e0771": [
+    "Publié le ",
+    {
+      "i": 1,
+      "k": "_gt_date_1",
+      "v": "d"
+    },
+    " · Mis à jour le ",
+    {
+      "i": 2,
+      "k": "_gt_date_2",
+      "v": "d"
+    },
+    " · 12 min de lecture"
+  ],
   "bda5af471ef547e0": "Plus",
+  "bdb9f5405c6f1641": "Comment fonctionne le doublage par IA en 2026, étape par étape — RAP, traduction, diarisation, TTS et mixage — et comment les logiciels de doublage vidéo par IA en local se comparent aux services cloud.",
   "bdc029076778ded6": "L’option prise en charge la plus rapide",
   "bdc544fff8b0161e": "Système d’exploitation",
   "be1da3273ffdb5bd": "Réessayer",
+  "bea02e42d1d87f78": "Les tâches peuvent être reprises après un plantage, une saturation de la mémoire ou une annulation.",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -914,29 +1031,50 @@
     " GitHub"
   ],
   "bfd26db3588a4a52": "Oui. Le mode automatique sélectionne le meilleur fournisseur compatible pour chaque étape, tandis qu’une politique d’exécution vous permet de privilégier ou d’exclure des fournisseurs. Une étape peut utiliser une solution de repli sans modifier le reste du projet.",
+  "bfe1e0b97f971684": "Mixage et préécoute",
   "c0242706b34d90a6": "84% (VAD)",
   "c0da923bb9251762": "Strict minimum",
   "c1348d46998fa2de": "8 Go",
   "c1955dd729aa1afa": "Votre inscription est confirmée.",
   "c1d11fd61b62513e": "Votre disque, vos fichiers",
+  "c223809da3d34e53": "Quel est le meilleur logiciel de doublage par IA en 2026 ?",
   "c23d04f37cae3c25": "CoreML",
   "c2f3340c5fc9d5b2": "Doublage étape par étape avec priorité au traitement local. Script modifiable, voix par ligne, alignement, mixage : tout est vérifiable.",
   "c31717190ed45ec7": "Pour travailler confortablement sur des projets en 1080p.",
   "c3ad43fb8c725db5": "Configuration 01 · Processeur seul ou traitement déporté vers le cloud",
   "c3bfb24e8ef886ac": "Dialogue EN",
+  "c40ae4ee32e3624f": "Le doublage par IA repose sur une chaîne de modèles, et non sur un seul. La vidéo source est transcrite, traduite et découpée en tours de parole. De nouvelles voix de synthèse sont ensuite générées, puis mixées avec la musique et les effets d’origine. Les outils de doublage vidéo par IA réunissent ces étapes dans un pipeline unique ; la qualité du doublage final dépend de son maillon le plus faible. Chaque étape présente ses propres risques : noms mal transcrits, traductions au ton inadapté, réplique attribuée au mauvais locuteur, prise TTS qui dépasse la durée du plan.",
   "c4c835c44717f499": "La compatibilité GPU la plus étendue sous Windows, notamment avec Intel Arc et AMD Radeon.",
   "c59720248f69d5aa": "Recommandée",
+  "c6421dd90c20ac07": "Les internautes recherchent ces technologies sous de nombreux noms : doublage par IA, doublage vidéo par IA, doublage vocal par IA, ou simplement « doubler une vidéo avec l’IA ». Quelle que soit l’appellation, c’est le même pipeline en six étapes qui fait le travail. Ce qui change d’un outil à l’autre, c’est la part de ce pipeline que vous pouvez examiner, modifier et réexécuter sans repartir de zéro.",
   "c7bd905677a25394": "TA par ligne avec un script cible modifiable et un glossaire.",
   "c80123f6301ac7c6": "Fichiers locaux modifiables, avec glossaire et tables de correspondance des locuteurs.",
   "c8ad3bd97fdf9cd7": "RAP en langue source avec horodatage de chaque mot.",
+  "c94699313a39bc09": [
+    {
+      "c": "Doublage de bout en bout dans le cloud",
+      "i": 1,
+      "t": "strong"
+    },
+    " (outils de type Rask, HeyGen ou similaires) : projets ponctuels à réaliser rapidement, vidéos pour les réseaux sociaux, démonstrations pour lesquelles le risque lié au transfert est acceptable."
+  ],
   "c98f874c1ffe70ad": "Analyse du média",
   "c9a29a4982e8f839": "Oui. La CLI est incluse dans toutes les offres, y compris Free. Le pipeline utilisé par l’application est pilotable par script pour la localisation par lots, l’intégration continue ou un service de traitement REST sur site via le SDK.",
   "ca080a1d56d4716a": "Courts extraits audio des locuteurs utilisés pour le clonage vocal.",
   "cac3c75ae7f88025": "Cette page n’a pas pu se charger",
+  "cb0404660b15bffb": [
+    {
+      "c": "Stations de travail avec priorité au traitement local",
+      "i": 1,
+      "t": "strong"
+    },
+    " (Trackdub) : production en série, confidentialité, modification des étapes, tâches pouvant être reprises et coût prévisible après l’achat d’une licence à paiement unique."
+  ],
   "ce083b4711793d10": "Windows ou Linux · NVIDIA RTX séries 30 / 40 / 50",
   "cec3c8e41a4ec977": "De l’autre côté de la réplique · uniquement avec votre accord",
   "cf10d7f3d4f07e94": "Analyse des médias. Détection des scènes, des silences et de la parole.",
   "cf81ff9be4f2287b": "0.98×",
+  "d0c3f0fa84378652": "Cloud ou priorité au traitement local",
   "d151b6485d210a8e": "Diarisation",
   "d1e7c13a89a53ac8": [
     "Compatible avec un usage commercial",
@@ -992,14 +1130,18 @@
     "i": 1,
     "t": "Branch"
   },
+  "da3e86915cc9715c": "Télécharger la liste de contrôle (PDF)",
   "daea603e2b1cbaa0": "Utilise l’Apple Neural Engine et le GPU lorsqu’ils sont pris en charge",
+  "db56acfbc5fcd4fa": "Certains produits cloud régénèrent les mouvements de la bouche image par image. Trackdub se concentre sur le doublage audio : transcription, traduction, TTS tenant compte des locuteurs, calage temporel et mixage. La synchronisation labiale figure sur la feuille de route sous la forme d’une étape dont vous pourrez examiner le fonctionnement, et non d’une boîte noire activée par défaut. Si votre priorité actuelle est de faire correspondre les mouvements de bouche à l’écran aux paroles doublées, évaluez un outil cloud axé sur la synchronisation labiale en complément d’une station de travail audio locale.",
   "dbfe36d2b6baf944": "Trackdub regroupe les voix, puis vous permet de les nommer, de les fusionner ou de les séparer. Chaque locuteur dispose d’un court extrait de référence sur lequel s’appuie la génération vocale pour reproduire sa voix : un clone par personne, et non une seule voix pour toute la vidéo.",
   "dc5d1e290a042f6d": "Sélectionné lorsque le modèle et l’environnement d’exécution RTX sont compatibles",
+  "dc98ce6e8cf6467d": "Le doublage vocal par IA actuel gère bien le ton, le débit et l’identité des locuteurs, mais aucun modèle ne traite parfaitement les noms, le jargon ou les paroles qui se chevauchent. Pour obtenir des résultats professionnels, il faut des outils permettant de modifier la transcription, la traduction, les attributions de locuteurs et chaque prise TTS sans relancer tout le pipeline.",
   "dcd404de1af2eff3": "Tout le pipeline peut-il fonctionner hors ligne ?",
   "dd2308e4e235db4b": "Recharger la page",
   "dd2f9d599b88a0e8": "Fonctionne en local",
   "dd3f019dd4a099fb": "Questions",
   "dea5973142beab92": "Tout processeur 64 bits x64 ou ARM64",
+  "deb113fd7a8960e3": "Les GPU grand public modernes exécutent toute la chaîne de doublage par IA assez rapidement pour un usage en production. Avec DirectML et TensorRT RTX, la RAP et le doublage vocal par IA s’exécutent bien plus vite qu’en temps réel sur une carte de milieu de gamme ; la solution de repli sur processeur permet de continuer à utiliser le pipeline sur les ordinateurs portables. Dès lors que l’inférence s’exécute sur votre matériel, tout change : souveraineté, coût et vitesse d’itération.",
   "deb1b32812bbc1a1": "Générer les voix",
   "dee8a2bed5fa47ca": "Le pipeline",
   "def9cfcf29316966": "Des réponses sans détour.",
@@ -1023,30 +1165,39 @@
   ],
   "e3ffbb156b9e1e20": "Ressources",
   "e439b47a90578ee7": "Régénération par réplique / par clip",
+  "e4911e502264cb64": "Sur cette page",
   "e58a767100a9d293": "aucune requise",
+  "e5b77823629ab486": "Le doublage par IA inclut-il la synchronisation labiale ?",
   "e61504b1e7c2d5bb": "Effets sonores",
   "e649279548008790": "Désactivée par défaut · par projet, par étape",
   "e70890d72f30e576": "Oui, avec toutes les offres, y compris Free. Les exports de l’offre Free comportent un petit filigrane et sont limités à 5 minutes ; Pro supprime ces deux restrictions. D’après le manifeste, chaque modèle inclus est compatible avec un usage commercial : aucun modèle réservé à la recherche n’est donc chargé.",
   "e717c407a86d5f06": "Processeur (ONNX Runtime)",
+  "e79304e4e0ef9442": "Les stems (voix, musique, effets) peuvent être séparés et remixés.",
   "e7d756ecad12dd76": "Reprendre",
   "e8591734b1e56d65": "Effectuez la vérification de sécurité ci-dessous pour vous inscrire à la liste de lancement.",
   "e91e30033a833aaf": "Performances",
   "e953997d7b8c9c60": "Oui, clonage vocal par clip ou par piste",
   "ea124823bd95851a": "Réf. source",
   "ea7c857d726ee352": "vidéo + stems + sous-titres",
+  "ea987531a1e44392": "La tarification est adaptée à votre activité : une évaluation gratuite sans carte bancaire, puis une offre claire pour passer à une utilisation locale illimitée. L’offre Free de Trackdub impose un filigrane et une limite de cinq minutes ; Pro coûte $149 en paiement unique, sans facturation à la minute.",
   "eae6f55ed460a001": "Trackdub peut sélectionner TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN, ou le processeur pour chaque étape. Choisissez une stratégie ou laissez Trackdub choisir automatiquement. Les niveaux ci-dessous sont indicatifs; les mesures de performance seront publiées sur DubBench avant le lancement de la v1.",
   "ec8e528936b96b22": "Sécurité",
   "ecb625bc5f1e5646": "Même manifeste du projet + mêmes modèles = même résultat. Chaque étape consigne les données qu’elle a utilisées.",
   "ece15ce7955e5f0e": "Votre inscription est confirmée. Nous vous enverrons un e-mail dès la sortie de Trackdub.",
   "ed5e16b03e8717b7": "Plateformes",
   "ed72225c302b8bb1": "Option d’accélération sur processeur, GPU, et NPU Intel disponible dans le catalogue",
+  "edbff7a9eab3e514": "Comment Trackdub s’y prend",
   "eeb65e3e78be9c85": "Adresse e-mail non valide",
+  "eec49a41f4b73c3a": "Fil d’Ariane",
+  "ef4387d1f324732b": "La plupart des services cloud de doublage par IA proposent une offre gratuite limitée, avec filigrane et quota de minutes. Trackdub propose une offre gratuite pour ordinateur, limitée à cinq minutes par projet et avec filigrane, ainsi qu’une licence Pro à $149 en paiement unique pour une utilisation locale illimitée sans filigrane.",
   "ef8139080e5db3b2": "Impossible de joindre le serveur. Réessayez dans un instant.",
   "efc6741f5800696b": "Synthèse vocale zero-shot. Régénérez n’importe quelle ligne individuellement.",
   "f02b226d6de5f1f0": "Un parcours clair et vérifiable, des médias sources au mixage final. Rien n’est caché.",
   "f043b2c5d1f95e56": "transcription modifiable",
   "f07aff8d64b7e77b": "La compatibilité du modèle détermine si une étape s’exécute via CoreML ou utilise le processeur comme solution de repli.",
   "f08afb1daf7281d0": "Page introuvable",
+  "f09cebe39ce5e0b9": "Aucun outil de doublage par IA n’est magique. Les chevauchements de parole, les accents marqués, le texte à l’écran qui contredit la réplique et les résidus de musique de fond nécessitent encore une appréciation humaine. La régénération de la synchronisation labiale pose un problème distinct de celui du doublage audio : certains produits cloud ont aujourd’hui une longueur d’avance sur ce point. Trackdub privilégie des étapes audio que vous pouvez examiner et prévoit la synchronisation labiale comme une future étape du pipeline, et non comme une modification de vos images à votre insu.",
+  "f0c7675c948a3bbe": "L’accélération locale est bien réelle — DirectML, TensorRT RTX ou équivalent — avec une solution de repli sur processeur aux capacités clairement annoncées.",
   "f2cfd211a6a09388": "Indiquez un fichier ou un dossier à Trackdub. Il lit le conteneur, extrait l’audio, détecte les changements de plan et l’activité vocale, créant ainsi le cadre de référence de toutes les étapes suivantes.",
   "f2e393e1419f8c99": "Documentation",
   "f310f1406a3ff9ff": [
@@ -1057,6 +1208,7 @@
     },
     " sur 06"
   ],
+  "f50ab9d48e279948": "FAQ sur le doublage par IA",
   "f6750fb4edac7f1e": "4K, formats longs, nombreux locuteurs : sans attendre.",
   "f68afb6225ff5be8": [
     {
@@ -1070,19 +1222,34 @@
       "t": "div"
     }
   ],
+  "f6ea8737623cbea9": [
+    {
+      "c": "API axées sur la voix",
+      "i": 1,
+      "t": "strong"
+    },
+    " (ElevenLabs et autres) : pipelines personnalisés lorsque vous disposez déjà de solutions de RAP et de traduction, et n’avez besoin que de la TTS."
+  ],
   "f75bd3576a170a71": "Apple Neural Engine + GPU",
   "f76fe6fca89853f3": "Les médias, transcriptions, références vocales et fichiers audio générés restent sur votre disque. Le cloud s’active uniquement à votre choix, par projet et par étape.",
   "f7b8371dee79d7f5": "Accueil Trackdub",
+  "f855847a9ce49e42": "Licence à paiement unique, exécutions locales illimitées",
   "f9097401d0cbdd63": "Les stems vocaux et instrumentaux sont séparés et conservés, puis leur volume est automatiquement réduit pendant les dialogues. Vous pouvez aussi régler cette atténuation manuellement.",
   "f98fad4920db864b": "Réplique 004",
   "f9ddaeacc9c7163f": "Saisissez votre adresse e-mail",
   "fa7a2f89ec8d765d": "Atténuation automatique",
+  "fa813b6fbf1b09d9": "Régénérez cette réplique, conservez le reste",
+  "fa815a36906050ba": "Combien de langues le doublage vidéo par IA prend-il en charge ?",
+  "fb32ac21dec7c1bf": "Aperçu dans le navigateur →",
   "fbc54fbbd428380b": "Stockage",
   "fc7d44df4ecd976d": "Aller à {section}",
   "fc89bf0e1baeb927": "Adresse e-mail",
+  "fca0aa6fe5d4b4ee": "Téléchargement gratuit · PDF · 2 pages",
   "fcff74cf3de471e7": "Alignement",
+  "fd6fbc2b063a52c5": "Existe-t-il un outil gratuit de doublage par IA ?",
   "fd95fdbeaea41d3f": "Option d’accélération sur GPU AMD disponible dans le catalogue pour les graphes ONNX compatibles",
   "fdc137aa9519a441": "Médias sources",
+  "fe2adda3c8edb500": "Médias transférés à un tiers",
   "fe59f0da51464140": "Glossaire · 12 termes verrouillés",
   "ff0abbcce5b9f0f9": "Solution de repli compatible avec le matériel Intel, AMD et NVIDIA plus ancien ; la prise en charge des modèles varie selon l’étape.",
   "ff6fb67a9eeaeaff": "Exécution",

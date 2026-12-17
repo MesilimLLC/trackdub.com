@@ -1,4 +1,6 @@
 {
+  "025110e6170b5e1d": "Fehlermeldungen nennen Verarbeitungsschritt und Ursache statt eines pauschalen „Fehlgeschlagen“.",
+  "027505f342265e49": "Aspekt",
   "02a0af296b97b348": "DirectML · RTX 4070",
   "03209b6468868fb3": "Bei einem erneuten Durchlauf desselben Projekts werden bereits abgeschlossene Verarbeitungsschritte übersprungen; nur Verarbeitungsschritte, bei denen sich etwas geändert hat, werden erneut ausgeführt.",
   "03478bc79a30868f": "Ungültiger Anfrageinhalt",
@@ -8,6 +10,7 @@
   "03d39c2a87cfc100": "Ein fehlender Provider in einem Verarbeitungsschritt legt nicht die restliche Pipeline lahm. Jeder Verarbeitungsschritt wählt den schnellsten Provider, den Ihre Hardware unterstützt, und greift bei Bedarf unabhängig auf einen Fallback zurück.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "REST-API",
+  "04c5c72935b08474": "KI-Synchronisation besteht aus einer Kette von Modellen: Sie transkribieren die Sprache im Ausgangsmaterial, übersetzen sie, ordnen Sprecher zu, erzeugen Stimmen in der Zielsprache und mischen diese mit der ursprünglichen Musik und den Effekten. Dahinter steht eine Pipeline, kein einzelnes Modell.",
   "04cfd026df901620": "Vertont",
   "05bb03bf4194da4c": "Jeder Verarbeitungsschritt im Detail",
   "0630509589f2bdd4": [
@@ -22,9 +25,11 @@
   "07c6be9ddc56c453": "Kein Hardwarebeschleuniger erforderlich; jeder Verarbeitungsschritt bietet einen CPU-Fallback. Eine HDD funktioniert auch – Sie müssen nur länger warten.",
   "086a65b9b3596a35": "Sprecherbezogene Spracherzeugung",
   "08ba55da520606c4": "Fallback erfolgt pro Verarbeitungsschritt, nicht pro Projekt.",
+  "09d8c79151086e55": "Senken Sie die Lautstärke des Originaldialogs ab, behalten Sie Musik und Effekte bei und rendern Sie eine Vorschau, mit der Sie das Ergebnis wirklich beurteilen können. Eine Mischung, die Stems berücksichtigt, macht den Unterschied zwischen einer Demo und einem auslieferungsfertigen Ergebnis. Exportieren Sie gemuxte Videos, Stems oder Untertitel aus demselben Projektstand.",
   "09dddf11b89ce71e": "Stimmreferenzen",
   "0b5795833e7da810": "Engine nach dem Open-Core-Prinzip",
   "0b91bed6338818a6": "Standardmäßig lokal",
+  "0c0b9d002f59cc89": "Ja – genau darum geht es bei einem vorrangig lokalen Workflow. Medien, Transkripte und Stimmprofile bleiben auf Ihrem Rechner. Die Cloud-Nutzung müssen Sie für jedes Projekt und jeden Verarbeitungsschritt ausdrücklich aktivieren; sie erfolgt niemals stillschweigend.",
   "0c1c3c83a17f1148": "Premium",
   "0c56aa61e7ca3a68": "Kontrolle",
   "0c66f54d3cffeb14": "Linux",
@@ -57,6 +62,8 @@
   "16fe64c5bf428e81": "Trackdub wird geladen",
   "1756a7226ae6678d": "Weitere Plattformen · Angaben bis zur Veröffentlichung der jeweiligen Versionen vorläufig",
   "17b186b90b83e27a": "Die Workstation",
+  "18a1170b665be141": "KI-Synchronisation 2026: Ein Praxisleitfaden zur vorrangig lokalen KI-Videosynchronisation",
+  "19632a3d867c9f34": "KI-Transkription (ASR)",
   "19f3a5477f99b4ad": "Trackdub auf GitHub",
   "1a55f3b76f962dfd": "42 erkannt",
   "1b077b1769298ec1": "Plattformübergreifend",
@@ -95,9 +102,11 @@
   "22a7e24957e1c710": "Ausrichtung auf der Zeitleiste",
   "2300f014980eba11": "Anonyme Absturzberichte und Nutzungszähler.",
   "239b1d7ba8a69c10": "TensorRT RTX",
+  "2446be46629bd64d": "Alles zwischen Ausgangsclip und fertiger Synchronfassung – wie moderne KI-Videosynchronisation Schritt für Schritt funktioniert, wo Probleme auftreten und warum professionelle Teams ihre KI-Synchronisationssoftware von Cloud-Diensten auf lokale Workstations verlagern.",
   "255624ca3232b204": "Ja",
   "2570c2c3175e864e": "zeilenweise MÜ",
   "25dd91edfcaeec74": "Vertonen",
+  "26388507461dac72": "Fortsetzbare Aufträge, typisierte Fehlerklassen",
   "26b4fdd970ea51df": "Ja. Sobald die von Ihnen ausgewählten Modelle heruntergeladen sind, lässt sich jeder mitgelieferte Verarbeitungsschritt ohne Internetverbindung ausführen. Gehostete Dienste für Übersetzung oder Spracherzeugung sind optional und werden für jeden Verarbeitungsschritt einzeln konfiguriert.",
   "270517c5563ceb16": "16 GB+",
   "271fddf3b3ba1735": "Die vollständige API- und SDK-Referenz erscheint mit v1.",
@@ -137,6 +146,7 @@
     "t": "Branch"
   },
   "295fd6f0c4504c8f": "Stimmreferenz pro Sprecher",
+  "29c7b9517cd0882f": "Übertragen Sie das Transkript unter Berücksichtigung des Kontexts in die Zielsprache — dazu gehören Redewendungen, Sprachregister, Text im Bild und das Markenglossar. Wortwörtliche MÜ führt zu hölzernen Synchronfassungen. Gute Tools ermöglichen es Ihnen, Terminologie verbindlich festzulegen, eine Dialogzeile auf die passende Länge umzuschreiben und nur deren Sprachausgabe neu zu generieren.",
   "29dcd99873ec9c92": [
     {
       "c": "Wellenform",
@@ -152,6 +162,7 @@
   "2a4ef55be53e8064": "Tempo",
   "2a7772ce43199a72": "Suche nach Updates",
   "2a85b1847d2c7ecd": "Automatisch generiert · Tempo 1.00× · Pause 200 ms",
+  "2b1578b4f284325e": "Vorschau der PDF-Checkliste in einem neuen Tab öffnen",
   "2b78708c991661e1": "−9 dB",
   "2bc314b37d0e9f74": "Welche Betriebssysteme werden unterstützt?",
   "2c9f15303f6643dd": "Provider",
@@ -176,6 +187,7 @@
     ", und wir halten Sie über die kommenden Veröffentlichungen auf dem Laufenden."
   ],
   "2d19d0cfa26ba12a": "Export",
+  "2d2957593e33dc4d": "Untertitel sind günstiger und bewahren die ursprüngliche Darbietung. Sie stoßen jedoch an ihre Grenzen, wenn Zuschauer nicht lesen können oder wollen. KI-Synchronisation erreicht ein breiteres Publikum und lässt die Zuschauer beim Bild bleiben, erfordert aber bearbeitbare Verarbeitungsschritte für Namen, Tonfall und zeitliche Abstimmung. Viele Teams liefern beides: eine synchronisierte Mischung für ein immersives Erlebnis und Untertitel für Barrierefreiheit.",
   "2d2966dae08925dd": "Als Fallback für jeden Verarbeitungsschritt immer verfügbar. So bleibt immer eine Ausweichoption.",
   "2da1d208a1f62245": "Jedes mitgelieferte Modell, seine Lizenzkategorie und seine Prüfsumme sind in einer einzigen JSON-Datei dokumentiert.",
   "2e9d2135995807a9": "Daten",
@@ -186,8 +198,16 @@
     "i": 1,
     "t": "TextLink"
   },
+  "2f4dd3225835bdf6": "Trackdub ist eine Desktop-Arbeitsumgebung, die auf dieser Philosophie aufbaut: KI-Synchronisation als Pipeline, die Sie steuern – nicht als Dienst, dem Sie sich unterordnen. Fügen Sie einen Clip hinzu und wählen Sie eine Zielsprache. Trackdub führt dann Medienimport, ASR, Übersetzung, Sprecherdiarisierung, KI-Sprachsynchronisation und Mischung als separate, überprüfbare Verarbeitungsschritte aus. Korrigieren Sie eine Dialogzeile, ändern Sie eine Sprecherzuordnung oder tauschen Sie eine Stimme aus – der Rest des Projekts bleibt unverändert. Ihre Medien bleiben lokal, es sei denn, Sie aktivieren ausdrücklich ein Cloud-Modell für einen Verarbeitungsschritt.",
+  "2fc600d10c1557df": "Lokale Workstation für KI-Synchronisation",
+  "31059e40f46dc26a": "So synchronisieren Sie ein Video mit KI in Trackdub",
   "3125988b84a40c72": "Checkliste für vorrangig lokale Verarbeitung",
   "3148fc80764202cb": "OpenVINO",
+  "314bd8cd0d81f926": {
+    "c": "Leitfäden",
+    "i": 1,
+    "t": "Link"
+  },
   "315aed33dad15199": "Einschränkung",
   "3188bc3b3c4508bc": "Datenschutzerklärung",
   "31a622009903ebec": "Zieltext und optionale Stimmreferenz für gehostete TTS.",
@@ -233,6 +253,7 @@
   "3ba5a300a6a271ce": "Nur für das jeweilige Projekt. Werden nie zum Trainieren eines gemeinsam genutzten Modells verwendet.",
   "3bbcc1b826fef537": "Schnell",
   "3bc8dd7d2340512c": "GPU der Klasse RTX 4080 / 5080, Ausführungspfad mit TensorRT RTX",
+  "3c584fd0acfe083d": "So funktioniert KI-Videosynchronisation: die sechs Verarbeitungsschritte",
   "3c7878007372b763": "Hauptnavigation",
   "3c888047e68f562f": "Sprecher gruppieren und jedem eine Stimmreferenz zuweisen.",
   "3d1cb4b814c349c9": "Das sieht nicht nach einer E-Mail-Adresse aus",
@@ -241,6 +262,7 @@
   "4108e654e13ef1b3": "Nicht veröffentlicht",
   "41241bc65cc3d32e": "Windows 11 · AMD",
   "428bdce2dc352e82": "Zero-Shot-TTS pro Sprecher. Jede einzelne Dialogzeile lässt sich unabhängig neu erzeugen.",
+  "42f8084e45cb816a": "KI-Synchronisation 2026: ein Praxisleitfaden zur vorrangig lokalen KI-Videosynchronisation",
   "437267056f31a29d": "Sprecher 3",
   "43891478559ffda6": [
     {
@@ -274,9 +296,12 @@
   "44a3e68a9641b4e2": "CUDA",
   "451bb96ccd44f765": "Presse",
   "45359caf253a59ff": "Läuft auf der Hardware, die Sie bereits haben.",
+  "457ade94a7cd01fa": "Kontrolle",
   "45a57bd6318573e9": "Bleiben auf dem Datenträger. Werden nie zum Trainieren eines gemeinsam genutzten Modells verwendet.",
+  "45f39c3c6b731ff4": "Checkliste für einen vorrangig lokalen Synchronisationsworkflow",
   "46b3ecaee4e561b9": "Windows, macOS oder Linux · x64 oder ARM64",
   "472f3c7b3f5aacbc": "Diese vorläufige Dokumentation behandelt die CLI-Nutzung, die Verarbeitungsschritte der Pipeline, Ausführungsprovider und das Modellmanifest. Eine vollständige Referenz erscheint mit v1.",
+  "486a9630739933dc": "Worauf Sie achten sollten",
   "48920a14ef7ae776": "Eintragung in die Liste fehlgeschlagen. Versuchen Sie es in Kürze noch einmal.",
   "48b66c2610828825": "Beim Start · deaktivierbar",
   "4969e01042a603e2": "Animationen: aus",
@@ -323,21 +348,27 @@
     "."
   ],
   "4cf18c29e3312244": "Nach Bearbeitung von Text und Prosodie",
+  "4cf65c4757d3116e": "Zuverlässigkeit",
   "4d487f2802c108e8": "Trackdub im Vergleich zu gängigen Synchronisationsverfahren.",
   "4dc294516110b2e5": "Wird über den Provider-Katalog von Windows ML installiert; die Verfügbarkeit hängt vom Modell und vom Gerät ab.",
   "4e3d435e7527af7e": "Windows · beliebige DirectX-12-GPU · 4 GB+ VRAM",
   "4ec1d9a36249339a": "Dieselbe Pipeline wie in der App lässt sich per Skript für Stapelverarbeitung, CI oder On-Premises-Automatisierung nutzen.",
+  "4f09b30cf74d67cd": "Checkliste für den vorrangig lokalen Synchronisationsworkflow herunterladen (PDF, 2 Seiten)",
   "50432d6e58445081": "Offenes Manifest",
   "50a08c6237d2e48f": "Generiertes Audio",
   "50a58212955a60e0": "manuelles Zusammenführen / Aufteilen",
   "50fa11060f20e18d": "Windows 11 24H2+ · unterstützte AMD-GPU",
   "510a4af3e34cb659": "Zeitgenaues Transkript der Ausgangssprache mit Sprecherwechseln.",
+  "514b848341235dca": "Ist KI-Sprachsynchronisation präzise genug für professionelle Arbeit?",
   "5156a11ec0daa5ea": "Jedes mitgelieferte Modell ist im Modellmanifest mit Quelle, Prüfsumme und Einstufung für die kommerzielle Nutzung aufgeführt. Modelle mit unbekannten oder auf Forschungszwecke beschränkten Lizenzen gelten nicht als unbedenklich und werden daher nicht standardmäßig mitgeliefert.",
   "517bf0e864bad7d7": "Eine Desktop-Workstation für die Videosynchronisation. Vorrangig lokal. In jedem Verarbeitungsschritt bearbeitbar.",
   "5197d57d1ffb829e": "Sicherheitsprüfung wiederholen",
   "51aa36f9ad2a3e24": "Zeilenweise neu erzeugen",
   "52034386af0a797b": "Stimme",
+  "532d77c8c89a8d06": "Kann ich ein Video mit KI lokal auf meinem eigenen PC synchronisieren?",
+  "53d2443383a9badb": "Kostenmodell",
   "547abd8510b16bb8": "Original-Video- und Audiodateien, Proxydateien und extrahierte Stems.",
+  "5486226051f539f2": "Leitfaden · KI-Synchronisation",
   "54879ca6890a9be8": "Modellmanifest",
   "54f51c0121b7c017": "Jedes mitgelieferte Modell ist ausdrücklich aufgeführt – nicht nur angedeutet.",
   "555d5c129ec890df": [
@@ -352,9 +383,13 @@
       "t": "span"
     }
   ],
+  "5579b6a28cf9f38f": "KI-Synchronisation oder Untertitel: Was sollte ich verwenden?",
   "5638b0d2c53d3fa4": "Die CLI führt dieselbe Pipeline aus wie die Desktop-App.",
   "5692b3d251f7d53a": "Verarbeitungsschritt",
+  "5736fb340a55163c": "Mit Quellenangabe frei teilbar und anpassbar.",
   "57e1641e95b5e917": "Generieren Sie eine einzelne Dialogzeile, alle Zeilen eines Sprechers oder einen Verarbeitungsschritt neu. Eine kleine Korrektur erfordert nie eine komplette Neuberechnung des Projekts.",
+  "57e3ece38aecbc17": "Bleibt mein Filmmaterial bei lokaler KI-Synchronisation vertraulich?",
+  "57e80016962f2b2f": "Jeder Verarbeitungsschritt lässt sich bearbeiten, nicht nur die fertige Ausgabe.",
   "57ec1d3c4e44ffcb": "Szenen",
   "58b9d79f2aaf054d": "Beenden Sie die App mitten im Durchlauf. Öffnen Sie das Projekt erneut. Setzen Sie die Verarbeitung nach dem letzten abgeschlossenen Verarbeitungsschritt fort.",
   "5ad6ef4b7b4fda44": {
@@ -405,8 +440,12 @@
   "5c36c8ddca31e3ef": "Interessiert an Trackdub? Tragen Sie sich in die Launch-Liste ein und erfahren Sie als Erste, wenn Downloads, Versionshinweise und Einladungen zur Vorschau bereitstehen.",
   "5c51a6d3fd1b9942": "Durch sprecherbezogenes Stimmklonen wird jede Zeile mit der vorgesehenen Dauer erzeugt. Die Prosodie lässt sich anpassen (Tempo, Betonung, Pausen), und jede Zeile kann einzeln neu erzeugt werden, ohne den Rest erneut zu verarbeiten.",
   "5c86c5aa18fd9ded": "CPU-Fallback – immer verfügbar",
+  "5cddcb52d44a0a9c": "Grenzen offen benannt",
   "5cf58c81cc989ecb": "Synchronisieren Sie das auf Spanisch. Behalten Sie die Originalmusik bei. Generieren Sie Zeile 42 mit langsamerer Prosodie neu. Liefern Sie alles noch vor der Mittagspause.",
   "5dde67a3df456d8a": "mp4 / h264 / aac",
+  "5e521a6cb0292211": "Wenn Sie bis morgen früh ein Video mit einer direkt in die Kamera sprechenden Person in zwanzig Sprachen und mit perfekt passenden Mundbewegungen liefern müssen, kann eine auf Lippensynchronisation ausgerichtete Cloud-Lösung der richtige erste Ansatz sein. Wenn Sie dagegen eine Staffel unter Geheimhaltungsvereinbarung produzieren und dabei Glossarvorgaben durchsetzen und per-line-Korrekturen vornehmen müssen, ist eine vorrangig lokale Workstation für Audiosynchronisation die langfristig tragfähige Lösung.",
+  "5ed19c3790ec25c7": "Bleiben auf Ihrem Rechner, sofern Sie keiner Übertragung ausdrücklich zustimmen",
+  "5eef6d5b0f42ffd7": "Synthetisieren Sie jede Dialogzeile mit einer Stimme, die zum Sprecher passt und den zeitlichen Rahmen der Einstellung einhält. Prosodie, Sprechtempo und Sprecheridentität zählen mehr als bloße Klarheit. In professionellen Workflows lässt sich ein einzelner Take neu generieren, ohne dass benachbarte Dialogzeilen oder die Mischung neu erstellt werden müssen.",
   "5f56c5e0a555440f": "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU",
   "5f62877b100726c0": "10 GB für App + mitgelieferte Modelle",
   "5fb141a999fb5a80": "Trackdub ist für Windows, macOS und Linux konzipiert und nutzt auf allen drei Plattformen dasselbe Projektformat. Welche Beschleunigungsanbieter verfügbar sind, hängt von Betriebssystem und Hardware ab. Die Ausführung auf der CPU bleibt jedoch der plattformübergreifende Fallback.",
@@ -434,14 +473,21 @@
     }
   ],
   "642459faa47a5674": "RAM",
+  "64552c3e26c92704": "Ja. Eine moderne GPU für den Privatgebrauch mit DirectML oder TensorRT RTX führt die gesamte KI-Videosynchronisation – ASR, Übersetzung, TTS und Mischung – schneller als in Echtzeit aus. Dank CPU-Fallback lassen sich auch auf einem Laptop kürzere Aufträge bearbeiten.",
+  "647558003c5ba85a": "KI-Übersetzung",
   "6487c80ab6bb1372": "Stimmklonen pro Sprecher",
+  "6493abc423975d00": "Cloud-Tools rechnen üblicherweise pro Minute der Ausgabe ab – die Kosten fallen also bei jeder Nutzung erneut an. Klassische Studiosynchronisation kann mehrere zehn Dollar pro fertiger Minute kosten. Die Tarifstufe Free von Trackdub versieht die Ausgabe mit einem Wasserzeichen und ist auf fünf Minuten begrenzt; die Pro-Lizenz kostet einmalig $149 und ermöglicht unbegrenzte lokale Durchläufe ohne Minutengebühr.",
   "64e3491a7ce31a52": "Übersetzung",
+  "6501acd419fa3211": "KI-Synchronisationsdienst in der Cloud",
+  "65623c67b52b5921": "Sprecherdiarisierung & Sprecherzuordnung",
   "65964946aced5181": "CPU",
   "65dc536dc401c7bb": "Entwickler",
+  "6604334a5c5732bc": "Eine Checkliste zum Ausdrucken, die Sie durch jeden Verarbeitungsschritt bis zum fertigen KI-synchronisierten Video führt – ohne die Kontrolle abzugeben. Acht Abschnitte behandeln Medienimport, ASR, Übersetzung, Sprecherdiarisierung, TTS, Mischung, Zuverlässigkeit und Datenschutz. Jeder Punkt nennt eine konkrete Prüfung, die Sie durchführen sollten, bevor Sie eine Pipeline als produktionsreif einstufen.",
   "664bbd27d3635e35": "Werden nie hochgeladen. Sie wählen den Ordner und können ihn jederzeit vollständig löschen.",
   "665cbb7042a42206": "Übersetzen",
   "66769786996a90cd": "DirectML",
   "6686cba3be3db999": "Hintergrundmusik",
+  "668d43c9f227822c": "Was ist KI-Synchronisation?",
   "66bd3142519d2858": "Cloud-Übersetzung",
   "66d40eb84aa4527e": {
     "c": "Alle Preise, Lizenzbedingungen und häufig gestellten Fragen →",
@@ -462,10 +508,19 @@
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · unterstützte Intel-CPU, -GPU oder -NPU",
   "6825c3e780614781": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
   "68c537cb4a6497af": "Wird über den Provider-Katalog von Windows ML installiert und nur für kompatible Verarbeitungsschritte verwendet.",
+  "68f95bfabbf06b23": "Planen Sie einen neuen lokalen Workflow für KI-Synchronisation von Grund auf.",
   "69d573c65565933e": "Übersetzen",
   "69fc026b1720d5c2": "E-Mail-Adresse konnte nicht gespeichert werden",
   "6a48fd0a37e725a1": "Rechtliches",
   "6a99520c3c666d84": "Bearbeitbares Transkript",
+  "6afd6051dbdb2685": [
+    {
+      "c": "Editor-Suiten mit einfachen Synchronisationsfunktionen",
+      "i": 1,
+      "t": "strong"
+    },
+    " (wie Descript): kurze Formate am vorhandenen Schnittplatz, keine Lokalisierung am Fließband."
+  ],
   "6b6a99f6ee7ce3e1": {
     "c": "Schließen Sie die Sicherheitsprüfung ab, um die Anmeldeschaltfläche zu aktivieren.",
     "d": {
@@ -554,6 +609,7 @@
   "70cd10ee2e0047bf": "Lautheitsreferenz (LUFS)",
   "73e2485222d94b65": "Ausgangstext der Zeilen, die Sie an einen gehosteten Provider weiterleiten.",
   "73e770f60f061d36": "Erfordert ein kompatibles Modell, einen passenden Treiber und ein installiertes Provider-Paket. Beim ersten Durchlauf kann ein Engine-Cache kompiliert werden.",
+  "7401a95dca5e0899": "Wann sich was eignet",
   "74022c028692b769": "Ubuntu 22.04+ / Debian 12+ oder eine vergleichbare glibc-Distribution, x64 oder arm64. Beschleunigung über NVIDIA CUDA, ansonsten Ausführung auf der CPU.",
   "7416b7e8a119ac3c": [
     {
@@ -573,6 +629,7 @@
       "t": "a"
     }
   ],
+  "7469a46be5363b3e": "Worauf Sie bei einem KI-Synchronisationstool achten sollten",
   "755d296440d29392": "Transkribieren",
   "75baf3aad054b5fe": [
     "Quelltranskript · ",
@@ -583,6 +640,20 @@
     }
   ],
   "75f6cd8e71f906ba": "Das Manifest",
+  "75f9f8ffffc135aa": [
+    "Sie möchten diese Checkliste verlinken? Verwenden Sie ",
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    " als Linkziel."
+  ],
+  "766a0a479a05cafb": "Gruppieren Sie Redebeiträge nach Sprechern, damit die richtige Stimme die richtigen Dialogzeilen spricht. Podiumsdiskussionen, Interviews und überlappende Dialoge sind besonders schwierig. Lassen sich Sprecherzuordnungen nicht bearbeiten, erzwingt eine einzige Fehlzuordnung eine komplette Neusynchronisation. Lokale Workstations sollten die Zuordnung anzeigen und es ermöglichen, Redebeiträge aufzuteilen, zusammenzuführen oder neu zuzuordnen.",
   "768fde7e1fd1f925": [
     {
       "c": "Wählen Sie Ihre Ausstattung.",
@@ -595,8 +666,10 @@
       "t": "span"
     }
   ],
+  "7794ed04726fb21a": "Welche KI-Synchronisationssoftware die beste ist, hängt von der Aufgabe ab. Cloud-Dienste eignen sich für einzelne Social-Media-Clips. Für Serienproduktionen, Material, das einer Geheimhaltungsvereinbarung unterliegt, oder einen Rückstau an Kundenaufträgen bietet ein vorrangig lokales KI-Synchronisationstool wie Trackdub Kontrolle über jeden Verarbeitungsschritt, fortsetzbare Aufträge und keine Abrechnung pro Minute.",
   "77d5b06bb2fc5c6d": "Preise",
   "785c1e9e69cf0d68": "Kein Konto erforderlich",
+  "7889c7830434f9b2": "Wie viel kostet KI-Synchronisation?",
   "78a7e3f8b9b9b14c": "CLI + SDK",
   "791d5e78758a36bc": "CLI-Schnellstart",
   "7982b3041b9ae1d0": "Dauer",
@@ -648,7 +721,9 @@
       "t": "div"
     }
   ],
+  "7b9dd87156c3e2d8": "KI-Synchronisation",
   "7c102ef7ac17682b": "Benachrichtigung zum Start",
+  "7cf485ba13d0ad82": "Prüfen Sie eine bestehende Pipeline für KI-Synchronisation anhand fester Vorgaben.",
   "7d37d13ae87e059f": "SDK",
   "7e59370f73695a66": "VRAM",
   "7e5d32a73a2011b3": [
@@ -663,8 +738,10 @@
       "t": "span"
     }
   ],
+  "7e6fca5c143fe0ee": "Auf dieser Seite",
   "7f3add9ecb2a821e": "Funktionsumfang von Descript und ElevenLabs Dubbing gemäß der öffentlich zugänglichen Dokumentation der jeweiligen Anbieter, geprüft im Juli 2026. Der Funktionsumfang kann sich ändern; prüfen Sie vor Ihrer Entscheidung den aktuellen Stand.",
   "7f7a17a1d7f0ef76": "Werden im Projektordner Ihrer Wahl gespeichert. Beim Löschen des Projekts werden sie ebenfalls gelöscht.",
+  "7f8f7be485660528": "Was ist KI-Synchronisation?",
   "7fbb2cefc22d488b": "Server falsch konfiguriert",
   "7fdd0fd1819e0639": [
     {
@@ -704,16 +781,19 @@
   "81d7078b069c5f54": "Medienanalyse mit ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Dasselbe Projektformat. Dasselbe Ergebnis.",
   "829051bc7b0a2e20": "Nein. Die Ausführung auf der CPU ist die plattformübergreifende Basis. Auf kompatibler Hardware kann jeder Verarbeitungsschritt TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO oder QNN nutzen, mit automatischem Fallback, wenn ein Provider oder eine Modellkombination nicht verfügbar ist.",
+  "82a313262a8242a0": "Die Grenzen zwischen den Kategorien sind fließend. Testen Sie mit Ihrem eigenen Material statt mit Anbieter-Demos – achten Sie besonders auf Namen, Sprecherwechsel bei mehreren Sprechern und Hintergrundmusik.",
   "82d7aa18448072d0": "Immer verfügbar. Projekte lassen sich auch ohne GPU abschließen.",
   "82f70a50364b9d1d": "Zeitleiste",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Pipeline",
+  "852370558d34bc2a": "Bricht bei vorübergehenden Fehlern ganze Aufträge ab",
   "85962fdfb2bb766d": "Breite Hardwareunterstützung",
   "861a366527caee7f": "Eine Workstation, nicht bloß eine Oberfläche für ein Modell.",
   "863236a311da83e5": "Was passiert mit meinen Daten, wenn ich Trackdub deinstalliere?",
   "8632e1f71130db0b": "Domäne, Anwendung, Inferenz, SDK und CLI werden unter Apache 2.0 veröffentlicht. Bei der Desktop-App und der Lizenzierungsschicht ist der Quellcode einsehbar.",
   "8675abcc6bfb6c9c": "Sprecher zuordnen. Jedem eine Stimmreferenz zuweisen.",
   "86c0c64ab3d35ba2": "API, Warteliste für Unternehmen",
+  "86f15bbf0ecbcb3f": "Betrachten Sie jeden Verarbeitungsschritt als klar definierte Einheit mit verbindlichen Ein- und Ausgaben. Wenn in der fertigen Mischung etwas falsch klingt, liegt die Lösung fast immer an einer dieser sechs Stellen – und nicht darin, „alles neu zu generieren“.",
   "8780d6603f08b2d9": "Die Verfügbarkeit im Katalog und die Modellunterstützung bestimmen, ob ein Verarbeitungsschritt den QNN-Ausführungspfad nutzen kann.",
   "87f08d8053749cc9": "Verifizierung abgelaufen. Bitte führen Sie sie erneut durch.",
   "8855be12fc2f4d69": "Für den Launch vormerken",
@@ -723,8 +803,12 @@
   "8b2da7524e9c8d04": "Ja, manuelle Zuordnung Sprecher→Stimme",
   "8c16445932c3c091": "Container",
   "8cbf88ad463a8be1": "Sechs Verarbeitungsschritte. Jeder liefert ein konkretes, überprüfbares Artefakt.",
+  "8d088a9a26ac644e": "Preise",
+  "8d3de537508d7443": "Die sechs Verarbeitungsschritte",
   "8d8d909099f728ec": "64 GB",
+  "8e52d8e628024533": "Welche Lösung passt wann?",
   "8f34db7ec1fb1ab8": "SSD · 50 GB frei für Modell- und Engine-Cache",
+  "90013eaf8d5ef73f": "Daten",
   "911c28b61c54fc49": "Schauen Sie bei jedem Verarbeitungsschritt unter die Haube.",
   "913a5f5bc3ad1d5a": "Lesen →",
   "922a35c6dca4ebd6": "Windows 11 · Intel",
@@ -767,6 +851,9 @@
   },
   "94dd445417b89798": "Schneller, vielseitiger NVIDIA-Ausführungspfad",
   "9573917d101ff42d": "Ducking für Musik / SFX",
+  "9588289bb956e0d6": "Dokumentation",
+  "958cc72c70f393d9": "Den gesamten Workflow auf der Trackdub-Startseite ansehen →",
+  "960e67ffe0e06384": "Ein Knopfdruck, undurchsichtige Pipeline",
   "9619b582cd03e49b": "Vorrangig lokal",
   "97163091024e0bde": "Lautheit",
   "9735baecc99c74b8": "mp4 + Stems",
@@ -777,6 +864,7 @@
   "983a52e1b633c340": "Konfiguration 02 · Für den Alltag",
   "986935b281da8893": "Windows · jede DX12-GPU",
   "987f6bc062f1c1c9": "[ Zeile neu generieren ] [ Alle Zeilen des Sprechers neu generieren ]",
+  "996b16933eea5078": "Wandeln Sie die Sprache im Ausgangsmaterial in Text mit Zeitstempeln um. Bei Namen, Fachbegriffen, Akzenten und gleichzeitigem Sprechen kommt es hier leicht zu Fehlern. Korrigieren Sie diese direkt: Ein falscher Eigenname verfälscht auch Übersetzung und TTS. Bearbeitbare Transkripte mit per-line-Zeitangaben sind hilfreicher als undurchsichtige „Konfidenzwerte“, aus denen sich keine konkreten Maßnahmen ableiten lassen.",
   "998a95f1c5cc46c0": {
     "c": [
       {
@@ -796,6 +884,7 @@
   "99ab764badc13bb8": "Architektur",
   "99cc9fe75bc6ca8f": "Anforderungen",
   "9aff26336546eab2": "Jedem erkannten Sprecher wird ein kurzer Referenzclip zugeordnet, den Sie prüfen oder ersetzen können. Der Verarbeitungsschritt zur Spracherzeugung nutzt diese Referenz: eine Stimme pro Person, nicht eine einzige „KI-Stimme“ für das gesamte Video. Die Referenzen bleiben auf Ihrer Festplatte.",
+  "9be6854f39e5aec7": "Grenzen, offen benannt",
   "9c6ade88deb99ba0": "Trackdub ist eine Desktop-Workstation zum Übersetzen, Vertonen und Mischen von Videos. Jeder Verarbeitungsschritt der Pipeline lässt sich einsehen, bearbeiten und erneut ausführen – vom Transkript bis zur fertigen Mischung. Ihre Medien verlassen Ihren Rechner nur, wenn Sie es erlauben.",
   "9d5673ff5fec5a77": "12 Kerne oder mehr",
   "9da0c7ba5ba09980": "Linux oder erweiterte Windows-Konfiguration · NVIDIA-GPU",
@@ -849,8 +938,13 @@
   "a549e57a361efcfd": "Mischen",
   "a5f5ae053243a1e9": "Wird auf NVIDIA-Karten ohne RTX verwendet.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
+  "a6bba7aa7ee41420": "Welche Sprachen unterstützt werden, hängt von den zugrunde liegenden ASR-, MÜ- und TTS-Modellen ab. Trackdub unterstützt zum Start Dutzende Ausgangs- und Zielsprachen. Mit der Weiterentwicklung der zugrunde liegenden Modelle kommen weitere hinzu.",
   "a6ff5ae62f4e0491": "Am schnellsten auf unterstützter Hardware",
   "a76e3ae104cb075e": "Zur Startseite",
+  "a77846da344f556b": "Jeder Verarbeitungsschritt lässt sich prüfen und erneut ausführen",
+  "a78b3a209ee30ba6": "Workflow-Checkliste",
+  "a9735b0520c93fe2": "Meist wird alles erneut ausgeführt",
+  "a97ad187e492b586": "KI-Sprachsynchronisation (TTS)",
   "a98bc616cbb633ad": "Abb. 06 · Die standardmäßigen Datenwege. Nichts überschreitet die gestrichelte Linie, es sei denn, Sie leiten es gezielt dorthin – für jeden Verarbeitungsschritt einzeln.",
   "a9e01b356234a1aa": "Ausrichten, Musik absenken, die fertige Datei multiplexen.",
   "aa0f9aa9f2d322af": "Werden nie hochgeladen. Dekodierung, Analyse und Export erfolgen lokal.",
@@ -859,12 +953,14 @@
   "aa78882e870cf9b2": "Bleibt auf dieser Seite der Linie",
   "aaa1b93abd354e88": "So funktioniert die Pipeline im Detail.",
   "ab1bcbb3e6db2d7e": "Das dauert länger als üblich. Möglicherweise wird die Website gerade neu gestartet. Laden Sie die Seite neu – sie sollte gleich wieder verfügbar sein.",
+  "ab336e37b770cb09": "Cloud-Dienste zur KI-Synchronisation sind praktisch für einzelne Clips. Bei professionellen Projekten – einer Serie, einem Rückstau an Kundenaufträgen oder Material, das einer Geheimhaltungsvereinbarung unterliegt – summieren sich die Nachteile gegenüber einem lokalen KI-Synchronisationstool jedoch schnell.",
   "ab8d96b4c819d710": "Brauche ich eine GPU?",
   "abbc11b9a760ec1f": "NVMe-SSD · 100 GB frei",
   "ac59b9f0267c0eb3": "Modellcache",
   "ac794cc44fcae3b6": "ONNX-Modelle und Engine-Caches. In den Einstellungen löschbar.",
   "ad7d541bed3361d2": "Intel-Beschleunigung über den Katalog",
   "ae00e5922a0d9149": "Nicht zutreffend",
+  "ae0ebdd90d21833b": "Die Korrektur einer einzelnen Dialogzeile erfordert keine Neuberechnung des restlichen Projekts.",
   "ae2c7d62cc279450": "E-Mail-Adresse ist zu lang",
   "af847848672f3f8a": "Nur App-Version und Betriebssysteminformationen. Keine Medien, keine Projektdaten.",
   "af8e9a47e1094565": "Ja. Sie können Übersetzung oder Spracherzeugung an einen von Ihnen konfigurierten Provider weiterleiten, während Import, Transkription, zeitliche Abstimmung, Mischung und der Rest des Projekts lokal bleiben.",
@@ -879,21 +975,42 @@
   "b370e3ee964af29f": "CLI und SDK",
   "b4829cbdd68a2c91": "Voraussetzung",
   "b4ee73c27153c899": "Trackdub ist eine vorrangig lokal arbeitende Desktop-Workstation zur Synchronisation von Videos in andere Sprachen. Bearbeitbare Verarbeitungsschritte, deterministische Durchläufe – Ihre Medien bleiben auf Ihrem Rechner.",
+  "b5a0e8fc4c4acc6e": "Demultiplexen Sie das Ausgangsmaterial, vereinheitlichen Sie die Abtastrate und lassen Sie das ursprüngliche Bild unverändert. Ein sauberer Medienimport erhält Stems und Timing-Metadaten, damit spätere Verarbeitungsschritte keine Synchronisationsprobleme verursachen. Fehler machen sich hier durch fehlende Kanäle, falsche Bildraten oder Exporte bemerkbar, deren Timing zunehmend von der Zeitleiste abweicht.",
   "b6403816f110b442": "Immer verfügbar. Projekte lassen sich auch ohne Hardwarebeschleuniger abschließen.",
   "b77ea82b4bf9fe64": "Sprache",
   "b7b15ab6653f6eff": "Keine erforderlich. CPU-Inferenz oder Auslagerung rechenintensiver Verarbeitungsschritte an einen Cloud-Provider",
   "b7bc36de32157704": "Wie werden Modelllizenzen gehandhabt?",
   "b8115ae9b3917292": "NVIDIA Inception Program",
+  "b8a461cfd622e1d7": "Dauerhafte Abrechnung pro Minute",
   "b97c3e3196b4dab8": "Werden im Ausgabeordner Ihrer Wahl gespeichert.",
   "bab590de844c94df": "Leitfaden zur KI-Synchronisation",
   "bacd8e8d2e13c5e1": "CPU-Fallback",
+  "bae4fceabda94406": "Korrektur einer einzelnen Dialogzeile",
   "bb263cc8fed21a95": "32 GB",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (Build 19044) oder Windows 11",
+  "bc6d87f230091b41": "KI-Synchronisationssoftware in der Cloud vs. vorrangig lokale Workstations",
   "bcc9a4b1c42d2680": "Start",
+  "bd371561062e0771": [
+    "Veröffentlicht ",
+    {
+      "i": 1,
+      "k": "_gt_date_1",
+      "v": "d"
+    },
+    " · Aktualisiert ",
+    {
+      "i": 2,
+      "k": "_gt_date_2",
+      "v": "d"
+    },
+    " · 12 Min. Lesezeit"
+  ],
   "bda5af471ef547e0": "Mehr",
+  "bdb9f5405c6f1641": "So funktioniert KI-Synchronisation 2026 Schritt für Schritt — ASR, Übersetzung, Sprecherdiarisierung, TTS und Mischung — und so schneidet lokale KI-Videosynchronisationssoftware im Vergleich zu Cloud-Diensten ab.",
   "bdc029076778ded6": "Schnellste unterstützte Leistungsstufe",
   "bdc544fff8b0161e": "Betriebssystem",
   "be1da3273ffdb5bd": "Erneut versuchen",
+  "bea02e42d1d87f78": "Aufträge lassen sich nach Abstürzen, Fehlern durch unzureichenden Arbeitsspeicher oder Abbrüchen fortsetzen.",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -902,29 +1019,50 @@
     " GitHub"
   ],
   "bfd26db3588a4a52": "Ja. Der automatische Modus wählt für jeden Verarbeitungsschritt den besten kompatiblen Provider, während Sie über eine Ausführungsrichtlinie Provider bevorzugen oder ausschließen können. Ein Verarbeitungsschritt kann auf einen Fallback zurückgreifen, ohne den Rest des Projekts zu verändern.",
+  "bfe1e0b97f971684": "Mischung & Vorschau",
   "c0242706b34d90a6": "84% (VAD)",
   "c0da923bb9251762": "Das absolute Minimum",
   "c1348d46998fa2de": "8 GB",
   "c1955dd729aa1afa": "Sie stehen auf der Liste.",
   "c1d11fd61b62513e": "Ihre Festplatte, Ihre Dateien",
+  "c223809da3d34e53": "Welche KI-Synchronisationssoftware ist 2026 die beste?",
   "c23d04f37cae3c25": "CoreML",
   "c2f3340c5fc9d5b2": "Vorrangig lokale Synchronisation, Verarbeitungsschritt für Verarbeitungsschritt. Bearbeitbares Skript, Stimme pro Zeile, zeitliche Ausrichtung, Mischung: alles überprüfbar.",
   "c31717190ed45ec7": "Komfortables Arbeiten mit 1080p-Projekten.",
   "c3ad43fb8c725db5": "Konfiguration 01 · Nur CPU oder Cloud-Verarbeitung",
   "c3bfb24e8ef886ac": "Dialog EN",
+  "c40ae4ee32e3624f": "KI-Synchronisation basiert auf einer Kette von Modellen, nicht auf einem einzelnen. Ein Ausgangsvideo wird transkribiert, übersetzt, nach Sprecherwechseln unterteilt, mit synthetischen Stimmen neu vertont und wieder mit der ursprünglichen Musik und den Effekten abgemischt. Tools zur KI-Videosynchronisation verbinden diese Verarbeitungsschritte zu einer Pipeline. Die Qualität der fertigen Synchronfassung hängt vom schwächsten Glied ab. Jeder Verarbeitungsschritt hat seine eigenen Fehlerquellen: falsch transkribierte Namen, Übersetzungen, die den Ton verfehlen, eine Dialogzeile mit dem falschen Sprecher oder ein TTS-Take, der länger dauert als die Einstellung.",
   "c4c835c44717f499": "Breiteste GPU-Unterstützung unter Windows, einschließlich Intel Arc und AMD Radeon.",
   "c59720248f69d5aa": "Empfohlen",
+  "c6421dd90c20ac07": "Wer danach sucht, verwendet unterschiedliche Begriffe: KI-Synchronisation, KI-Videosynchronisation, KI-Sprachsynchronisation oder einfach „ein Video mit KI synchronisieren“. Hinter jeder Bezeichnung steckt dieselbe Pipeline mit sechs Verarbeitungsschritten. Die Tools unterscheiden sich darin, wie viel dieser Pipeline Sie prüfen, bearbeiten und erneut ausführen können, ohne von vorn anzufangen.",
   "c7bd905677a25394": "Per-line-MÜ anhand eines bearbeitbaren Dialogskripts in der Zielsprache und eines Glossars.",
   "c80123f6301ac7c6": "Bearbeitbare lokale Dateien, dazu Glossar und Sprecherzuordnungen.",
   "c8ad3bd97fdf9cd7": "ASR in der Ausgangssprache mit Zeitstempeln auf Wortebene.",
+  "c94699313a39bc09": [
+    {
+      "c": "Durchgängige Synchronisation in der Cloud",
+      "i": 1,
+      "t": "strong"
+    },
+    " (Tools wie Rask, HeyGen und ähnliche): schnelle Einzelprojekte, Social-Media-Clips und Demos, bei denen das mit dem Upload verbundene Risiko vertretbar ist."
+  ],
   "c98f874c1ffe70ad": "Medienanalyse",
   "c9a29a4982e8f839": "Ja. Die CLI ist in jedem Tarif enthalten, auch in Free. Die Pipeline der App lässt sich auch per Skript steuern – für die Lokalisierung im Stapelbetrieb, für CI oder über das SDK für einen On-Premises-REST-Worker.",
   "ca080a1d56d4716a": "Kurze Audioclips der Sprecher für das Stimmklonen.",
   "cac3c75ae7f88025": "Diese Seite konnte nicht geladen werden",
+  "cb0404660b15bffb": [
+    {
+      "c": "Vorrangig lokale Workstations",
+      "i": 1,
+      "t": "strong"
+    },
+    " (Trackdub): Serienproduktion, Datenschutz, bearbeitbare Verarbeitungsschritte, fortsetzbare Aufträge und planbare Kosten nach dem einmaligen Lizenzkauf."
+  ],
   "ce083b4711793d10": "Windows oder Linux · NVIDIA RTX der Serien 30 / 40 / 50",
   "cec3c8e41a4ec977": "Jenseits der Linie · nur mit ausdrücklicher Zustimmung",
   "cf10d7f3d4f07e94": "Medien analysieren. Szenen, Stille und Sprache erkennen.",
   "cf81ff9be4f2287b": "0.98×",
+  "d0c3f0fa84378652": "Cloud oder vorrangig lokal",
   "d151b6485d210a8e": "Sprecherdiarisierung",
   "d1e7c13a89a53ac8": [
     "Für die kommerzielle Nutzung geeignet",
@@ -980,14 +1118,18 @@
     "i": 1,
     "t": "Branch"
   },
+  "da3e86915cc9715c": "Checkliste herunterladen (PDF)",
   "daea603e2b1cbaa0": "Nutzt Apple Neural Engine und GPU, sofern unterstützt",
+  "db56acfbc5fcd4fa": "Manche Cloud-Produkte erzeugen Mundbewegungen Bild für Bild neu. Trackdub konzentriert sich auf Audiosynchronisation: Transkription, Übersetzung, sprecherbezogene TTS, zeitliche Abstimmung und Mischung. Lippensynchronisation ist als überprüfbarer Verarbeitungsschritt geplant, nicht als undurchsichtige Standardeinstellung. Wenn es Ihnen schon heute vor allem auf lippensynchrone Mundbewegungen im Bild ankommt, prüfen Sie neben einer lokalen Audio-Workstation auch ein Cloud-Tool mit Schwerpunkt Lippensynchronisation.",
   "dbfe36d2b6baf944": "Trackdub gruppiert Sprachsegmente nach Sprechern. Diese Zuordnungen können Sie anschließend benennen, zusammenführen oder aufteilen. Jeder Sprecher erhält einen kurzen Referenzclip, an dem sich die Spracherzeugung orientiert: ein Stimmklon pro Person, nicht eine Stimme für das gesamte Video.",
   "dc5d1e290a042f6d": "Wird ausgewählt, wenn Modell und RTX-Laufzeitumgebung kompatibel sind",
+  "dc98ce6e8cf6467d": "Moderne KI-Sprachsynchronisation setzt Tonfall, Sprechtempo und Sprecheridentität gut um, doch kein Modell verarbeitet Namen, Fachbegriffe oder gleichzeitiges Sprechen fehlerfrei. Professionelle Ergebnisse liefern Tools, mit denen Sie Transkript, Übersetzung, Sprecherzuordnung und einzelne TTS-Takes bearbeiten können, ohne die gesamte Pipeline erneut auszuführen.",
   "dcd404de1af2eff3": "Kann die gesamte Pipeline offline laufen?",
   "dd2308e4e235db4b": "Seite neu laden",
   "dd2f9d599b88a0e8": "Läuft lokal",
   "dd3f019dd4a099fb": "Fragen",
   "dea5973142beab92": "Beliebige 64-Bit-CPU mit x64- oder ARM64-Architektur",
+  "deb113fd7a8960e3": "Moderne Consumer-GPUs führen den gesamten KI-Synchronisationsstack schnell genug für den Produktionseinsatz aus. Mit DirectML und TensorRT RTX laufen ASR und KI-Sprachsynchronisation auf einer Mittelklasse-Grafikkarte deutlich schneller als in Echtzeit; ein CPU-Fallback sorgt dafür, dass die Pipeline auch auf Laptops nutzbar bleibt. Sobald die Inferenz auf Ihrer eigenen Hardware läuft, verändern sich Datenhoheit, Kosten und Iterationsgeschwindigkeit zugleich.",
   "deb1b32812bbc1a1": "Sprache erzeugen",
   "dee8a2bed5fa47ca": "Die Pipeline",
   "def9cfcf29316966": "Klare Antworten.",
@@ -1011,30 +1153,39 @@
   ],
   "e3ffbb156b9e1e20": "Ressourcen",
   "e439b47a90578ee7": "Neugenerierung pro Zeile / Clip",
+  "e4911e502264cb64": "Auf dieser Seite",
   "e58a767100a9d293": "nicht erforderlich",
+  "e5b77823629ab486": "Umfasst KI-Synchronisation auch Lippensynchronisation?",
   "e61504b1e7c2d5bb": "SFX",
   "e649279548008790": "Standardmäßig deaktiviert · pro Projekt und Verarbeitungsschritt",
   "e70890d72f30e576": "Ja, in jedem Tarif, auch Free. Exporte im Tarif Free tragen ein kleines Wasserzeichen und sind auf 5 Minuten begrenzt; bei Pro entfallen beide Einschränkungen. Laut Manifest ist jedes mitgelieferte Modell für die kommerzielle Nutzung geeignet. Modelle, die nur für Forschungszwecke zugelassen sind, werden daher niemals geladen.",
   "e717c407a86d5f06": "CPU (ONNX Runtime)",
+  "e79304e4e0ef9442": "Stems (Stimmen, Musik, Effekte) lassen sich trennen und neu abmischen.",
   "e7d756ecad12dd76": "Fortsetzen",
   "e8591734b1e56d65": "Schließen Sie die Sicherheitsprüfung unten ab, um sich in die Launch-Liste einzutragen.",
   "e91e30033a833aaf": "Leistung",
   "e953997d7b8c9c60": "Ja, Stimmklonen pro Clip oder Spur",
   "ea124823bd95851a": "Originalreferenz",
   "ea7c857d726ee352": "Video + Stems + Untertitel",
+  "ea987531a1e44392": "Das Preismodell passt zum Arbeitsalltag: kostenlos und ohne Kreditkarte testen, danach unkompliziert zur unbegrenzten lokalen Nutzung wechseln. In der Tarifstufe Free von Trackdub sind Exporte mit einem Wasserzeichen versehen und auf fünf Minuten begrenzt; Pro kostet einmalig $149, ohne Abrechnung pro Minute.",
   "eae6f55ed460a001": "Trackdub kann pro Verarbeitungsschritt TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN oder CPU auswählen. Legen Sie eine Auswahlregel fest oder überlassen Sie Trackdub die Auswahl. Die folgenden Leistungsstufen dienen als Orientierung; gemessene Benchmark-Ergebnisse werden vor der Veröffentlichung von v1 über DubBench bereitgestellt.",
   "ec8e528936b96b22": "Sicherheit",
   "ecb625bc5f1e5646": "Gleiches Projektmanifest + gleiche Modelle = gleiches Ergebnis. Jeder Verarbeitungsschritt protokolliert seine Eingaben.",
   "ece15ce7955e5f0e": "Sie stehen auf der Liste. Wir benachrichtigen Sie per E-Mail, sobald Trackdub erscheint.",
   "ed5e16b03e8717b7": "Plattformen",
   "ed72225c302b8bb1": "Über den Katalog bereitgestellte Unterstützung für Intel-CPUs, -GPUs und -NPUs",
+  "edbff7a9eab3e514": "So setzt Trackdub es um",
   "eeb65e3e78be9c85": "Ungültige E-Mail-Adresse",
+  "eec49a41f4b73c3a": "Brotkrumennavigation",
+  "ef4387d1f324732b": "Die meisten cloudbasierten KI-Synchronisationsdienste bieten eine eingeschränkte kostenlose Tarifstufe mit Wasserzeichen und Minutenbegrenzung. Trackdub bietet eine kostenlose Desktop-Tarifstufe mit einem Projektlimit von fünf Minuten und Wasserzeichen sowie eine Pro-Lizenz für einmalig $149 zur unbegrenzten lokalen Nutzung ohne Wasserzeichen.",
   "ef8139080e5db3b2": "Server nicht erreichbar. Versuchen Sie es in Kürze noch einmal.",
   "efc6741f5800696b": "Zero-Shot-TTS. Jede Zeile einzeln neu erzeugen.",
   "f02b226d6de5f1f0": "Ein klarer, nachvollziehbarer Weg von den Quellmedien bis zur fertigen Mischung. Nichts bleibt verborgen.",
   "f043b2c5d1f95e56": "bearbeitbares Transkript",
   "f07aff8d64b7e77b": "Die Modellkompatibilität entscheidet, ob ein Verarbeitungsschritt weiterhin über CoreML ausgeführt wird oder auf die CPU zurückgreift.",
   "f08afb1daf7281d0": "Seite nicht gefunden",
+  "f09cebe39ce5e0b9": "Kein KI-Synchronisationstool kann zaubern. Gleichzeitiges Sprechen, starke Akzente, eingeblendeter Text, der der gesprochenen Dialogzeile widerspricht, und Reste von Hintergrundmusik in der Sprachspur erfordern weiterhin menschliches Urteilsvermögen. Die Neugenerierung von Mundbewegungen zur Lippensynchronisation ist eine andere Aufgabe als die Audiosynchronisation: Einige Cloud-Produkte sind hier derzeit führend. Trackdub konzentriert sich auf überprüfbare Audio-Verarbeitungsschritte und sieht die Lippensynchronisation als künftigen Verarbeitungsschritt der Pipeline vor – nicht als versteckte Veränderung Ihres Bildmaterials.",
+  "f0c7675c948a3bbe": "Echte lokale Beschleunigung – mit DirectML, TensorRT RTX oder einer gleichwertigen Lösung – und ein praxistauglicher CPU-Fallback.",
   "f2cfd211a6a09388": "Wählen Sie in Trackdub eine Datei oder einen Ordner aus. Trackdub liest den Mediencontainer aus, extrahiert die Audiospur und erkennt Schnittgrenzen sowie Sprachaktivität. So entsteht die Grundlage für alle nachfolgenden Verarbeitungsschritte.",
   "f2e393e1419f8c99": "Dokumentation",
   "f310f1406a3ff9ff": [
@@ -1045,6 +1196,7 @@
     },
     " von 06"
   ],
+  "f50ab9d48e279948": "Häufige Fragen zur KI-Synchronisation",
   "f6750fb4edac7f1e": "4K, lange Formate, viele Sprecher, keine Wartezeit.",
   "f68afb6225ff5be8": [
     {
@@ -1058,19 +1210,34 @@
       "t": "div"
     }
   ],
+  "f6ea8737623cbea9": [
+    {
+      "c": "APIs mit Fokus auf Spracherzeugung",
+      "i": 1,
+      "t": "strong"
+    },
+    " (ElevenLabs und ähnliche Anbieter): individuelle Pipelines, wenn ASR und Übersetzung bereits abgedeckt sind und Sie nur TTS benötigen."
+  ],
   "f75bd3576a170a71": "Apple Neural Engine + GPU",
   "f76fe6fca89853f3": "Medien, Transkripte, Stimmreferenzen und generierte Audiodateien bleiben auf Ihrer Festplatte. Die Cloud schalten Sie pro Projekt und Verarbeitungsschritt ausdrücklich zu.",
   "f7b8371dee79d7f5": "Trackdub-Startseite",
+  "f855847a9ce49e42": "Einmaliger Lizenzkauf, unbegrenzte lokale Durchläufe",
   "f9097401d0cbdd63": "Stimm- und Instrumental-Stems werden getrennt und bleiben erhalten. Die Absenkung während des Dialogs erfolgt automatisch – oder manuell, wenn Sie möchten.",
   "f98fad4920db864b": "Zeile 004",
   "f9ddaeacc9c7163f": "E-Mail-Adresse eingeben",
   "fa7a2f89ec8d765d": "Absenkung",
+  "fa813b6fbf1b09d9": "Nur diese Dialogzeile neu generieren, den Rest beibehalten",
+  "fa815a36906050ba": "Wie viele Sprachen unterstützt KI-Videosynchronisation?",
+  "fb32ac21dec7c1bf": "Im Browser ansehen →",
   "fbc54fbbd428380b": "Speicherplatz",
   "fc7d44df4ecd976d": "Zu {section} springen",
   "fc89bf0e1baeb927": "E-Mail-Adresse",
+  "fca0aa6fe5d4b4ee": "Kostenloser Download · PDF · 2 Seiten",
   "fcff74cf3de471e7": "Ausrichten",
+  "fd6fbc2b063a52c5": "Gibt es ein kostenloses KI-Synchronisationstool?",
   "fd95fdbeaea41d3f": "Über den Katalog bereitgestellte AMD-GPU-Unterstützung für kompatible ONNX-Graphen",
   "fdc137aa9519a441": "Quellmedien",
+  "fe2adda3c8edb500": "Medien werden zu einem Drittanbieter hochgeladen",
   "fe59f0da51464140": "Glossar · 12 Begriffe festgelegt",
   "ff0abbcce5b9f0f9": "Abwärtskompatibler Fallback für Intel-, AMD- und NVIDIA-Hardware; die Modellunterstützung variiert je nach Verarbeitungsschritt.",
   "ff6fb67a9eeaeaff": "Durchlauf",
