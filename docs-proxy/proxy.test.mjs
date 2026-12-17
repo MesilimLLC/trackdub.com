@@ -449,3 +449,44 @@ test("does not loop when Docs7 redirects to the public docs URL it already serve
 
   assert.equal(response.status, 502);
 });
+
+test("forwards Range and If-Range so Docs7 can answer 206", async () => {
+  let upstreamRequest;
+  await proxyDocsRequest(
+    new Request(`${DOCS}/media/clip.mp4`, {
+      headers: { range: "bytes=0-99", "if-range": '"v1"' },
+    }),
+    {
+      fetchImpl: async (request) => {
+        upstreamRequest = request;
+        return new Response("x", { status: 206, headers: { "content-type": "video/mp4" } });
+      },
+    },
+  );
+
+  assert.equal(upstreamRequest.headers.get("range"), "bytes=0-99");
+  assert.equal(upstreamRequest.headers.get("if-range"), '"v1"');
+});
+
+test("does not emit a protocol-relative Location from a //-leading docs path", async () => {
+  const response = await proxyDocsRequest(new Request(`${DOCS}/`), {
+    fetchImpl: async () =>
+      new Response(null, { status: 301, headers: { location: "/docs//evil.example" } }),
+  });
+
+  const location = response.headers.get("location");
+  assert.ok(location && !location.startsWith("//"), `unexpected location ${location}`);
+  assert.equal(new URL(location).origin, DOCS);
+});
+
+test("loops are caught for a same-URL 301 on a non-POST method", async () => {
+  const response = await proxyDocsRequest(
+    new Request(`${DOCS}/guides`, { method: "PUT", body: "x" }),
+    {
+      fetchImpl: async () =>
+        new Response(null, { status: 301, headers: { location: `${ORIGIN}/docs/guides` } }),
+    },
+  );
+
+  assert.equal(response.status, 502);
+});
