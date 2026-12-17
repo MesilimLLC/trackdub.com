@@ -27,7 +27,10 @@ export const Route = createFileRoute("/docs")({
   // Redirect it to /docs/ with the query kept, which the Worker does match.
   beforeLoad: ({ location }) => {
     if (location.pathname === "/docs" && location.searchStr && location.searchStr !== "?") {
-      throw redirect({ href: `/docs/${location.searchStr}`, replace: true });
+      // Keep the fragment (e.g. #manifest): the redirect destination is rebuilt
+      // from searchStr, so the hash has to be appended explicitly.
+      const hash = location.hash ? `#${location.hash}` : "";
+      throw redirect({ href: `/docs/${location.searchStr}${hash}`, replace: true });
     }
   },
   component: DocsPage,
