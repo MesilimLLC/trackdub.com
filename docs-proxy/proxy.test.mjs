@@ -425,3 +425,15 @@ test("does not treat a POST answered with 303 as a loop", async () => {
 
   assert.equal(response.status, 303);
 });
+
+test("does not loop when Docs7 redirects to the public docs URL it already serves", async () => {
+  const response = await proxyDocsRequest(new Request(`${DOCS}/guides`), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 302,
+        headers: { location: `${DOCS}/guides` },
+      }),
+  });
+
+  assert.equal(response.status, 502);
+});
