@@ -253,3 +253,61 @@ test("returns 404 for non-docs paths", async () => {
 test("default export is a worker with a fetch handler", () => {
   assert.equal(typeof worker.fetch, "function");
 });
+
+test("forwards conditional and content-encoding request headers upstream", async () => {
+  let upstreamRequest;
+  await proxyDocsRequest(
+    new Request("https://trackdub.com/docs/assets/app.js", {
+      method: "POST",
+      headers: {
+        "content-encoding": "gzip",
+        "if-none-match": '"abc"',
+        "if-modified-since": "Wed, 21 Oct 2015 07:28:00 GMT",
+      },
+      body: "compressed",
+      duplex: "half",
+    }),
+    {
+      fetchImpl: async (request) => {
+        upstreamRequest = request;
+        return new Response(null, { status: 304 });
+      },
+    },
+  );
+
+  assert.equal(upstreamRequest.headers.get("content-encoding"), "gzip");
+  assert.equal(upstreamRequest.headers.get("if-none-match"), '"abc"');
+  assert.equal(upstreamRequest.headers.get("if-modified-since"), "Wed, 21 Oct 2015 07:28:00 GMT");
+});
+
+test("treats media-type q parameter names case-insensitively", async () => {
+  const response = await proxyDocsRequest(
+    new Request("https://trackdub.com/docs", { headers: { accept: "text/markdown;Q=0" } }),
+    { fetchImpl: async () => new Response("<html>docs</html>", { headers: { "content-type": "text/html" } }) },
+  );
+
+  assert.equal(response.headers.get("content-type"), "text/html");
+});
+
+test("a wildcard does not mask an explicit Markdown preference", async () => {
+  const response = await proxyDocsRequest(
+    new Request("https://trackdub.com/docs", {
+      headers: { accept: "text/markdown;q=0.8, text/html;q=0.7, text/*;q=0.9" },
+    }),
+    { fetchImpl: async () => new Response("unused") },
+  );
+
+  assert.equal(response.headers.get("content-type"), "text/markdown; charset=utf-8");
+});
+
+test("rewrites same-host http:// Docs7 redirects back to trackdub.com", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs"), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 301,
+        headers: { location: "http://mesilimllc-trackdub.docs7.io/docs/new" },
+      }),
+  });
+
+  assert.equal(response.headers.get("location"), "https://trackdub.com/docs/new");
+});

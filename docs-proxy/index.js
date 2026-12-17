@@ -6,8 +6,12 @@ const FORWARDED_REQUEST_HEADERS = [
   "accept",
   "accept-encoding",
   "accept-language",
+  "content-encoding",
   "content-type",
   "content-length",
+  // Conditional headers let Docs7 answer 304 for assets the browser already has.
+  "if-none-match",
+  "if-modified-since",
 ];
 
 // Only these upstream response headers are applied to the trackdub.com
@@ -48,27 +52,41 @@ export function isDocsPath(pathname) {
 
 function prefersMarkdown(accept) {
   if (!accept) return false;
-  const parts = accept.split(",").map((part) => {
+  const ranges = accept.split(",").map((part) => {
     const [type, ...params] = part.trim().split(";");
     let q = 1;
     for (const param of params) {
       const [key, value] = param.trim().split("=");
-      if (key === "q" && value) q = Number(value) || 0;
+      // Media-type parameter names are case-insensitive.
+      if (key?.trim().toLowerCase() === "q" && value) q = Number(value) || 0;
     }
     return { type: (type ?? "").trim().toLowerCase(), q };
   });
 
-  const markdown = parts
-    .filter((p) => p.type === "text/markdown" || p.type === "text/*" || p.type === "*/*")
-    .sort((a, b) => b.q - a.q)[0];
-  const html = parts.filter((p) => p.type === "text/html").sort((a, b) => b.q - a.q)[0];
+  // Only an explicit text/markdown range can select Markdown; wildcards may
+  // still lower HTML's quality below.
+  if (!ranges.some((r) => r.type === "text/markdown")) return false;
 
-  if (!markdown) return false;
-  if (markdown.type === "text/markdown") {
-    if (!html) return markdown.q > 0;
-    return markdown.q >= html.q && markdown.q > 0;
-  }
-  return false;
+  // RFC 9110: the most specific matching range sets a media type's quality
+  // (exact type > type/* > */*), so a wildcard cannot mask an explicit entry.
+  const qualityFor = (mediaType) => {
+    let bestSpecificity = 0;
+    let quality = 0;
+    for (const r of ranges) {
+      let specificity = 0;
+      if (r.type === mediaType) specificity = 3;
+      else if (r.type === "*/*") specificity = 1;
+      else if (r.type.endsWith("/*") && mediaType.startsWith(r.type.slice(0, -1))) specificity = 2;
+      if (specificity > bestSpecificity) {
+        bestSpecificity = specificity;
+        quality = r.q;
+      }
+    }
+    return quality;
+  };
+
+  const markdownQ = qualityFor("text/markdown");
+  return markdownQ > 0 && markdownQ >= qualityFor("text/html");
 }
 
 function markdownResponse() {
@@ -95,7 +113,9 @@ function rewriteLocation(location, upstreamUrl, downstreamUrl) {
   const target = new URL(location, upstreamUrl);
   // Rewrite absolute Docs7 redirects back onto trackdub.com so users never
   // land on the Docs7 host; external locations are unchanged.
-  if (target.origin !== new URL(DOCS_ORIGIN).origin) return location;
+  // Compare hostnames, not origins: an upstream http:// Location must still be
+  // rewritten, and the scheme is replaced below.
+  if (target.hostname !== new URL(DOCS_ORIGIN).hostname) return location;
 
   target.protocol = downstreamUrl.protocol;
   target.hostname = downstreamUrl.hostname;
