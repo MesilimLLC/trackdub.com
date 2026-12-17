@@ -4,7 +4,10 @@ const docsProxyWorker = defineWorker({
   name: "trackdub-docs-proxy",
   entrypoint: "./index.js",
   compatibilityDate: "2025-07-25",
-  routes: ["trackdub.com/docs", "trackdub.com/docs/*"],
+  triggers: [
+    { type: "fetch", pattern: "trackdub.com/docs", zone: "trackdub.com" },
+    { type: "fetch", pattern: "trackdub.com/docs/*", zone: "trackdub.com" },
+  ],
   observability: {
     logs: {
       enabled: true,
