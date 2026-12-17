@@ -159,6 +159,18 @@ test("rewrites absolute Docs7 redirects back to trackdub.com", async () => {
   assert.equal(response.headers.get("location"), "https://trackdub.com/docs/new?from=old");
 });
 
+test("rewrites protocol-relative Docs7 redirects back to trackdub.com", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 302,
+        headers: { location: "//mesilimllc-trackdub.docs7.io/docs/new" },
+      }),
+  });
+
+  assert.equal(response.headers.get("location"), "https://trackdub.com/docs/new");
+});
+
 test("leaves external redirects unchanged", async () => {
   const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
     fetchImpl: async () =>
@@ -186,6 +198,25 @@ test("serves curated markdown for Accept: text/markdown on /docs", async () => {
   assert.equal(called, false);
   assert.equal(response.headers.get("content-type"), "text/markdown; charset=utf-8");
   assert.equal(response.headers.get("vary"), "accept");
+  const body = await response.text();
+  assert.match(body, /# Docs · Trackdub/);
+  assert.equal(response.headers.get("x-markdown-tokens"), String(Math.max(1, Math.ceil(body.length / 4))));
+});
+
+test("serves curated markdown for /docs/ with trailing slash", async () => {
+  let called = false;
+  const response = await proxyDocsRequest(
+    new Request("https://trackdub.com/docs/", { headers: { accept: "text/markdown" } }),
+    {
+      fetchImpl: async () => {
+        called = true;
+        return new Response("should not be proxied");
+      },
+    },
+  );
+
+  assert.equal(called, false);
+  assert.equal(response.headers.get("content-type"), "text/markdown; charset=utf-8");
   assert.match(await response.text(), /# Docs · Trackdub/);
 });
 

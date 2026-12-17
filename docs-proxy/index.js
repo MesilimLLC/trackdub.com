@@ -72,12 +72,16 @@ function prefersMarkdown(accept) {
 }
 
 function markdownResponse() {
+  // Rough token estimate matching estimateTokens in
+  // src/lib/agent-discovery/markdown.ts.
+  const tokens = Math.max(1, Math.ceil(DOCS_MARKDOWN.length / 4));
   return new Response(DOCS_MARKDOWN, {
     status: 200,
     headers: {
       "content-type": "text/markdown; charset=utf-8",
       "cache-control": "public, max-age=300",
       vary: "accept",
+      "x-markdown-tokens": String(tokens),
       "content-signal": "ai-train=yes, search=yes, ai-input=yes",
     },
   });
@@ -85,8 +89,9 @@ function markdownResponse() {
 
 function rewriteLocation(location, upstreamUrl, downstreamUrl) {
   // Only absolute URLs are rewritten; root-relative (/docs/new) and
-  // relative locations already stay on trackdub.com.
-  if (location.startsWith("/")) return location;
+  // relative locations already stay on trackdub.com. Protocol-relative
+  // (//host/...) locations count as absolute.
+  if (location.startsWith("/") && !location.startsWith("//")) return location;
   const target = new URL(location, upstreamUrl);
   // Rewrite absolute Docs7 redirects back onto trackdub.com so users never
   // land on the Docs7 host; external locations are unchanged.
@@ -106,8 +111,13 @@ export async function proxyDocsRequest(request, options = {}) {
     return new Response("Not Found", { status: 404 });
   }
 
-  // Preserve the root site's curated markdown negotiation for /docs.
-  if (request.method === "GET" && incoming.pathname === "/docs" && prefersMarkdown(request.headers.get("accept"))) {
+  // Preserve the root site's curated markdown negotiation for /docs
+  // (trailing slash normalized, matching markdownForPath on the root site).
+  const normalizedPath =
+    incoming.pathname.length > 1 && incoming.pathname.endsWith("/")
+      ? incoming.pathname.slice(0, -1)
+      : incoming.pathname;
+  if (request.method === "GET" && normalizedPath === "/docs" && prefersMarkdown(request.headers.get("accept"))) {
     return markdownResponse();
   }
 
