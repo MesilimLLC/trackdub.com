@@ -1,4 +1,12 @@
 const DOCS_ORIGIN = "https://mesilimllc-trackdub.docs7.io";
+const DOCS7_HOST = "mesilimllc-trackdub.docs7.io";
+// The marketing site keeps /docs for markdown negotiation and redirects HTML to
+// the docs subdomain. Docs HTML is only ever served from DOCS_HOST, a separate
+// origin, so docs scripts cannot read the trackdub.com Supabase session in
+// localStorage.
+const SITE_HOST = "trackdub.com";
+const DOCS_HOST = "docs.trackdub.com";
+const DOCS_PUBLIC_ORIGIN = `https://${DOCS_HOST}`;
 
 // Only content-negotiation headers are safe to forward upstream; copying the
 // full incoming set would leak Cookie/Authorization and CF-* headers to Docs7.
@@ -14,9 +22,10 @@ const FORWARDED_REQUEST_HEADERS = [
   "if-modified-since",
 ];
 
-// Only these upstream response headers are applied to the trackdub.com
-// response. Set-Cookie, Clear-Site-Data, HSTS, CSP, and CORS headers are
-// deliberately excluded so Docs7 cannot alter the main site's security policy.
+// Only these upstream response headers are applied to the docs subdomain
+// response. Set-Cookie, Clear-Site-Data, HSTS, and CORS headers are deliberately
+// excluded so Docs7 cannot alter the security policy. The subdomain applies its
+// own CSP below.
 const FORWARDED_RESPONSE_HEADERS = [
   "accept-ranges",
   "cache-control",
@@ -30,6 +39,12 @@ const FORWARDED_RESPONSE_HEADERS = [
   "location",
   "vary",
 ];
+
+// Report-only for now: Docs7 asset origins are not verified yet, so an
+// enforcing policy could break the docs. Violations are reported in the
+// browser console and can be tightened after checking them.
+const DOCS_CSP_REPORT_ONLY =
+  "default-src 'self' https: data: blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'";
 
 // Curated markdown for /docs, kept in sync with
 // src/lib/agent-discovery/markdown.ts (PAGE_MARKDOWN["/docs"]) so
@@ -48,6 +63,19 @@ See also: https://trackdub.com/llms.txt
 
 export function isDocsPath(pathname) {
   return pathname === "/docs" || pathname.startsWith("/docs/");
+}
+
+// Docs7 serves the documentation under /docs. The docs subdomain maps its root
+// onto that prefix: docs.trackdub.com/x → Docs7 /docs/x.
+function upstreamPathFor(pathname) {
+  return pathname === "/" ? "/docs" : `/docs${pathname}`;
+}
+
+// Inverse of upstreamPathFor: Docs7 /docs/x → docs.trackdub.com/x.
+function subdomainPathFor(pathname) {
+  if (pathname === "/docs" || pathname === "/docs/") return "/";
+  if (pathname.startsWith("/docs/")) return pathname.slice("/docs".length);
+  return pathname;
 }
 
 function prefersMarkdown(accept) {
@@ -105,47 +133,21 @@ function markdownResponse() {
   });
 }
 
-function rewriteLocation(location, upstreamUrl, downstreamUrl) {
-  // Only absolute URLs are rewritten; root-relative (/docs/new) and
-  // relative locations already stay on trackdub.com. Protocol-relative
-  // (//host/...) locations count as absolute.
-  if (location.startsWith("/") && !location.startsWith("//")) return location;
+function rewriteLocation(location, upstreamUrl) {
   const target = new URL(location, upstreamUrl);
-  // Rewrite absolute Docs7 redirects back onto trackdub.com so users never
-  // land on the Docs7 host; external locations are unchanged.
   // Compare hostnames, not origins: an upstream http:// Location must still be
-  // rewritten, and the scheme is replaced below.
-  if (target.hostname !== new URL(DOCS_ORIGIN).hostname) return location;
+  // rewritten. External locations are returned unchanged.
+  if (target.hostname !== DOCS7_HOST) return location;
 
-  target.protocol = downstreamUrl.protocol;
-  target.hostname = downstreamUrl.hostname;
-  target.port = downstreamUrl.port;
-  return target.toString();
+  const path = subdomainPathFor(target.pathname) + target.search + target.hash;
+  // Root-relative Locations stay relative to the docs subdomain; anything else
+  // gets the public docs origin.
+  if (location.startsWith("/") && !location.startsWith("//")) return path;
+  return `${DOCS_PUBLIC_ORIGIN}${path}`;
 }
 
-export async function proxyDocsRequest(request, options = {}) {
-  const fetchImpl = options.fetchImpl ?? fetch;
-  const incoming = new URL(request.url);
-
-  if (!isDocsPath(incoming.pathname)) {
-    return new Response("Not Found", { status: 404 });
-  }
-
-  // Preserve the root site's curated markdown negotiation for /docs
-  // (trailing slash normalized, matching markdownForPath on the root site).
-  const normalizedPath =
-    incoming.pathname.length > 1 && incoming.pathname.endsWith("/")
-      ? incoming.pathname.slice(0, -1)
-      : incoming.pathname;
-  if (
-    request.method === "GET" &&
-    normalizedPath === "/docs" &&
-    prefersMarkdown(request.headers.get("accept"))
-  ) {
-    return markdownResponse();
-  }
-
-  const upstream = new URL(incoming.pathname + incoming.search, DOCS_ORIGIN);
+async function proxyToDocs7(request, incoming, fetchImpl) {
+  const upstream = new URL(upstreamPathFor(incoming.pathname) + incoming.search, DOCS_ORIGIN);
   const headers = new Headers();
   for (const name of FORWARDED_REQUEST_HEADERS) {
     const value = request.headers.get(name);
@@ -170,19 +172,57 @@ export async function proxyDocsRequest(request, options = {}) {
   }
   const location = responseHeaders.get("location");
   if (location) {
-    responseHeaders.set("location", rewriteLocation(location, upstream, incoming));
+    responseHeaders.set("location", rewriteLocation(location, upstream));
   }
 
   // Never cache proxied HTML; other asset types keep upstream cache headers.
   const contentType = (responseHeaders.get("content-type") ?? "").toLowerCase();
   if (contentType.includes("text/html")) {
     responseHeaders.set("cache-control", "no-store");
+    responseHeaders.set("content-security-policy-report-only", DOCS_CSP_REPORT_ONLY);
   }
 
   return new Response(upstreamResponse.body, {
     status: upstreamResponse.status,
     statusText: upstreamResponse.statusText,
     headers: responseHeaders,
+  });
+}
+
+export async function proxyDocsRequest(request, options = {}) {
+  const fetchImpl = options.fetchImpl ?? fetch;
+  const incoming = new URL(request.url);
+
+  if (incoming.hostname === DOCS_HOST) {
+    return proxyToDocs7(request, incoming, fetchImpl);
+  }
+
+  if (incoming.hostname !== SITE_HOST || !isDocsPath(incoming.pathname)) {
+    return new Response("Not Found", { status: 404 });
+  }
+
+  // Preserve the root site's curated markdown negotiation for /docs
+  // (trailing slash normalized, matching markdownForPath on the root site).
+  const normalizedPath =
+    incoming.pathname.length > 1 && incoming.pathname.endsWith("/")
+      ? incoming.pathname.slice(0, -1)
+      : incoming.pathname;
+  if (
+    request.method === "GET" &&
+    normalizedPath === "/docs" &&
+    prefersMarkdown(request.headers.get("accept"))
+  ) {
+    return markdownResponse();
+  }
+
+  // HTML docs live on the docs subdomain, a separate origin. Vary on Accept
+  // because this URL returns markdown to some clients.
+  return new Response(null, {
+    status: 301,
+    headers: {
+      location: `${DOCS_PUBLIC_ORIGIN}${subdomainPathFor(incoming.pathname)}${incoming.search}`,
+      vary: "accept",
+    },
   });
 }
 
