@@ -188,7 +188,7 @@ async function proxyToDocs7(request, incoming, fetchImpl) {
     // docs URL can loop. Other responses keep their Location untouched.
     if (
       redirectRepeatsRequest(upstreamResponse.status, request.method) &&
-      new URL(location, upstream).hostname === DOCS7_HOST
+      new URL(rewritten, incoming).origin === incoming.origin
     ) {
       const target = new URL(rewritten, incoming);
       if (target.pathname + target.search === incoming.pathname + incoming.search) {
