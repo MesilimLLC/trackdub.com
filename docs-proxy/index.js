@@ -117,7 +117,11 @@ export async function proxyDocsRequest(request, options = {}) {
     incoming.pathname.length > 1 && incoming.pathname.endsWith("/")
       ? incoming.pathname.slice(0, -1)
       : incoming.pathname;
-  if (request.method === "GET" && normalizedPath === "/docs" && prefersMarkdown(request.headers.get("accept"))) {
+  if (
+    request.method === "GET" &&
+    normalizedPath === "/docs" &&
+    prefersMarkdown(request.headers.get("accept"))
+  ) {
     return markdownResponse();
   }
 

@@ -73,7 +73,10 @@ test("does not cache HTML responses, case-insensitively", async () => {
   const response = await proxyDocsRequest(new Request("https://trackdub.com/docs"), {
     fetchImpl: async () =>
       new Response("<html>docs</html>", {
-        headers: { "content-type": "Text/HTML; charset=utf-8", "cache-control": "public, max-age=3600" },
+        headers: {
+          "content-type": "Text/HTML; charset=utf-8",
+          "cache-control": "public, max-age=3600",
+        },
       }),
   });
 
@@ -138,8 +141,7 @@ test("forwards request methods and bodies", async () => {
 
 test("passes through root-relative redirects unchanged", async () => {
   const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
-    fetchImpl: async () =>
-      new Response(null, { status: 301, headers: { location: "/docs/new" } }),
+    fetchImpl: async () => new Response(null, { status: 301, headers: { location: "/docs/new" } }),
   });
 
   assert.equal(response.status, 301);
@@ -200,7 +202,10 @@ test("serves curated markdown for Accept: text/markdown on /docs", async () => {
   assert.equal(response.headers.get("vary"), "accept");
   const body = await response.text();
   assert.match(body, /# Docs · Trackdub/);
-  assert.equal(response.headers.get("x-markdown-tokens"), String(Math.max(1, Math.ceil(body.length / 4))));
+  assert.equal(
+    response.headers.get("x-markdown-tokens"),
+    String(Math.max(1, Math.ceil(body.length / 4))),
+  );
 });
 
 test("serves curated markdown for /docs/ with trailing slash", async () => {
