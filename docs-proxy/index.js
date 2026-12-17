@@ -33,7 +33,7 @@ export async function proxyDocsRequest(request, options = {}) {
 
   const responseHeaders = new Headers(upstreamResponse.headers);
   // Never cache proxied HTML; other asset types keep upstream cache headers.
-  const contentType = responseHeaders.get("content-type") ?? "";
+  const contentType = (responseHeaders.get("content-type") ?? "").toLowerCase();
   if (contentType.includes("text/html")) {
     responseHeaders.set("cache-control", "no-store");
   }
