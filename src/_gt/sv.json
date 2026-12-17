@@ -1,4 +1,6 @@
 {
+  "025110e6170b5e1d": "Felmeddelanden anger steg och orsak, inte bara ett allmänt ”misslyckades”.",
+  "027505f342265e49": "Aspekt",
   "02a0af296b97b348": "DirectML · RTX 4070",
   "03209b6468868fb3": "När du kör samma projekt igen hoppas redan slutförda steg över. Bara det som har ändrats körs om.",
   "03478bc79a30868f": "Ogiltig anropskropp",
@@ -8,6 +10,7 @@
   "03d39c2a87cfc100": "Om en exekveringsmotor saknas för ett steg kan resten av arbetsflödet ändå köras. Varje steg väljer den snabbaste exekveringsmotorn som din maskinvara stöder och växlar vid behov till en egen reservlösning.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "REST-API",
+  "04c5c72935b08474": "AI för dubbning är en kedja av modeller som transkriberar talet i källmaterialet, översätter det, identifierar talarna, genererar röster på målspråket och mixar dem med originalets musik och effekter. Det är ett arbetsflöde, inte en enda modell.",
   "04cfd026df901620": "Röst genererad",
   "05bb03bf4194da4c": "Varje steg i detalj",
   "0630509589f2bdd4": [
@@ -22,9 +25,11 @@
   "07c6be9ddc56c453": "Ingen accelerator krävs; varje steg har CPU som reservlösning. En mekanisk hårddisk fungerar också, men du får vänta längre.",
   "086a65b9b3596a35": "Talaranpassad röstgenerering",
   "08ba55da520606c4": "Reservlösningen väljs per steg, inte per projekt.",
+  "09d8c79151086e55": "Dämpa originaldialogen, behåll musik och effekter och rendera en förhandsvisning som du faktiskt kan bedöma. Mixning med stöd för stems är skillnaden mellan en demo och en leveransklar produktion. Exportera video med inbäddat ljud, stems eller undertexter från samma projektläge.",
   "09dddf11b89ce71e": "Röstreferenser",
   "0b5795833e7da810": "Open-core-motor",
   "0b91bed6338818a6": "Lokalt som standard",
+  "0c0b9d002f59cc89": "Ja – det är själva poängen med ett arbetsflöde som körs lokalt i första hand. Mediefiler, transkriptioner och röstavtryck stannar på din dator. Du väljer uttryckligen om molnet ska användas för varje projekt och steg – det sker aldrig automatiskt.",
   "0c1c3c83a17f1148": "Premium",
   "0c56aa61e7ca3a68": "Kontroll",
   "0c66f54d3cffeb14": "Linux",
@@ -57,6 +62,8 @@
   "16fe64c5bf428e81": "Trackdub laddas",
   "1756a7226ae6678d": "Andra plattformar · preliminära uppgifter tills versionerna släpps",
   "17b186b90b83e27a": "Arbetsstationen",
+  "18a1170b665be141": "AI för dubbning 2026: en praktisk guide till AI-videodubbning lokalt i första hand",
+  "19632a3d867c9f34": "AI-transkription (ASR)",
   "19f3a5477f99b4ad": "Trackdub på GitHub",
   "1a55f3b76f962dfd": "42 identifierade",
   "1b077b1769298ec1": "Plattformsoberoende",
@@ -95,9 +102,11 @@
   "22a7e24957e1c710": "tidslinjejustering",
   "2300f014980eba11": "Anonyma kraschrapporter och användningsräknare.",
   "239b1d7ba8a69c10": "TensorRT RTX",
+  "2446be46629bd64d": "Allt som händer mellan ett originalklipp och en färdig dubbning – hur modern AI-videodubbning fungerar steg för steg, vad som kan gå fel och varför professionella team flyttar programvara för AI-dubbning från molntjänster till lokala arbetsstationer.",
   "255624ca3232b204": "Ja",
   "2570c2c3175e864e": "MT per rad",
   "25dd91edfcaeec74": "Generera tal",
+  "26388507461dac72": "Jobb som kan återupptas, typindelade fel",
   "26b4fdd970ea51df": "Ja. När modellerna du har valt har laddats ner kan alla medföljande steg köras utan internetanslutning. Molnbaserade tjänster för översättning eller röstgenerering är valfria och konfigureras ett steg i taget.",
   "270517c5563ceb16": "16 GB+",
   "271fddf3b3ba1735": "Fullständig referensdokumentation för API och SDK kommer med v1.",
@@ -137,6 +146,7 @@
     "t": "Branch"
   },
   "295fd6f0c4504c8f": "röstreferens per talare",
+  "29c7b9517cd0882f": "Översätt transkriptionen till målspråket med hänsyn till sammanhanget – idiom, stilnivå, text i bild och varumärkets ordlista. MT ord för ord ger stel dubbning. De bästa verktygen låter dig låsa terminologi, skriva om en replik för att anpassa längden och generera talet på nytt för enbart den repliken.",
   "29dcd99873ec9c92": [
     {
       "c": "Vågform",
@@ -152,6 +162,7 @@
   "2a4ef55be53e8064": "Tempo",
   "2a7772ce43199a72": "Uppdateringskontroller",
   "2a85b1847d2c7ecd": "Autogenererad · tempo 1.00× · paus 200 ms",
+  "2b1578b4f284325e": "Förhandsvisa checklistan i PDF-format i en ny flik",
   "2b78708c991661e1": "−9 dB",
   "2bc314b37d0e9f74": "Vilka operativsystem stöds?",
   "2c9f15303f6643dd": "Leverantör",
@@ -176,6 +187,7 @@
     " så håller vi dig uppdaterad i takt med lanseringen."
   ],
   "2d19d0cfa26ba12a": "Exportera",
+  "2d2957593e33dc4d": "Undertexter är billigare och bevarar originalframförandet, men fungerar inte när tittarna inte kan eller vill läsa. AI-dubbning når en bredare publik och låter tittarna hålla blicken på bilden, men kräver redigerbara steg där namn, tonläge och tajmning kan justeras. Många team levererar båda: en dubbad mix för inlevelse och undertexter för tillgänglighet.",
   "2d2966dae08925dd": "Alltid tillgänglig som reservlösning för varje steg. Det finns alltid ett alternativ som fungerar.",
   "2da1d208a1f62245": "Varje medföljande modell, dess licenskategori och dess kontrollsumma anges i en enda JSON-fil.",
   "2e9d2135995807a9": "Data",
@@ -186,8 +198,16 @@
     "i": 1,
     "t": "TextLink"
   },
+  "2f4dd3225835bdf6": "Trackdub är en skrivbordsbaserad arbetsstation som bygger på den här filosofin: AI för dubbning ska vara ett arbetsflöde du styr, inte en tjänst du måste rätta dig efter. Lägg in ett klipp och välj målspråk, så kör Trackdub import, ASR, översättning, talardiarisering, AI-röstdubbning och mixning som separata steg som du kan granska. Rätta en replik, byt talare eller byt röst – resten av projektet förblir intakt. Dina mediefiler stannar lokalt om du inte uttryckligen väljer att använda en molnmodell för ett steg.",
+  "2fc600d10c1557df": "Lokal arbetsstation för AI-dubbning",
+  "31059e40f46dc26a": "Så dubbar du en video med AI i Trackdub",
   "3125988b84a40c72": "Checklista för att arbeta lokalt i första hand",
   "3148fc80764202cb": "OpenVINO",
+  "314bd8cd0d81f926": {
+    "c": "Guider",
+    "i": 1,
+    "t": "Link"
+  },
   "315aed33dad15199": "Förbehåll",
   "3188bc3b3c4508bc": "Integritetspolicy",
   "31a622009903ebec": "Måltext och valfri röstreferens för molnbaserad TTS.",
@@ -233,6 +253,7 @@
   "3ba5a300a6a271ce": "Endast för det enskilda projektet. Används aldrig för att träna en gemensam modell.",
   "3bbcc1b826fef537": "Snabb",
   "3bc8dd7d2340512c": "GPU i RTX 4080 / 5080-klass, med TensorRT RTX",
+  "3c584fd0acfe083d": "Så fungerar AI-videodubbning: de sex stegen",
   "3c7878007372b763": "Huvudnavigering",
   "3c888047e68f562f": "Gruppera talare och koppla en röstreferens till var och en.",
   "3d1cb4b814c349c9": "Det ser inte ut som en e-postadress",
@@ -241,6 +262,7 @@
   "4108e654e13ef1b3": "Ej publicerat",
   "41241bc65cc3d32e": "Windows 11 · AMD",
   "428bdce2dc352e82": "Zero-shot TTS för varje talare. Varje replik kan genereras på nytt oberoende av de andra.",
+  "42f8084e45cb816a": "AI för dubbning 2026: en praktisk guide till AI-videodubbning lokalt i första hand",
   "437267056f31a29d": "Talare 3",
   "43891478559ffda6": [
     {
@@ -274,9 +296,12 @@
   "44a3e68a9641b4e2": "CUDA",
   "451bb96ccd44f765": "Press",
   "45359caf253a59ff": "Körs på den hårdvara du redan har.",
+  "457ade94a7cd01fa": "Kontroll",
   "45a57bd6318573e9": "Ligger kvar på disken. Används aldrig för att träna en gemensam modell.",
+  "45f39c3c6b731ff4": "Checklista för dubbning med ett arbetsflöde som körs lokalt i första hand",
   "46b3ecaee4e561b9": "Windows, macOS eller Linux · x64 eller ARM64",
   "472f3c7b3f5aacbc": "Det här är en första version av dokumentationen som beskriver hur du använder CLI, arbetsflödets steg, exekveringsmotorer och modellmanifestet. Fullständig referensdokumentation kommer med v1.",
+  "486a9630739933dc": "Vad du bör titta efter",
   "48920a14ef7ae776": "Det gick inte att anmäla dig till listan. Försök igen om en stund.",
   "48b66c2610828825": "Vid start · kan inaktiveras",
   "4969e01042a603e2": "Animationer: av",
@@ -323,21 +348,27 @@
     "."
   ],
   "4cf18c29e3312244": "Efter redigering av text + prosodi",
+  "4cf65c4757d3116e": "Tillförlitlighet",
   "4d487f2802c108e8": "Trackdub jämfört med hur dubbning vanligtvis görs.",
   "4dc294516110b2e5": "Installeras via Windows ML:s leverantörskatalog; tillgängligheten beror på modell och enhet.",
   "4e3d435e7527af7e": "Windows · valfri DirectX 12-GPU · 4 GB+ VRAM",
   "4ec1d9a36249339a": "Samma arbetsflöde som appen kör kan skriptas för batchkörning, CI eller automatisering i egen driftmiljö.",
+  "4f09b30cf74d67cd": "Ladda ner checklistan för ett dubbningsarbetsflöde som körs lokalt i första hand (PDF, 2 sidor)",
   "50432d6e58445081": "Öppet manifest",
   "50a08c6237d2e48f": "Genererat ljud",
   "50a58212955a60e0": "manuell sammanslagning / uppdelning",
   "50fa11060f20e18d": "Windows 11 24H2+ · AMD-GPU som stöds",
   "510a4af3e34cb659": "Transkription av källan med exakt tidsättning och talarturer.",
+  "514b848341235dca": "Är AI-röstdubbning tillräckligt träffsäker för professionellt arbete?",
   "5156a11ec0daa5ea": "Varje medföljande modell anges i modellmanifestet med källa, kontrollsumma och licenskategori för kommersiell användning. Modeller med okända licenser eller licenser som endast tillåter forskning räknas inte som säkra standardval att inkludera.",
   "517bf0e864bad7d7": "En arbetsstation för videodubbning på din dator. Lokalt i första hand. Med full redigeringskontroll i varje steg.",
   "5197d57d1ffb829e": "Gör om säkerhetskontrollen",
   "51aa36f9ad2a3e24": "Omgenerering per rad",
   "52034386af0a797b": "Röst",
+  "532d77c8c89a8d06": "Kan jag dubba en video med AI lokalt på min egen dator?",
+  "53d2443383a9badb": "Kostnadsmodell",
   "547abd8510b16bb8": "Originalvideo och originalljud, proxyfiler och extraherade stem-filer.",
+  "5486226051f539f2": "Guide · AI för dubbning",
   "54879ca6890a9be8": "Modellmanifest",
   "54f51c0121b7c017": "Alla medföljande modeller redovisas uttryckligen.",
   "555d5c129ec890df": [
@@ -352,9 +383,13 @@
       "t": "span"
     }
   ],
+  "5579b6a28cf9f38f": "AI-dubbning eller undertexter: vad ska jag använda?",
   "5638b0d2c53d3fa4": "CLI kör samma arbetsflöde som skrivbordsappen.",
   "5692b3d251f7d53a": "Steg",
+  "5736fb340a55163c": "Får delas och anpassas fritt med källangivelse.",
   "57e1641e95b5e917": "Omgenerera en rad, en talares rader eller ett steg. Du behöver aldrig köra om hela projektet för en liten ändring.",
+  "57e3ece38aecbc17": "Förblir mitt videomaterial privat med lokal AI-dubbning?",
+  "57e80016962f2b2f": "Varje steg går att redigera, inte bara slutliga utdata.",
   "57ec1d3c4e44ffcb": "scener",
   "58b9d79f2aaf054d": "Tvångsavsluta appen mitt i en körning. Öppna projektet igen. Fortsätt från det senast slutförda steget.",
   "5ad6ef4b7b4fda44": {
@@ -405,8 +440,12 @@
   "5c36c8ddca31e3ef": "Intresserad av Trackdub? Skriv upp dig på lanseringslistan och bli först med att få veta när nedladdningar, versionsinformation och inbjudningar till förhandsversioner finns tillgängliga.",
   "5c51a6d3fd1b9942": "Röstkloning per talare genererar varje rad med avsedd längd. Prosodin kan redigeras (tempo, betoning, pauser), och varje rad kan genereras om separat utan att resten behöver göras om.",
   "5c86c5aa18fd9ded": "CPU som reservlösning, alltid",
+  "5cddcb52d44a0a9c": "Ärligt om begränsningarna",
   "5cf58c81cc989ecb": "Dubba det här till spanska. Behåll originalmusiken. Generera om rad 42 med långsammare prosodi. Leverera före lunch.",
   "5dde67a3df456d8a": "mp4 / h264 / aac",
+  "5e521a6cb0292211": "Om du ska leverera en video med en person som talar i bild och perfekt läppsynkronisering på tjugo språk till i morgon bitti, kan en molnlösning med fokus på läppsynkronisering vara rätt första steg. Om du ska leverera en säsong som omfattas av sekretessavtal, med kontroll över ordlistan och korrigeringar per-line, är en arbetsstation för ljuddubbning lokalt i första hand det långsiktiga valet.",
+  "5ed19c3790ec25c7": "Stannar på din dator om du inte aktivt väljer något annat",
+  "5eef6d5b0f42ffd7": "Syntetisera varje replik med en röst som passar talaren och håller sig inom bildsekvensens tidsram. Prosodi, taltempo och röstidentitet är viktigare än enbart tydlighet. Professionella arbetsflöden låter dig generera en enda tagning på nytt utan att intilliggande repliker eller mixen behöver göras om.",
   "5f56c5e0a555440f": "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU",
   "5f62877b100726c0": "10 GB för app + medföljande modeller",
   "5fb141a999fb5a80": "Trackdub är avsett för Windows, macOS och Linux och använder samma projektformat på alla plattformar. Vilka accelerationsleverantörer som är tillgängliga beror på operativsystem och maskinvara, men CPU-körning finns alltid som plattformsoberoende reservlösning.",
@@ -434,14 +473,21 @@
     }
   ],
   "642459faa47a5674": "RAM",
+  "64552c3e26c92704": "Ja. En modern GPU för konsumentbruk med DirectML eller TensorRT RTX kör hela kedjan för AI-videodubbning – ASR, översättning, TTS och mixning – snabbare än realtid. Med CPU som reservlösning fungerar även en bärbar dator för kortare jobb.",
+  "647558003c5ba85a": "AI-översättning",
   "6487c80ab6bb1372": "Röstkloning per talare",
+  "6493abc423975d00": "Molnverktyg debiterar vanligtvis per minut utdata, ofta så länge du använder tjänsten. Traditionell studiodubbning kan kosta tiotals dollar per färdig minut. Trackdubs Free-nivå har vattenstämpel och en gräns på fem minuter. Pro är en engångslicens för $149 med obegränsade lokala körningar och ingen minutavgift.",
   "64e3491a7ce31a52": "Översättning",
+  "6501acd419fa3211": "Molntjänst för AI-dubbning",
+  "65623c67b52b5921": "Talardiarisering och talartilldelning",
   "65964946aced5181": "CPU",
   "65dc536dc401c7bb": "Utvecklare",
+  "6604334a5c5732bc": "En utskrivbar checklista som steg för steg hjälper dig att leverera AI-dubbad video utan att släppa kontrollen. Åtta avsnitt som täcker import, ASR, översättning, talardiarisering, TTS, mixning, tillförlitlighet och integritet – varje punkt är något konkret att kontrollera innan du bedömer att ett arbetsflöde är redo för produktion.",
   "664bbd27d3635e35": "Laddas aldrig upp. Du väljer mapp och kan tömma den när som helst.",
   "665cbb7042a42206": "Översätt",
   "66769786996a90cd": "DirectML",
   "6686cba3be3db999": "Bakgrundsmusik",
+  "668d43c9f227822c": "Vad är AI för dubbning?",
   "66bd3142519d2858": "Molnöversättning",
   "66d40eb84aa4527e": {
     "c": "Alla priser, licensvillkor och vanliga frågor →",
@@ -462,10 +508,19 @@
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · Intel-CPU, -GPU eller -NPU som stöds",
   "6825c3e780614781": "Sidan du letar efter finns inte eller har flyttats.",
   "68c537cb4a6497af": "Installeras via Windows ML:s leverantörskatalog och används endast för kompatibla steg.",
+  "68f95bfabbf06b23": "Specificera ett nytt lokalt arbetsflöde för AI-dubbning från grunden.",
   "69d573c65565933e": "Översätt",
   "69fc026b1720d5c2": "Det gick inte att spara e-postadressen",
   "6a48fd0a37e725a1": "Juridisk information",
   "6a99520c3c666d84": "Redigerbar transkription",
+  "6afd6051dbdb2685": [
+    {
+      "c": "Redigeringssviter med enklare dubbning",
+      "i": 1,
+      "t": "strong"
+    },
+    " (som Descript): kortformat i en befintlig redigeringsmiljö, inte lokalisering i stor skala."
+  ],
   "6b6a99f6ee7ce3e1": {
     "c": "Slutför säkerhetskontrollen för att aktivera anmälningsknappen.",
     "d": {
@@ -554,6 +609,7 @@
   "70cd10ee2e0047bf": "referens för ljudstyrka (LUFS)",
   "73e2485222d94b65": "Källtext för de rader du skickar till en molnleverantör.",
   "73e770f60f061d36": "Kräver en kompatibel modell och drivrutin samt ett installerat leverantörspaket. Vid första körningen kan en motorcache kompileras.",
+  "7401a95dca5e0899": "När passar vad?",
   "74022c028692b769": "Ubuntu 22.04+ / Debian 12+ eller motsvarande glibc-distribution, x64 eller arm64. NVIDIA CUDA för acceleration; annars CPU.",
   "7416b7e8a119ac3c": [
     {
@@ -573,6 +629,7 @@
       "t": "a"
     }
   ],
+  "7469a46be5363b3e": "Vad du bör leta efter i ett AI-dubbningsverktyg",
   "755d296440d29392": "Transkribera",
   "75baf3aad054b5fe": [
     "Källtranskription · ",
@@ -583,6 +640,20 @@
     }
   ],
   "75f6cd8e71f906ba": "Manifestet",
+  "75f9f8ffffc135aa": [
+    "Vill du länka till checklistan? Använd ",
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    "."
+  ],
+  "766a0a479a05cafb": "Gruppera yttranden efter talare så att rätt röst läser rätt repliker. Panelsamtal, intervjuer och överlappande dialog är särskilt utmanande. Om talarfördelningen inte går att redigera kan en enda feltilldelning tvinga dig att dubba om allt. Lokala arbetsstationer bör visa fördelningen och låta dig dela upp och slå ihop yttranden eller tilldela dem till en annan talare.",
   "768fde7e1fd1f925": [
     {
       "c": "Välj din prestandanivå.",
@@ -595,8 +666,10 @@
       "t": "span"
     }
   ],
+  "7794ed04726fb21a": "Vilken programvara för AI-dubbning som är bäst beror på uppgiften. Molntjänster fungerar bra för enstaka klipp till sociala medier. För löpande produktion, material som omfattas av sekretessavtal eller köer av kunduppdrag ger ett AI-dubbningsverktyg som Trackdub, med bearbetning lokalt i första hand, kontroll över varje steg och jobb som kan återupptas – utan minutdebitering.",
   "77d5b06bb2fc5c6d": "Priser",
   "785c1e9e69cf0d68": "Inget konto krävs",
+  "7889c7830434f9b2": "Vad kostar AI-dubbning?",
   "78a7e3f8b9b9b14c": "CLI + SDK",
   "791d5e78758a36bc": "Snabbstart för CLI",
   "7982b3041b9ae1d0": "Längd",
@@ -648,7 +721,9 @@
       "t": "div"
     }
   ],
+  "7b9dd87156c3e2d8": "AI för dubbning",
   "7c102ef7ac17682b": "Lanseringslista",
+  "7cf485ba13d0ad82": "Granska ett befintligt arbetsflöde för AI-dubbning mot en fastställd specifikation.",
   "7d37d13ae87e059f": "SDK",
   "7e59370f73695a66": "VRAM",
   "7e5d32a73a2011b3": [
@@ -663,8 +738,10 @@
       "t": "span"
     }
   ],
+  "7e6fca5c143fe0ee": "På den här sidan",
   "7f3add9ecb2a821e": "Uppgifterna om funktioner i Descript och ElevenLabs Dubbing bygger på respektive leverantörs offentliga dokumentation, kontrollerad i juli 2026. Funktionsutbudet ändras; kontrollera aktuella uppgifter innan du bestämmer dig.",
   "7f7a17a1d7f0ef76": "Lagras i projektmappen du väljer. Raderas när du tar bort projektet.",
+  "7f8f7be485660528": "Vad är AI för dubbning?",
   "7fbb2cefc22d488b": "Servern är felkonfigurerad",
   "7fdd0fd1819e0639": [
     {
@@ -704,16 +781,19 @@
   "81d7078b069c5f54": "medieanalys med ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Samma projektformat. Samma resultat.",
   "829051bc7b0a2e20": "Nej. CPU-körning är grunden som fungerar på alla plattformar. Med kompatibel maskinvara kan varje steg använda TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO eller QNN. En reservlösning används automatiskt när en kombination av leverantör och modell inte är tillgänglig.",
+  "82a313262a8242a0": "Gränserna mellan kategorierna är flytande. Testa med ditt eget material, inte leverantörernas demonstrationer – var särskilt uppmärksam på namn, talarbyten och bakgrundsmusik.",
   "82d7aa18448072d0": "Alltid tillgänglig. Ingen GPU krävs för att slutföra ett projekt.",
   "82f70a50364b9d1d": "Tidslinje",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Arbetsflöde",
+  "852370558d34bc2a": "Avbryter hela jobb vid tillfälliga fel",
   "85962fdfb2bb766d": "Brett stöd",
   "861a366527caee7f": "En arbetsstation, inte bara ett skal runt en modell.",
   "863236a311da83e5": "Vad händer med mina data om jag avinstallerar?",
   "8632e1f71130db0b": "Domän-, applikations- och inferenslagren samt SDK och CLI släpps under Apache 2.0. Skrivbordsappen och licenslagret är tillgängliga med insyn i källkoden.",
   "8675abcc6bfb6c9c": "Tilldela talare. Koppla en röstreferens till var och en.",
   "86c0c64ab3d35ba2": "API, väntelista för företag",
+  "86f15bbf0ecbcb3f": "Se varje steg som ett kontrakt med tydliga indata och utdata. När något låter fel i slutmixen finns lösningen nästan alltid i något av dessa sex steg – inte i att ”generera allt på nytt”.",
   "8780d6603f08b2d9": "Tillgängligheten i katalogen och modellstödet avgör om ett steg kan använda QNN.",
   "87f08d8053749cc9": "Verifieringen har gått ut. Gör den igen.",
   "8855be12fc2f4d69": "Anmäl dig till lanseringslistan",
@@ -723,8 +803,12 @@
   "8b2da7524e9c8d04": "Ja, manuell koppling talare→röst",
   "8c16445932c3c091": "containerformat",
   "8cbf88ad463a8be1": "Sex steg. Varje steg ger en konkret artefakt som går att granska.",
+  "8d088a9a26ac644e": "Priser",
+  "8d3de537508d7443": "De sex stegen",
   "8d8d909099f728ec": "64 GB",
+  "8e52d8e628024533": "När passar vad?",
   "8f34db7ec1fb1ab8": "SSD · 50 GB ledigt för modell- och motorcache",
+  "90013eaf8d5ef73f": "Data",
   "911c28b61c54fc49": "Titta under huven i valfritt steg.",
   "913a5f5bc3ad1d5a": "Läs →",
   "922a35c6dca4ebd6": "Windows 11 · Intel",
@@ -767,6 +851,9 @@
   },
   "94dd445417b89798": "Snabbt allroundalternativ för NVIDIA",
   "9573917d101ff42d": "ducking av musik / SFX",
+  "9588289bb956e0d6": "Dokumentation",
+  "958cc72c70f393d9": "Se hela arbetsflödet på Trackdubs startsida →",
+  "960e67ffe0e06384": "En knapp, ett arbetsflöde utan insyn",
   "9619b582cd03e49b": "Lokalt i första hand",
   "97163091024e0bde": "Ljudstyrka",
   "9735baecc99c74b8": "mp4 + stems",
@@ -777,6 +864,7 @@
   "983a52e1b633c340": "Nivå 02 · Vardagsmaskinen",
   "986935b281da8893": "Windows · valfri DX12-GPU",
   "987f6bc062f1c1c9": "[ Generera om replik ]   [ Generera om talarens repliker ]",
+  "996b16933eea5078": "Omvandla talet i källmaterialet till tidsstämplad text. Det är här namn, facktermer, accenter och överlappande tal lätt blir fel. Fånga upp felen redan här: ett felaktigt egennamn ger följdfel i både översättning och TTS. Redigerbara transkriptioner med tajmning per-line är mer användbara än ogenomskinliga ”konfidensvärden” som du inte kan agera på.",
   "998a95f1c5cc46c0": {
     "c": [
       {
@@ -796,6 +884,7 @@
   "99ab764badc13bb8": "Arkitektur",
   "99cc9fe75bc6ca8f": "Systemkrav",
   "9aff26336546eab2": "Varje identifierad talare får ett kort referensklipp som du kan granska eller ersätta. Röstgenereringssteget använder referensen: en röst per person, inte en enda ”AI-röst” för hela videon. Referenserna stannar på din disk.",
+  "9be6854f39e5aec7": "En ärlig bild av begränsningarna",
   "9c6ade88deb99ba0": "Trackdub är en arbetsstation för översättning, röstsättning och mixning av video på din dator. Varje steg i arbetsflödet kan granskas, redigeras och köras om, från transkriptionen till slutmixen. Dina medier lämnar aldrig din dator om du inte själv väljer det.",
   "9d5673ff5fec5a77": "12 kärnor eller fler",
   "9da0c7ba5ba09980": "Linux eller avancerad Windows-konfiguration · NVIDIA-GPU",
@@ -849,8 +938,13 @@
   "a549e57a361efcfd": "Mixa",
   "a5f5ae053243a1e9": "Används på NVIDIA-kort utan RTX.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
+  "a6bba7aa7ee41420": "Språkstödet beror på de underliggande ASR-, MT- och TTS-modellerna. Trackdub har stöd för tiotals käll- och målspråk vid lanseringen och lägger till fler i takt med att de underliggande modellerna förbättras.",
   "a6ff5ae62f4e0491": "Snabbast på maskinvara som stöds",
   "a76e3ae104cb075e": "Till startsidan",
+  "a77846da344f556b": "Varje steg kan granskas och köras om",
+  "a78b3a209ee30ba6": "Checklista för arbetsflödet",
+  "a9735b0520c93fe2": "Kör vanligtvis om allt",
+  "a97ad187e492b586": "AI-röstdubbning (TTS)",
   "a98bc616cbb633ad": "Fig. 06  ·  Dataflödet som standard. Ingenting passerar den streckade linjen om du inte aktivt skickar det dit, ett steg i taget.",
   "a9e01b356234a1aa": "Justera tajmningen, sänk musiken och muxa slutfilen.",
   "aa0f9aa9f2d322af": "Laddas aldrig upp. Avkodning, analys och export sker lokalt.",
@@ -859,12 +953,14 @@
   "aa78882e870cf9b2": "Stannar på den här sidan av gränsen",
   "aaa1b93abd354e88": "Så fungerar arbetsflödet i praktiken.",
   "ab1bcbb3e6db2d7e": "Det här tar längre tid än vanligt. Webbplatsen kanske håller på att startas om. Prova att ladda om sidan – den bör vara klar om en liten stund.",
+  "ab336e37b770cb09": "Molntjänster för AI-dubbning är praktiska för enstaka klipp. För professionellt arbete – en serie, en kö av kunduppdrag, material som omfattas av sekretessavtal – blir nackdelarna jämfört med ett lokalt AI-dubbningsverktyg snabbt påtagliga.",
   "ab8d96b4c819d710": "Behöver jag en GPU?",
   "abbc11b9a760ec1f": "NVMe-SSD · 100 GB ledigt",
   "ac59b9f0267c0eb3": "Modellcache",
   "ac794cc44fcae3b6": "ONNX-modeller och motorcache. Kan rensas i Inställningar.",
   "ad7d541bed3361d2": "Intel-acceleration via katalogen",
   "ae00e5922a0d9149": "Ej tillämpligt",
+  "ae0ebdd90d21833b": "Du kan rätta en replik utan att resten av projektet måste köras om.",
   "ae2c7d62cc279450": "E-postadressen är för lång",
   "af847848672f3f8a": "Endast appversion och information om operativsystemet. Inga mediefiler, inga projektdata.",
   "af8e9a47e1094565": "Ja. Du kan låta en leverantör som du konfigurerar sköta översättning eller röstgenerering, medan import, transkribering, tidsanpassning, mixning och resten av projektet körs lokalt.",
@@ -879,21 +975,42 @@
   "b370e3ee964af29f": "CLI och SDK",
   "b4829cbdd68a2c91": "Krav",
   "b4ee73c27153c899": "Trackdub är en arbetsstation för dubbning av video till andra språk, med lokalt i första hand som grundprincip. Redigerbara steg, deterministiska körningar och medier som stannar på din dator.",
+  "b5a0e8fc4c4acc6e": "Demultiplexera källmaterialet, normalisera samplingsfrekvensen och lämna originalbilden orörd. En välgjord import bevarar stems och tidsmetadata så att senare steg inte orsakar synkproblem. Fel här visar sig som bortfallna kanaler, fel bildfrekvens eller exporter som glider ur synk med tidslinjen.",
   "b6403816f110b442": "Alltid tillgänglig. Ingen accelerator krävs för att slutföra ett projekt.",
   "b77ea82b4bf9fe64": "tal",
   "b7b15ab6653f6eff": "Ingen krävs. Kör inferens på CPU eller skicka de tunga stegen till en molnleverantör",
   "b7bc36de32157704": "Hur hanteras modelllicenser?",
   "b8115ae9b3917292": "NVIDIA Inception Program",
+  "b8a461cfd622e1d7": "Minutdebitering, varje gång",
   "b97c3e3196b4dab8": "Sparas i den utdatamapp du väljer.",
   "bab590de844c94df": "Guide till AI-dubbning",
   "bacd8e8d2e13c5e1": "CPU som reservlösning",
+  "bae4fceabda94406": "Rätta en replik",
   "bb263cc8fed21a95": "32 GB",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (version 19044) eller Windows 11",
+  "bc6d87f230091b41": "Molnbaserad programvara för AI-dubbning jämfört med arbetsstationer som arbetar lokalt i första hand",
   "bcc9a4b1c42d2680": "Start",
+  "bd371561062e0771": [
+    "Publicerad ",
+    {
+      "i": 1,
+      "k": "_gt_date_1",
+      "v": "d"
+    },
+    " · Uppdaterad ",
+    {
+      "i": 2,
+      "k": "_gt_date_2",
+      "v": "d"
+    },
+    " · 12 min läsning"
+  ],
   "bda5af471ef547e0": "Mer",
+  "bdb9f5405c6f1641": "Så fungerar AI för dubbning steg för steg 2026 – ASR, översättning, talardiarisering, TTS och mixning – och så står sig lokal programvara för AI-videodubbning mot molntjänster.",
   "bdc029076778ded6": "Snabbaste nivån som stöds",
   "bdc544fff8b0161e": "Operativsystem",
   "be1da3273ffdb5bd": "Försök igen",
+  "bea02e42d1d87f78": "Jobb kan återupptas efter krascher, minnesbrist eller avbrott.",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -902,29 +1019,50 @@
     " GitHub"
   ],
   "bfd26db3588a4a52": "Ja. Det automatiska läget väljer den bästa kompatibla leverantören för varje steg. Med en körningspolicy kan du prioritera eller utesluta leverantörer. Ett steg kan använda en reservlösning utan att resten av projektet ändras.",
+  "bfe1e0b97f971684": "Mixning och förhandsgranskning",
   "c0242706b34d90a6": "84% (VAD)",
   "c0da923bb9251762": "Absoluta minimikrav",
   "c1348d46998fa2de": "8 GB",
   "c1955dd729aa1afa": "Du är med på listan.",
   "c1d11fd61b62513e": "Din disk, dina filer",
+  "c223809da3d34e53": "Vilken är den bästa programvaran för AI-dubbning 2026?",
   "c23d04f37cae3c25": "CoreML",
   "c2f3340c5fc9d5b2": "Dubbning steg för steg, lokalt i första hand. Redigerbart manus, röst per rad, tidsanpassning och mix: allt går att granska.",
   "c31717190ed45ec7": "Bra flyt i 1080p-projekt.",
   "c3ad43fb8c725db5": "Nivå 01 · Endast CPU eller molnbearbetning",
   "c3bfb24e8ef886ac": "Dialog EN",
+  "c40ae4ee32e3624f": "AI för dubbning är en kedja av modeller, inte en enda modell. En originalvideo transkriberas, översätts, delas upp i talarturer, förses med nya röster med syntetiserat tal och mixas sedan med originalets musik och effekter. Verktyg för AI-videodubbning knyter ihop dessa steg till ett arbetsflöde; den färdiga dubbningen blir inte bättre än den svagaste länken. Varje steg har sina egna felkällor – feltranskriberade namn, översättningar som inte träffar rätt ton, fel talare på en replik eller en TTS-tagning som är längre än bildsekvensen.",
   "c4c835c44717f499": "Bredast GPU-stöd på Windows, inklusive Intel Arc och AMD Radeon.",
   "c59720248f69d5aa": "Rekommenderat",
+  "c6421dd90c20ac07": "Den som söker efter den här tekniken använder många olika namn: AI-dubbning, AI-videodubbning, AI-röstdubbning eller helt enkelt ”dubba en video med AI”. Bakom alla benämningar finns samma arbetsflöde i sex steg. Det som skiljer verktygen åt är hur mycket av arbetsflödet du kan granska, redigera och köra om utan att börja om från början.",
   "c7bd905677a25394": "Per-line MT med ett redigerbart målmanus och en ordlista som underlag.",
   "c80123f6301ac7c6": "Redigerbara lokala filer samt ordlista och talarkopplingar.",
   "c8ad3bd97fdf9cd7": "ASR på källspråket med tidsstämplar på ordnivå.",
+  "c94699313a39bc09": [
+    {
+      "c": "Komplett dubbning i molnet",
+      "i": 1,
+      "t": "strong"
+    },
+    " (verktyg som Rask, HeyGen och liknande): snabba engångsjobb, klipp för sociala medier och demonstrationer där risken med uppladdning är acceptabel."
+  ],
   "c98f874c1ffe70ad": "Medieanalys",
   "c9a29a4982e8f839": "Ja. CLI ingår på alla nivåer, även Free. Samma arbetsflöde som appen kör kan styras med skript för batchlokalisering, CI eller en REST-worker i egen drift via SDK.",
   "ca080a1d56d4716a": "Korta ljudklipp med talarnas röster som används för röstkloning.",
   "cac3c75ae7f88025": "Sidan kunde inte laddas",
+  "cb0404660b15bffb": [
+    {
+      "c": "Arbetsstationer som arbetar lokalt i första hand",
+      "i": 1,
+      "t": "strong"
+    },
+    " (Trackdub): löpande volymproduktion, integritet, redigering av enskilda steg, jobb som kan återupptas och förutsägbara kostnader med en engångslicens."
+  ],
   "ce083b4711793d10": "Windows eller Linux · NVIDIA RTX 30 / 40 / 50-serien",
   "cec3c8e41a4ec977": "På andra sidan gränsen · endast efter aktivt val",
   "cf10d7f3d4f07e94": "Analysera medier. Identifiera scener, tystnad och tal.",
   "cf81ff9be4f2287b": "0.98×",
+  "d0c3f0fa84378652": "Molnet kontra lokalt i första hand",
   "d151b6485d210a8e": "Talardiarisering",
   "d1e7c13a89a53ac8": [
     "Godkänd för kommersiellt bruk",
@@ -980,14 +1118,18 @@
     "i": 1,
     "t": "Branch"
   },
+  "da3e86915cc9715c": "Ladda ner checklistan (PDF)",
   "daea603e2b1cbaa0": "Använder Apple Neural Engine och GPU där stöd finns",
+  "db56acfbc5fcd4fa": "Vissa molnprodukter genererar munrörelser på nytt, bildruta för bildruta. Trackdub fokuserar på ljuddubbning: transkription, översättning, talaranpassad TTS, tajmning och mixning. Läppsynkronisering finns i utvecklingsplanen som ett steg med full insyn, inte som en ogenomskinlig standardfunktion. Om synkroniserade munrörelser i bild är det viktigaste leveranskravet i dag bör du utvärdera ett molnverktyg med fokus på läppsynkronisering vid sidan av en lokal ljudarbetsstation.",
   "dbfe36d2b6baf944": "Trackdub grupperar röster och låter dig sedan namnge, slå ihop eller dela upp dem. Varje talare får ett kort referensklipp som röstgenereringssteget ska efterlikna: en klon per person, inte en enda röst för hela videon.",
   "dc5d1e290a042f6d": "Väljs när modellen och RTX-körmiljön är kompatibla",
+  "dc98ce6e8cf6467d": "Modern AI-röstdubbning hanterar tonläge, taltempo och talaridentitet väl, men ingen modell klarar namn, facktermer eller överlappande tal perfekt. Professionella resultat kräver verktyg där du kan redigera transkriptionen, översättningen, talarfördelningen och enskilda TTS-tagningar utan att köra om hela arbetsflödet.",
   "dcd404de1af2eff3": "Kan hela arbetsflödet köras utan internet?",
   "dd2308e4e235db4b": "Ladda om sidan",
   "dd2f9d599b88a0e8": "Körs lokalt",
   "dd3f019dd4a099fb": "Frågor",
   "dea5973142beab92": "Valfri 64-bitarsprocessor med x64 eller ARM64",
+  "deb113fd7a8960e3": "Moderna GPU:er för konsumentbruk kör hela modellkedjan för AI-dubbning tillräckligt snabbt för produktion. DirectML och TensorRT RTX gör att ASR och AI-röstdubbning går betydligt snabbare än realtid på ett grafikkort i mellanklassen; CPU som reservlösning gör att arbetsflödet även fungerar på bärbara datorer. När inferensen körs på din egen maskinvara förändras kontrollen över dina data, kostnaderna och hur snabbt du kan iterera – allt på en gång.",
   "deb1b32812bbc1a1": "Generera tal",
   "dee8a2bed5fa47ca": "Arbetsflödet",
   "def9cfcf29316966": "Raka svar.",
@@ -1011,30 +1153,39 @@
   ],
   "e3ffbb156b9e1e20": "Resurser",
   "e439b47a90578ee7": "Omgenerering per replik / klipp",
+  "e4911e502264cb64": "På den här sidan",
   "e58a767100a9d293": "behövs inte",
+  "e5b77823629ab486": "Ingår läppsynkronisering i AI-dubbning?",
   "e61504b1e7c2d5bb": "SFX",
   "e649279548008790": "Av som standard · per projekt, per steg",
   "e70890d72f30e576": "Ja, på alla nivåer, även Free. Exporter med Free har en liten vattenstämpel och är begränsade till 5 minuter. Pro tar bort båda begränsningarna. Alla medföljande modeller är godkända för kommersiellt bruk enligt manifestet, så modeller som endast får användas för forskning laddas aldrig.",
   "e717c407a86d5f06": "CPU (ONNX Runtime)",
+  "e79304e4e0ef9442": "Stems (röster, musik, effekter) kan separeras och mixas om.",
   "e7d756ecad12dd76": "Återuppta",
   "e8591734b1e56d65": "Slutför säkerhetskontrollen nedan för att anmäla dig till lanseringslistan.",
   "e91e30033a833aaf": "Prestanda",
   "e953997d7b8c9c60": "Ja, röstkloning för klipp eller spår",
   "ea124823bd95851a": "Källreferens",
   "ea7c857d726ee352": "video + stems + undertexter",
+  "ea987531a1e44392": "Prissättningen passar arbetet: kostnadsfri utvärdering utan betalkort, sedan en tydlig väg till obegränsad lokal användning. Trackdubs Free-nivå har vattenstämpel och är begränsad till fem minuter; Pro kostar $149 som engångsbetalning utan minutdebitering.",
   "eae6f55ed460a001": "Trackdub kan välja TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN eller CPU för varje steg. Välj en policy eller låt Trackdub välja automatiskt. Nivåerna nedan är vägledande. Uppmätta prestandaresultat publiceras via DubBench före lanseringen av v1.",
   "ec8e528936b96b22": "Säkerhet",
   "ecb625bc5f1e5646": "Samma projektmanifest + samma modeller = samma resultat. Varje steg registrerar vilka indata det använde.",
   "ece15ce7955e5f0e": "Du är med på listan. Vi mejlar dig när Trackdub lanseras.",
   "ed5e16b03e8717b7": "Plattformar",
   "ed72225c302b8bb1": "Köralternativ för Intel-CPU:er, -GPU:er och -NPU:er, tillgängligt via katalogen",
+  "edbff7a9eab3e514": "Så gör Trackdub",
   "eeb65e3e78be9c85": "Ogiltig e-postadress",
+  "eec49a41f4b73c3a": "Brödsmulenavigering",
+  "ef4387d1f324732b": "De flesta molntjänster för AI-dubbning erbjuder en begränsad gratisnivå med vattenstämplar och minutgränser. Trackdub erbjuder en gratisnivå i datorappen med en gräns på fem minuter per projekt och en vattenstämpel, samt en Pro-licens för en engångskostnad på $149 som ger obegränsad lokal användning utan vattenstämpel.",
   "ef8139080e5db3b2": "Det gick inte att nå servern. Försök igen om en stund.",
   "efc6741f5800696b": "Zero-shot TTS. Generera om valfri enskild rad.",
   "f02b226d6de5f1f0": "En tydlig väg från källmedier till slutmix där allt kan granskas. Inget är dolt.",
   "f043b2c5d1f95e56": "redigerbar transkription",
   "f07aff8d64b7e77b": "Modellkompatibiliteten avgör om ett steg fortsätter att använda CoreML eller använder CPU som reservlösning.",
   "f08afb1daf7281d0": "Sidan hittades inte",
+  "f09cebe39ce5e0b9": "Inget AI-dubbningsverktyg kan trolla. Överlappande tal, starka accenter, text i bild som motsäger den talade repliken och läckage från bakgrundsmusik kräver fortfarande mänskligt omdöme. Omgenerering för läppsynkronisering är en annan utmaning än ljuddubbning: vissa molnprodukter ligger i framkant där i dag. Trackdub prioriterar ljudsteg som går att granska och ser läppsynkronisering som ett framtida steg i arbetsflödet, inte som en dold ändring av bildmaterialet.",
+  "f0c7675c948a3bbe": "Lokal acceleration finns på riktigt – DirectML, TensorRT RTX eller motsvarande – med en fungerande CPU-reservlösning.",
   "f2cfd211a6a09388": "Välj en fil eller mapp i Trackdub. Programmet läser containerformatet, extraherar ljud, identifierar klippgränser och detekterar talaktivitet. Det skapar grunden för alla efterföljande steg.",
   "f2e393e1419f8c99": "Dokumentation",
   "f310f1406a3ff9ff": [
@@ -1045,6 +1196,7 @@
     },
     " av 06"
   ],
+  "f50ab9d48e279948": "Vanliga frågor om AI för dubbning",
   "f6750fb4edac7f1e": "4K, långa produktioner, många talare, ingen väntan.",
   "f68afb6225ff5be8": [
     {
@@ -1058,19 +1210,34 @@
       "t": "div"
     }
   ],
+  "f6ea8737623cbea9": [
+    {
+      "c": "API:er med fokus på röst",
+      "i": 1,
+      "t": "strong"
+    },
+    " (ElevenLabs och liknande): anpassade arbetsflöden när du redan har egna lösningar för ASR/översättning och bara behöver TTS."
+  ],
   "f75bd3576a170a71": "Apple Neural Engine + GPU",
   "f76fe6fca89853f3": "Media, transkriptioner, röstreferenser och genererat ljud stannar på din disk. Molnet används bara om du väljer det, per projekt och steg.",
   "f7b8371dee79d7f5": "Trackdubs startsida",
+  "f855847a9ce49e42": "Engångslicens, obegränsat antal lokala körningar",
   "f9097401d0cbdd63": "Röst- och instrumentalstems separeras, bevaras och sänks automatiskt under dialogen. Du kan också justera dem manuellt om du föredrar det.",
   "f98fad4920db864b": "Replik 004",
   "f9ddaeacc9c7163f": "Ange din e-postadress",
   "fa7a2f89ec8d765d": "Sänk bakgrundsljud",
+  "fa813b6fbf1b09d9": "Generera den repliken på nytt och behåll resten",
+  "fa815a36906050ba": "Hur många språk stöder AI-videodubbning?",
+  "fb32ac21dec7c1bf": "Förhandsgranska i webbläsaren →",
   "fbc54fbbd428380b": "Lagring",
   "fc7d44df4ecd976d": "Gå till {section}",
   "fc89bf0e1baeb927": "E-postadress",
+  "fca0aa6fe5d4b4ee": "Gratis nedladdning · PDF · 2 sidor",
   "fcff74cf3de471e7": "Justera",
+  "fd6fbc2b063a52c5": "Finns det något gratisverktyg för AI-dubbning?",
   "fd95fdbeaea41d3f": "Köralternativ för AMD-GPU:er och kompatibla ONNX-grafer, tillgängligt via katalogen",
   "fdc137aa9519a441": "Källmedia",
+  "fe2adda3c8edb500": "Mediematerial laddas upp till tredje part",
   "fe59f0da51464140": "Ordlista · 12 låsta termer",
   "ff0abbcce5b9f0f9": "Bakåtkompatibel reservlösning för maskinvara från Intel, AMD och NVIDIA; modellstödet varierar mellan stegen.",
   "ff6fb67a9eeaeaff": "Körning",
