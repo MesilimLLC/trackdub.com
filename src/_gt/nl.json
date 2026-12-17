@@ -1,9 +1,11 @@
 {
   "02a0af296b97b348": "DirectML · RTX 4070",
+  "03209b6468868fb3": "Als je hetzelfde project opnieuw uitvoert, worden voltooide stappen overgeslagen; alleen wat is gewijzigd, wordt opnieuw uitgevoerd.",
   "03478bc79a30868f": "Ongeldige aanvraaginhoud",
   "035791190575fb1a": "Trackdub · Een desktopwerkstation voor videonasynchronisatie",
   "036ef9a9f29ee090": "Trackdub · manifest van meegeleverde modellen",
   "0388bc8d98cdeb5e": "Kan ik Trackdub commercieel gebruiken?",
+  "03d39c2a87cfc100": "Ontbreekt er bij één stap een provider? Dan blijft de rest van de pipeline gewoon werken. Elke stap kiest de snelste provider die je hardware ondersteunt en schakelt zo nodig zelfstandig over op een terugvaloptie.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "REST API",
   "04cfd026df901620": "Ingesproken",
@@ -19,6 +21,7 @@
   "06815ef224aabd5b": "Versnelling",
   "07c6be9ddc56c453": "Geen hardwareversneller nodig; elke stap heeft een CPU-terugvaloptie. Een HDD werkt ook, maar dan moet je langer wachten.",
   "086a65b9b3596a35": "Stemgeneratie per spreker",
+  "08ba55da520606c4": "Een terugvaloptie per stap, niet per project.",
   "09dddf11b89ce71e": "Stemreferenties",
   "0b5795833e7da810": "Open-core-engine",
   "0b91bed6338818a6": "Standaard lokaal",
@@ -58,8 +61,10 @@
   "1a55f3b76f962dfd": "42 gedetecteerd",
   "1b077b1769298ec1": "Platformonafhankelijk",
   "1b6c43e9112698e7": "Traag is prima. Vastlopen niet.",
+  "1ba64da4bdaf4981": "Uitvoeringsproviders",
   "1c6148aaad5fbca6": "Windows ARM64 · Snapdragon",
   "1c907336af688713": "Naam wijzigen · Samenvoegen",
+  "1dcf64e89aec754e": "Mixen",
   "1e32d319fb9a53a3": [
     "Overweeg je Trackdub voor een programma, fonds of samenwerking? ",
     {
@@ -85,14 +90,17 @@
   ],
   "20523f06033d5d6a": "Animaties: aan",
   "208d2425c8163acb": "Handmatig bewerkbaar doelscript, gekoppeld aan tijdcodes.",
+  "21759e09a0690737": "Automatisch geselecteerd op ondersteunde GPU's.",
   "21d0ef064eefa159": "Status",
   "22a7e24957e1c710": "uitlijning op de tijdlijn",
   "2300f014980eba11": "Anonieme crashrapporten en gebruikstellers.",
   "239b1d7ba8a69c10": "TensorRT RTX",
   "255624ca3232b204": "Ja",
   "2570c2c3175e864e": "MT per regel",
+  "25dd91edfcaeec74": "Spraak genereren",
   "26b4fdd970ea51df": "Ja. Zodra de geselecteerde modellen zijn gedownload, kan elke meegeleverde stap zonder internetverbinding draaien. Gehoste vertaal- of spraakdiensten zijn optioneel en worden per stap ingesteld.",
   "270517c5563ceb16": "16 GB+",
+  "271fddf3b3ba1735": "De volledige API- en SDK-naslagdocumentatie verschijnt bij v1.",
   "27797b35185e4dd2": "Wat als de ASR een woord verkeerd herkent?",
   "28aadb8b0fa9ff77": "Product",
   "28d81a3b9602d6d5": {
@@ -148,6 +156,25 @@
   "2bc314b37d0e9f74": "Welke besturingssystemen worden ondersteund?",
   "2c9f15303f6643dd": "Provider",
   "2cc095d72694d23f": "prosodie per regel",
+  "2cda629101be8963": [
+    "Wil je weten hoe de pipeline in elkaar zit? Lees de ",
+    {
+      "c": "gids voor AI-nasynchronisatie",
+      "i": 1,
+      "t": "Link"
+    },
+    ". Bouw je nu al iets dat de pipeline gebruikt? Mail naar ",
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_value_3",
+        "v": "v"
+      },
+      "i": 2,
+      "t": "a"
+    },
+    " en we houden je op de hoogte zodra er onderdelen beschikbaar komen."
+  ],
   "2d19d0cfa26ba12a": "Exporteren",
   "2d2966dae08925dd": "Altijd beschikbaar als terugvaloptie per stap. Er is altijd een optie die werkt.",
   "2da1d208a1f62245": "Elk meegeleverd model, de bijbehorende licentiecategorie en de controlesom staan vermeld in één JSON-bestand.",
@@ -164,6 +191,7 @@
   "315aed33dad15199": "Kanttekening",
   "3188bc3b3c4508bc": "Privacybeleid",
   "31a622009903ebec": "Doeltekst en een optionele sprekerreferentie voor gehoste TTS.",
+  "32244e13cdff86b1": "Sprekerdiarisatie uitvoeren",
   "3230203820653db1": "Wijzigingslogboek",
   "32336a76d213bb70": "Alle animaties zijn ingeschakeld. Klik om animaties te beperken.",
   "327e3727a26f393a": "16 GB · 8 GB is werkbaar als zware stappen via de cloud lopen",
@@ -172,11 +200,26 @@
   "34ae4cfd8c3d3b36": "meegeleverd · commercieel",
   "3538ab50d4a1c657": "Nagesynchroniseerde regels sluiten precies aan op de oorspronkelijke timing. Muziek en SFX uit de bron blijven behouden en worden zachter gezet onder de dialoog. Exporteer een gemuxte video, stems of ondertitels, met een deterministisch resultaat bij hetzelfde projectmanifest.",
   "353b08f4363dbb2c": "In afwachting",
+  "35fc6bd61fde07c5": "Pipelinestappen",
   "3693ebb773796fad": "luidheid",
   "369e037840d439ca": "Stemgeneratie in de cloud",
+  "36e0b5f5294d9764": "Geen aparte engine zonder gebruikersinterface, geen ontbrekende functies: dezelfde stappen, dezelfde modellen, aan te sturen via scripts voor batchlokalisatie of CI. Inbegrepen bij elk abonnement, ook Free.",
+  "36e7e352418327bd": [
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    " vermeldt voor elk meegeleverd model de taak, de licentie, of commercieel gebruik is toegestaan en een checksum. Geen enkele versie van Trackdub bevat checkpoints die uitsluitend voor onderzoek of niet-commercieel gebruik zijn toegestaan."
+  ],
   "36e7f8b0252703b4": "Breedste GPU-ondersteuning op Windows",
   "3725d2153aaf8692": "Handleidingen",
   "379408adb9909921": "Scrollpositie op de pagina",
+  "3814002524e51184": "Neural Engine + GPU, automatisch geselecteerd op de M-serie.",
   "3925202bea6c45c6": "AMD-versnelling via de catalogus",
   "393e8f824873c6dc": "Verificatie mislukt",
   "396724319b61da4d": "tijdstempels op woordniveau",
@@ -191,11 +234,13 @@
   "3bbcc1b826fef537": "Snel",
   "3bc8dd7d2340512c": "GPU uit de RTX 4080 / 5080-klasse, TensorRT RTX-pad",
   "3c7878007372b763": "Hoofdnavigatie",
+  "3c888047e68f562f": "Groepeer spraak per spreker en koppel aan elke spreker een stemreferentie.",
   "3d1cb4b814c349c9": "Dat lijkt geen e-mailadres",
   "3dce758e399d7515": "Nog een stempel erop",
   "40c853fbe0c42b74": "Optie voor Qualcomm-NPU's en -GPU's op compatibele apparaten",
   "4108e654e13ef1b3": "Niet gepubliceerd",
   "41241bc65cc3d32e": "Windows 11 · AMD",
+  "428bdce2dc352e82": "Zero-shot TTS per spreker. Elke regel kan afzonderlijk opnieuw worden gegenereerd.",
   "437267056f31a29d": "Spreker 3",
   "43891478559ffda6": [
     {
@@ -231,6 +276,7 @@
   "45359caf253a59ff": "Werkt op de hardware die je al hebt.",
   "45a57bd6318573e9": "Blijven op je schijf. Worden nooit gebruikt om een gedeeld model te trainen.",
   "46b3ecaee4e561b9": "Windows, macOS of Linux · x64 of ARM64",
+  "472f3c7b3f5aacbc": "Dit is een eerste versie van de documentatie over CLI-gebruik, pipelinestappen, uitvoeringsproviders en het modelmanifest. De volledige naslagdocumentatie verschijnt bij v1.",
   "48920a14ef7ae776": "Aanmelden voor de lijst mislukt. Probeer het zo opnieuw.",
   "48b66c2610828825": "Bij het opstarten · kan worden uitgeschakeld",
   "4969e01042a603e2": "Animaties: uit",
@@ -293,6 +339,7 @@
   "52034386af0a797b": "Stem",
   "547abd8510b16bb8": "Originele video/audio, proxybestanden en geëxtraheerde stems.",
   "54879ca6890a9be8": "Modelmanifest",
+  "54f51c0121b7c017": "Elk meegeleverd model expliciet vermeld, niet alleen gesuggereerd.",
   "555d5c129ec890df": [
     {
       "c": "Regel 42 · Anna",
@@ -305,6 +352,7 @@
       "t": "span"
     }
   ],
+  "5638b0d2c53d3fa4": "De CLI voert dezelfde pipeline uit als de desktopapp.",
   "5692b3d251f7d53a": "Stap",
   "57e1641e95b5e917": "Genereer één gesproken regel, één spreker of één stap opnieuw. Je hoeft nooit het hele project over te doen voor een kleine correctie.",
   "57ec1d3c4e44ffcb": "scènes",
@@ -339,6 +387,7 @@
     "i": 1,
     "t": "tr"
   },
+  "5add7c2499942e11": "Importeren",
   "5b9f5dcbe979994e": [
     "Afb. ",
     {
@@ -364,6 +413,7 @@
   "5fb46803afbc9054": "Menu in-/uitklappen",
   "609ff1db0952fb56": "shot- en stiltedetectie",
   "615f4451219cc1b4": "TTS-uitvoer per regel, mixstems en geëxporteerde eindbestanden.",
+  "622268660e2e64dc": "Analyseer de container, extraheer audio en detecteer scènes en spraak.",
   "624b4ceabacc62fe": "Hervatbare taken",
   "625579c61498276e": "Anna (EN)",
   "62570d4bfe4ab517": "Handmatig",
@@ -385,6 +435,7 @@
   ],
   "642459faa47a5674": "RAM",
   "6487c80ab6bb1372": "Stemklonen per spreker",
+  "64e3491a7ce31a52": "Vertaling",
   "65964946aced5181": "CPU",
   "65dc536dc401c7bb": "Ontwikkelaars",
   "664bbd27d3635e35": "Worden nooit geüpload. Je kiest de map en kunt die op elk moment leegmaken.",
@@ -399,9 +450,19 @@
   },
   "67262047483e8e87": "sprekerclustering",
   "67b29e3aace8a557": "Trackdub vermeldt elk meegeleverd model in een manifest: bron, controlesom, licentiecategorie. Hier passen we hetzelfde principe toe op het product zelf: alles wat je krijgt, stuk voor stuk opgesomd.",
+  "67d2c21185a11583": [
+    "Bekijk de volledige interactieve uitleg op de ",
+    {
+      "c": "homepage",
+      "i": 1,
+      "t": "a"
+    },
+    "."
+  ],
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · ondersteunde Intel-CPU, -GPU of -NPU",
   "6825c3e780614781": "De pagina die je zoekt, bestaat niet of is verplaatst.",
   "68c537cb4a6497af": "Wordt geïnstalleerd via de Windows ML-providercatalogus en alleen gebruikt voor compatibele stappen.",
+  "69d573c65565933e": "Vertalen",
   "69fc026b1720d5c2": "E-mailadres opslaan mislukt",
   "6a48fd0a37e725a1": "Juridisch",
   "6a99520c3c666d84": "Bewerkbare transcriptie",
@@ -537,6 +598,7 @@
   "77d5b06bb2fc5c6d": "Prijzen",
   "785c1e9e69cf0d68": "Geen account nodig",
   "78a7e3f8b9b9b14c": "CLI + SDK",
+  "791d5e78758a36bc": "CLI-snelstart",
   "7982b3041b9ae1d0": "Duur",
   "7a22786e4bde489b": "Opgeslagen als lokale bestanden. Geen cloudsynchronisatie tenzij je die zelf instelt.",
   "7b95a2eafcb34537": [
@@ -642,6 +704,7 @@
   "81d7078b069c5f54": "media-analyse met ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Hetzelfde projectformaat. Hetzelfde resultaat.",
   "829051bc7b0a2e20": "Nee. Uitvoering op de CPU is de hardwareonafhankelijke basis. Compatibele hardware kan per stap TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO of QNN gebruiken, met een automatische terugvaloptie wanneer een provider of modelcombinatie niet beschikbaar is.",
+  "82d7aa18448072d0": "Altijd beschikbaar. Geen GPU nodig om een project te voltooien.",
   "82f70a50364b9d1d": "Tijdlijn",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Pipeline",
@@ -655,9 +718,11 @@
   "87f08d8053749cc9": "Verificatie verlopen. Voer de controle opnieuw uit.",
   "8855be12fc2f4d69": "Aanmelden voor de lanceringslijst",
   "887be83f180b104e": "CLI",
+  "899b4d23fd0d81f4": "Stem af op de oorspronkelijke timing, demp het volume onder de behouden muziek/SFX en voeg alles samen in het exportbestand.",
   "8abe68bc0e59790c": "−14.1 LUFS",
   "8b2da7524e9c8d04": "Ja, handmatige koppeling spreker→stem",
   "8c16445932c3c091": "container",
+  "8cbf88ad463a8be1": "Zes stappen. Elk met een concreet resultaat dat je kunt inspecteren.",
   "8d8d909099f728ec": "64 GB",
   "8f34db7ec1fb1ab8": "SSD · 50 GB vrij voor modelcache + enginecache",
   "911c28b61c54fc49": "Kijk bij elke stap onder de motorkap.",
@@ -782,6 +847,7 @@
     }
   ],
   "a549e57a361efcfd": "Mixen",
+  "a5f5ae053243a1e9": "Wordt gebruikt op NVIDIA-kaarten zonder RTX.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Het snelst op ondersteunde hardware",
   "a76e3ae104cb075e": "Naar de startpagina",
@@ -791,6 +857,7 @@
   "aa458fa097023a4e": "Bewerkbare scriptdocumenten, woordenlijsten en sprekerkoppelingen.",
   "aa6aa0776d2eb78f": "Opgeslagen in de uitvoermap van je project. Jij bent eigenaar en houdt de controle.",
   "aa78882e870cf9b2": "Blijft aan deze kant van de lijn",
+  "aaa1b93abd354e88": "Zo werkt de pipeline in de praktijk.",
   "ab1bcbb3e6db2d7e": "Dit duurt langer dan normaal. Mogelijk wordt de site opnieuw opgestart. Probeer de pagina opnieuw te laden. De site zou zo weer beschikbaar moeten zijn.",
   "ab8d96b4c819d710": "Heb ik een GPU nodig?",
   "abbc11b9a760ec1f": "NVMe SSD · 100 GB vrij",
@@ -801,6 +868,7 @@
   "ae2c7d62cc279450": "E-mailadres is te lang",
   "af847848672f3f8a": "Alleen appversie en informatie over het besturingssysteem. Geen media, geen projectgegevens.",
   "af8e9a47e1094565": "Ja. Je kunt vertaling of spraakgeneratie naar een zelf ingestelde aanbieder sturen, terwijl import, transcriptie, timing, mixen en de rest van het project lokaal blijven.",
+  "b0ffc56fd93b09cd": "Transcriberen",
   "b1302633b3229940": "Bronscheiding",
   "b16f1d5008775285": "fps",
   "b2d8a3c0391b2819": "ASR in de brontaal met tijdstempels op woordniveau. De transcriptie is een volwaardig bewerkbaar document, geen ondoorzichtig tussenproduct. Pas hier een woord aan en elke volgende stap neemt de wijziging over.",
@@ -822,6 +890,7 @@
   "bb263cc8fed21a95": "32 GB",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (build 19044) of Windows 11",
   "bcc9a4b1c42d2680": "Start",
+  "bda5af471ef547e0": "Meer",
   "bdc029076778ded6": "Snelste ondersteunde niveau",
   "bdc544fff8b0161e": "Besturingssysteem",
   "be1da3273ffdb5bd": "Opnieuw proberen",
@@ -843,8 +912,11 @@
   "c31717190ed45ec7": "Comfortabel werken aan 1080p-projecten.",
   "c3ad43fb8c725db5": "Configuratie 01 · Alleen CPU of via de cloud",
   "c3bfb24e8ef886ac": "Dialoog EN",
+  "c4c835c44717f499": "De breedste GPU-ondersteuning op Windows, inclusief Intel Arc en AMD Radeon.",
   "c59720248f69d5aa": "Aanbevolen",
+  "c7bd905677a25394": "Per-line MT op basis van een bewerkbaar doelscript en een woordenlijst.",
   "c80123f6301ac7c6": "Bewerkbare lokale bestanden, plus een woordenlijst en sprekerkoppelingen.",
+  "c8ad3bd97fdf9cd7": "ASR in de brontaal met tijdstempels op woordniveau.",
   "c98f874c1ffe70ad": "Media-analyse",
   "c9a29a4982e8f839": "Ja. De CLI is inbegrepen bij elke versie, ook Free. Dezelfde pipeline die de app uitvoert, kun je via scripts aansturen voor batchlokalisatie, CI of een REST-worker op je eigen infrastructuur via de SDK.",
   "ca080a1d56d4716a": "Korte audiofragmenten van sprekers voor stemklonen.",
@@ -853,6 +925,7 @@
   "cec3c8e41a4ec977": "Aan de andere kant · alleen als je daarvoor kiest",
   "cf10d7f3d4f07e94": "Analyseer media. Detecteer scènes, stilte en spraak.",
   "cf81ff9be4f2287b": "0.98×",
+  "d151b6485d210a8e": "Sprekerdiarisatie",
   "d1e7c13a89a53ac8": [
     "Geschikt voor commercieel gebruik",
     {
@@ -923,6 +996,7 @@
   "df9230f45bba94a0": "Pauze erna",
   "e0315c1971520881": "Telemetrie",
   "e05ad7807e2a4f20": "Local-first desktopwerkstation voor AI-videonasynchronisatie op Windows, macOS en Linux.",
+  "e06b187d44ae3fbf": "Geforceerde uitlijning",
   "e251680f0235d1cd": "Vertalen gebeurt per regel, niet per bestand. Uitdrukkingen, namen en vaktermen leg je vast in een projectwoordenlijst. Het doelscript behoudt de timing van de bron, zodat volgende stappen daarop kunnen aansluiten.",
   "e397bbee93c06e36": "Transcriptie en vertaling zijn volwaardige documenten met een woordenlijst, geen ondoorzichtige tussenresultaten.",
   "e3c60a8ba9fc76f6": "Versnelling via Qualcomm-NPU/GPU",
