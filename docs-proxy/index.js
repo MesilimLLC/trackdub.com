@@ -135,6 +135,15 @@ function markdownResponse() {
   });
 }
 
+// True when following the redirect reissues the same request: a redirect status
+// that keeps the method (307/308), or any redirect for a GET/HEAD request. A
+// POST answered with 301/302/303 is re-issued as GET, so it is not a repeat.
+function redirectRepeatsRequest(status, method) {
+  if (status === 307 || status === 308) return true;
+  if ([301, 302, 303].includes(status)) return method === "GET" || method === "HEAD";
+  return false;
+}
+
 function rewriteLocation(location, upstreamUrl) {
   const target = new URL(location, upstreamUrl);
   // Compare hostnames, not origins: an upstream http:// Location must still be
@@ -175,10 +184,16 @@ async function proxyToDocs7(request, incoming, fetchImpl) {
   const location = responseHeaders.get("location");
   if (location) {
     const rewritten = rewriteLocation(location, upstream);
-    // A redirect that lands on the same docs-subdomain URL would loop forever.
-    const target = new URL(rewritten, incoming);
-    if (target.pathname + target.search === incoming.pathname + incoming.search) {
-      return new Response("Docs redirect loop", { status: 502 });
+    // Only a Docs7 redirect that the client would re-issue against the same
+    // docs URL can loop. Other responses keep their Location untouched.
+    if (
+      redirectRepeatsRequest(upstreamResponse.status, request.method) &&
+      new URL(location, upstream).hostname === DOCS7_HOST
+    ) {
+      const target = new URL(rewritten, incoming);
+      if (target.pathname + target.search === incoming.pathname + incoming.search) {
+        return new Response("Docs redirect loop", { status: 502 });
+      }
     }
     responseHeaders.set("location", rewritten);
   }

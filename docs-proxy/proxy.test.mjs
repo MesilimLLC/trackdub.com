@@ -385,3 +385,43 @@ test("does not loop on an absolute Docs7 redirect back to the same docs URL", as
 
   assert.equal(response.status, 502);
 });
+
+test("keeps an external same-path redirect unchanged", async () => {
+  const response = await proxyDocsRequest(new Request(`${DOCS}/guides?x=1`), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 301,
+        headers: { location: "https://example.com/guides?x=1" },
+      }),
+  });
+
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get("location"), "https://example.com/guides?x=1");
+});
+
+test("keeps a non-redirect response with a same-URL Location unchanged", async () => {
+  const response = await proxyDocsRequest(new Request(`${DOCS}/guides`), {
+    fetchImpl: async () =>
+      new Response("created", {
+        status: 201,
+        headers: { location: `${ORIGIN}/docs/guides` },
+      }),
+  });
+
+  assert.equal(response.status, 201);
+});
+
+test("does not treat a POST answered with 303 as a loop", async () => {
+  const response = await proxyDocsRequest(
+    new Request(`${DOCS}/guides`, { method: "POST", body: "a=1" }),
+    {
+      fetchImpl: async () =>
+        new Response(null, {
+          status: 303,
+          headers: { location: `${ORIGIN}/docs/guides` },
+        }),
+    },
+  );
+
+  assert.equal(response.status, 303);
+});
