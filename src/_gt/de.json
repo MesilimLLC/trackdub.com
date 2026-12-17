@@ -1,9 +1,11 @@
 {
   "02a0af296b97b348": "DirectML · RTX 4070",
+  "03209b6468868fb3": "Bei einem erneuten Durchlauf desselben Projekts werden bereits abgeschlossene Verarbeitungsschritte übersprungen; nur Verarbeitungsschritte, bei denen sich etwas geändert hat, werden erneut ausgeführt.",
   "03478bc79a30868f": "Ungültiger Anfrageinhalt",
   "035791190575fb1a": "Trackdub · Eine Desktop-Workstation für Videosynchronisation",
   "036ef9a9f29ee090": "Trackdub · Auslieferungsmanifest",
   "0388bc8d98cdeb5e": "Kann ich Trackdub kommerziell nutzen?",
+  "03d39c2a87cfc100": "Ein fehlender Provider in einem Verarbeitungsschritt legt nicht die restliche Pipeline lahm. Jeder Verarbeitungsschritt wählt den schnellsten Provider, den Ihre Hardware unterstützt, und greift bei Bedarf unabhängig auf einen Fallback zurück.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "REST-API",
   "04cfd026df901620": "Vertont",
@@ -19,6 +21,7 @@
   "06815ef224aabd5b": "Beschleunigung",
   "07c6be9ddc56c453": "Kein Hardwarebeschleuniger erforderlich; jeder Verarbeitungsschritt bietet einen CPU-Fallback. Eine HDD funktioniert auch – Sie müssen nur länger warten.",
   "086a65b9b3596a35": "Sprecherbezogene Spracherzeugung",
+  "08ba55da520606c4": "Fallback erfolgt pro Verarbeitungsschritt, nicht pro Projekt.",
   "09dddf11b89ce71e": "Stimmreferenzen",
   "0b5795833e7da810": "Engine nach dem Open-Core-Prinzip",
   "0b91bed6338818a6": "Standardmäßig lokal",
@@ -58,8 +61,10 @@
   "1a55f3b76f962dfd": "42 erkannt",
   "1b077b1769298ec1": "Plattformübergreifend",
   "1b6c43e9112698e7": "Langsam ist okay. Stillstand nicht.",
+  "1ba64da4bdaf4981": "Ausführungs-Provider",
   "1c6148aaad5fbca6": "Windows ARM64 · Snapdragon",
   "1c907336af688713": "Umbenennen · Zusammenführen",
+  "1dcf64e89aec754e": "Mischen",
   "1e32d319fb9a53a3": [
     "Ziehen Sie Trackdub für ein Programm, einen Fonds oder eine Partnerschaft in Betracht? ",
     {
@@ -85,14 +90,17 @@
   ],
   "20523f06033d5d6a": "Animationen: ein",
   "208d2425c8163acb": "Manuell bearbeitbares Zielskript mit Timecode-Verknüpfung.",
+  "21759e09a0690737": "Wird auf unterstützten GPUs automatisch ausgewählt.",
   "21d0ef064eefa159": "Status",
   "22a7e24957e1c710": "Ausrichtung auf der Zeitleiste",
   "2300f014980eba11": "Anonyme Absturzberichte und Nutzungszähler.",
   "239b1d7ba8a69c10": "TensorRT RTX",
   "255624ca3232b204": "Ja",
   "2570c2c3175e864e": "zeilenweise MÜ",
+  "25dd91edfcaeec74": "Vertonen",
   "26b4fdd970ea51df": "Ja. Sobald die von Ihnen ausgewählten Modelle heruntergeladen sind, lässt sich jeder mitgelieferte Verarbeitungsschritt ohne Internetverbindung ausführen. Gehostete Dienste für Übersetzung oder Spracherzeugung sind optional und werden für jeden Verarbeitungsschritt einzeln konfiguriert.",
   "270517c5563ceb16": "16 GB+",
+  "271fddf3b3ba1735": "Die vollständige API- und SDK-Referenz erscheint mit v1.",
   "27797b35185e4dd2": "Was passiert, wenn die ASR ein Wort falsch erkennt?",
   "28aadb8b0fa9ff77": "Produkt",
   "28d81a3b9602d6d5": {
@@ -148,6 +156,25 @@
   "2bc314b37d0e9f74": "Welche Betriebssysteme werden unterstützt?",
   "2c9f15303f6643dd": "Provider",
   "2cc095d72694d23f": "Prosodie pro Zeile",
+  "2cda629101be8963": [
+    "Sie möchten verstehen, wie die einzelnen Schritte der Pipeline ineinandergreifen? Lesen Sie den ",
+    {
+      "c": "Leitfaden zur KI-Synchronisation",
+      "i": 1,
+      "t": "Link"
+    },
+    ". Sie entwickeln bereits etwas auf Basis der Pipeline? Schreiben Sie an ",
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_value_3",
+        "v": "v"
+      },
+      "i": 2,
+      "t": "a"
+    },
+    ", und wir halten Sie über die kommenden Veröffentlichungen auf dem Laufenden."
+  ],
   "2d19d0cfa26ba12a": "Export",
   "2d2966dae08925dd": "Als Fallback für jeden Verarbeitungsschritt immer verfügbar. So bleibt immer eine Ausweichoption.",
   "2da1d208a1f62245": "Jedes mitgelieferte Modell, seine Lizenzkategorie und seine Prüfsumme sind in einer einzigen JSON-Datei dokumentiert.",
@@ -164,6 +191,7 @@
   "315aed33dad15199": "Einschränkung",
   "3188bc3b3c4508bc": "Datenschutzerklärung",
   "31a622009903ebec": "Zieltext und optionale Stimmreferenz für gehostete TTS.",
+  "32244e13cdff86b1": "Sprecher zuordnen",
   "3230203820653db1": "Änderungsprotokoll",
   "32336a76d213bb70": "Alle Animationen sind aktiviert. Klicken Sie, um Animationen zu reduzieren.",
   "327e3727a26f393a": "16 GB · 8 GB reichen aus, wenn rechenintensive Verarbeitungsschritte in der Cloud laufen",
@@ -172,11 +200,26 @@
   "34ae4cfd8c3d3b36": "mitgeliefert · kommerziell nutzbar",
   "3538ab50d4a1c657": "Synchronisierte Dialogzeilen werden am Timing des Originals ausgerichtet. Musik und SFX aus dem Original bleiben erhalten und werden während des Dialogs abgesenkt. Exportieren Sie ein gemultiplextes Video, Stems oder Untertitel – mit deterministischen Ergebnissen bei gleichem Projektmanifest.",
   "353b08f4363dbb2c": "Ausstehend",
+  "35fc6bd61fde07c5": "Verarbeitungsschritte der Pipeline",
   "3693ebb773796fad": "Lautheit",
   "369e037840d439ca": "Sprachgenerierung in der Cloud",
+  "36e0b5f5294d9764": "Keine separate Headless-Engine, keine Funktionslücken: dieselben Verarbeitungsschritte, dieselben Modelle, per Skript steuerbar für die Lokalisierung im Stapelbetrieb oder CI. In jedem Tarif enthalten, auch in Free.",
+  "36e7e352418327bd": [
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    " listet alle mit Trackdub ausgelieferten Modelle auf: Aufgabe, Lizenz, Zulässigkeit der kommerziellen Nutzung und Prüfsumme. Keine Produktstufe enthält Checkpoints, die nur für Forschungszwecke oder ausschließlich zur nichtkommerziellen Nutzung zugelassen sind."
+  ],
   "36e7f8b0252703b4": "Breiteste GPU-Unterstützung unter Windows",
   "3725d2153aaf8692": "Leitfäden",
   "379408adb9909921": "Scrollposition der Seite",
+  "3814002524e51184": "Neural Engine + GPU, auf Chips der M-Serie automatisch ausgewählt.",
   "3925202bea6c45c6": "AMD-Beschleunigung über den Katalog",
   "393e8f824873c6dc": "Verifizierung fehlgeschlagen",
   "396724319b61da4d": "Zeitstempel auf Wortebene",
@@ -191,11 +234,13 @@
   "3bbcc1b826fef537": "Schnell",
   "3bc8dd7d2340512c": "GPU der Klasse RTX 4080 / 5080, Ausführungspfad mit TensorRT RTX",
   "3c7878007372b763": "Hauptnavigation",
+  "3c888047e68f562f": "Sprecher gruppieren und jedem eine Stimmreferenz zuweisen.",
   "3d1cb4b814c349c9": "Das sieht nicht nach einer E-Mail-Adresse aus",
   "3dce758e399d7515": "Erneut abstempeln",
   "40c853fbe0c42b74": "Unterstützung für Qualcomm-NPUs und -GPUs auf kompatiblen Geräten",
   "4108e654e13ef1b3": "Nicht veröffentlicht",
   "41241bc65cc3d32e": "Windows 11 · AMD",
+  "428bdce2dc352e82": "Zero-Shot-TTS pro Sprecher. Jede einzelne Dialogzeile lässt sich unabhängig neu erzeugen.",
   "437267056f31a29d": "Sprecher 3",
   "43891478559ffda6": [
     {
@@ -231,6 +276,7 @@
   "45359caf253a59ff": "Läuft auf der Hardware, die Sie bereits haben.",
   "45a57bd6318573e9": "Bleiben auf dem Datenträger. Werden nie zum Trainieren eines gemeinsam genutzten Modells verwendet.",
   "46b3ecaee4e561b9": "Windows, macOS oder Linux · x64 oder ARM64",
+  "472f3c7b3f5aacbc": "Diese vorläufige Dokumentation behandelt die CLI-Nutzung, die Verarbeitungsschritte der Pipeline, Ausführungsprovider und das Modellmanifest. Eine vollständige Referenz erscheint mit v1.",
   "48920a14ef7ae776": "Eintragung in die Liste fehlgeschlagen. Versuchen Sie es in Kürze noch einmal.",
   "48b66c2610828825": "Beim Start · deaktivierbar",
   "4969e01042a603e2": "Animationen: aus",
@@ -293,6 +339,7 @@
   "52034386af0a797b": "Stimme",
   "547abd8510b16bb8": "Original-Video- und Audiodateien, Proxydateien und extrahierte Stems.",
   "54879ca6890a9be8": "Modellmanifest",
+  "54f51c0121b7c017": "Jedes mitgelieferte Modell ist ausdrücklich aufgeführt – nicht nur angedeutet.",
   "555d5c129ec890df": [
     {
       "c": "Zeile 42 · Anna",
@@ -305,6 +352,7 @@
       "t": "span"
     }
   ],
+  "5638b0d2c53d3fa4": "Die CLI führt dieselbe Pipeline aus wie die Desktop-App.",
   "5692b3d251f7d53a": "Verarbeitungsschritt",
   "57e1641e95b5e917": "Generieren Sie eine einzelne Dialogzeile, alle Zeilen eines Sprechers oder einen Verarbeitungsschritt neu. Eine kleine Korrektur erfordert nie eine komplette Neuberechnung des Projekts.",
   "57ec1d3c4e44ffcb": "Szenen",
@@ -339,6 +387,7 @@
     "i": 1,
     "t": "tr"
   },
+  "5add7c2499942e11": "Importieren",
   "5b9f5dcbe979994e": [
     "Abb. ",
     {
@@ -364,6 +413,7 @@
   "5fb46803afbc9054": "Menü ein-/ausblenden",
   "609ff1db0952fb56": "Schnitt- und Stilleerkennung",
   "615f4451219cc1b4": "TTS-Ausgabe pro Zeile, Mix-Stems und exportierte Endergebnisse.",
+  "622268660e2e64dc": "Container analysieren, Audio extrahieren, Szenen und Sprache erkennen.",
   "624b4ceabacc62fe": "Fortsetzbare Aufträge",
   "625579c61498276e": "Anna (EN)",
   "62570d4bfe4ab517": "Manuell",
@@ -385,6 +435,7 @@
   ],
   "642459faa47a5674": "RAM",
   "6487c80ab6bb1372": "Stimmklonen pro Sprecher",
+  "64e3491a7ce31a52": "Übersetzung",
   "65964946aced5181": "CPU",
   "65dc536dc401c7bb": "Entwickler",
   "664bbd27d3635e35": "Werden nie hochgeladen. Sie wählen den Ordner und können ihn jederzeit vollständig löschen.",
@@ -399,9 +450,19 @@
   },
   "67262047483e8e87": "Sprecher-Clustering",
   "67b29e3aace8a557": "Trackdub führt jedes mitgelieferte Modell in einem Manifest auf: Quelle, Prüfsumme, Lizenzkategorie. Dasselbe Prinzip gilt hier für das Produkt selbst: der gesamte Lieferumfang, einzeln aufgelistet.",
+  "67d2c21185a11583": [
+    "Eine vollständige interaktive Einführung finden Sie auf der ",
+    {
+      "c": "Startseite",
+      "i": 1,
+      "t": "a"
+    },
+    "."
+  ],
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · unterstützte Intel-CPU, -GPU oder -NPU",
   "6825c3e780614781": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
   "68c537cb4a6497af": "Wird über den Provider-Katalog von Windows ML installiert und nur für kompatible Verarbeitungsschritte verwendet.",
+  "69d573c65565933e": "Übersetzen",
   "69fc026b1720d5c2": "E-Mail-Adresse konnte nicht gespeichert werden",
   "6a48fd0a37e725a1": "Rechtliches",
   "6a99520c3c666d84": "Bearbeitbares Transkript",
@@ -537,6 +598,7 @@
   "77d5b06bb2fc5c6d": "Preise",
   "785c1e9e69cf0d68": "Kein Konto erforderlich",
   "78a7e3f8b9b9b14c": "CLI + SDK",
+  "791d5e78758a36bc": "CLI-Schnellstart",
   "7982b3041b9ae1d0": "Dauer",
   "7a22786e4bde489b": "Werden als lokale Dateien gespeichert. Keine Cloud-Synchronisierung, sofern Sie sie nicht einrichten.",
   "7b95a2eafcb34537": [
@@ -642,6 +704,7 @@
   "81d7078b069c5f54": "Medienanalyse mit ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Dasselbe Projektformat. Dasselbe Ergebnis.",
   "829051bc7b0a2e20": "Nein. Die Ausführung auf der CPU ist die plattformübergreifende Basis. Auf kompatibler Hardware kann jeder Verarbeitungsschritt TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO oder QNN nutzen, mit automatischem Fallback, wenn ein Provider oder eine Modellkombination nicht verfügbar ist.",
+  "82d7aa18448072d0": "Immer verfügbar. Projekte lassen sich auch ohne GPU abschließen.",
   "82f70a50364b9d1d": "Zeitleiste",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Pipeline",
@@ -655,9 +718,11 @@
   "87f08d8053749cc9": "Verifizierung abgelaufen. Bitte führen Sie sie erneut durch.",
   "8855be12fc2f4d69": "Für den Launch vormerken",
   "887be83f180b104e": "CLI",
+  "899b4d23fd0d81f4": "Am Timing des Originals ausrichten, den Pegel unter den der beibehaltenen Musik/SFX absenken und den Export multiplexen.",
   "8abe68bc0e59790c": "−14.1 LUFS",
   "8b2da7524e9c8d04": "Ja, manuelle Zuordnung Sprecher→Stimme",
   "8c16445932c3c091": "Container",
+  "8cbf88ad463a8be1": "Sechs Verarbeitungsschritte. Jeder liefert ein konkretes, überprüfbares Artefakt.",
   "8d8d909099f728ec": "64 GB",
   "8f34db7ec1fb1ab8": "SSD · 50 GB frei für Modell- und Engine-Cache",
   "911c28b61c54fc49": "Schauen Sie bei jedem Verarbeitungsschritt unter die Haube.",
@@ -782,6 +847,7 @@
     }
   ],
   "a549e57a361efcfd": "Mischen",
+  "a5f5ae053243a1e9": "Wird auf NVIDIA-Karten ohne RTX verwendet.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Am schnellsten auf unterstützter Hardware",
   "a76e3ae104cb075e": "Zur Startseite",
@@ -791,6 +857,7 @@
   "aa458fa097023a4e": "Bearbeitbare Skriptdokumente, Glossare und Sprecherzuordnungen.",
   "aa6aa0776d2eb78f": "Werden im Ausgabeordner Ihres Projekts gespeichert. Sie gehören Ihnen und bleiben unter Ihrer Kontrolle.",
   "aa78882e870cf9b2": "Bleibt auf dieser Seite der Linie",
+  "aaa1b93abd354e88": "So funktioniert die Pipeline im Detail.",
   "ab1bcbb3e6db2d7e": "Das dauert länger als üblich. Möglicherweise wird die Website gerade neu gestartet. Laden Sie die Seite neu – sie sollte gleich wieder verfügbar sein.",
   "ab8d96b4c819d710": "Brauche ich eine GPU?",
   "abbc11b9a760ec1f": "NVMe-SSD · 100 GB frei",
@@ -801,6 +868,7 @@
   "ae2c7d62cc279450": "E-Mail-Adresse ist zu lang",
   "af847848672f3f8a": "Nur App-Version und Betriebssysteminformationen. Keine Medien, keine Projektdaten.",
   "af8e9a47e1094565": "Ja. Sie können Übersetzung oder Spracherzeugung an einen von Ihnen konfigurierten Provider weiterleiten, während Import, Transkription, zeitliche Abstimmung, Mischung und der Rest des Projekts lokal bleiben.",
+  "b0ffc56fd93b09cd": "Transkribieren",
   "b1302633b3229940": "Quellentrennung",
   "b16f1d5008775285": "Bilder/s",
   "b2d8a3c0391b2819": "ASR in der Ausgangssprache mit Zeitstempeln auf Wortebene. Das Transkript ist ein echtes, bearbeitbares Dokument, kein undurchsichtiges Zwischenergebnis. Korrigieren Sie hier ein Wort, und jeder nachfolgende Verarbeitungsschritt übernimmt die Änderung.",
@@ -822,6 +890,7 @@
   "bb263cc8fed21a95": "32 GB",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (Build 19044) oder Windows 11",
   "bcc9a4b1c42d2680": "Start",
+  "bda5af471ef547e0": "Mehr",
   "bdc029076778ded6": "Schnellste unterstützte Leistungsstufe",
   "bdc544fff8b0161e": "Betriebssystem",
   "be1da3273ffdb5bd": "Erneut versuchen",
@@ -843,8 +912,11 @@
   "c31717190ed45ec7": "Komfortables Arbeiten mit 1080p-Projekten.",
   "c3ad43fb8c725db5": "Konfiguration 01 · Nur CPU oder Cloud-Verarbeitung",
   "c3bfb24e8ef886ac": "Dialog EN",
+  "c4c835c44717f499": "Breiteste GPU-Unterstützung unter Windows, einschließlich Intel Arc und AMD Radeon.",
   "c59720248f69d5aa": "Empfohlen",
+  "c7bd905677a25394": "Per-line-MÜ anhand eines bearbeitbaren Dialogskripts in der Zielsprache und eines Glossars.",
   "c80123f6301ac7c6": "Bearbeitbare lokale Dateien, dazu Glossar und Sprecherzuordnungen.",
+  "c8ad3bd97fdf9cd7": "ASR in der Ausgangssprache mit Zeitstempeln auf Wortebene.",
   "c98f874c1ffe70ad": "Medienanalyse",
   "c9a29a4982e8f839": "Ja. Die CLI ist in jedem Tarif enthalten, auch in Free. Die Pipeline der App lässt sich auch per Skript steuern – für die Lokalisierung im Stapelbetrieb, für CI oder über das SDK für einen On-Premises-REST-Worker.",
   "ca080a1d56d4716a": "Kurze Audioclips der Sprecher für das Stimmklonen.",
@@ -853,6 +925,7 @@
   "cec3c8e41a4ec977": "Jenseits der Linie · nur mit ausdrücklicher Zustimmung",
   "cf10d7f3d4f07e94": "Medien analysieren. Szenen, Stille und Sprache erkennen.",
   "cf81ff9be4f2287b": "0.98×",
+  "d151b6485d210a8e": "Sprecherdiarisierung",
   "d1e7c13a89a53ac8": [
     "Für die kommerzielle Nutzung geeignet",
     {
@@ -923,6 +996,7 @@
   "df9230f45bba94a0": "Pause danach",
   "e0315c1971520881": "Telemetrie",
   "e05ad7807e2a4f20": "Vorrangig lokal arbeitende Desktop-Workstation für KI-Videosynchronisation unter Windows, macOS und Linux.",
+  "e06b187d44ae3fbf": "Forced Alignment",
   "e251680f0235d1cd": "Die Übersetzung erfolgt zeilenweise, nicht dateiweise. Redewendungen, Namen und Fachbegriffe werden in einem Projektglossar hinterlegt. Das Zielskript behält die zeitliche Struktur der Quelle bei, damit sich spätere Verarbeitungsschritte daran ausrichten können.",
   "e397bbee93c06e36": "Transkript und Übersetzung sind echte Dokumente mit Glossar, keine undurchsichtigen Zwischenergebnisse.",
   "e3c60a8ba9fc76f6": "Beschleunigung über Qualcomm-NPU/GPU",
