@@ -7,6 +7,9 @@ const docsProxyWorker = defineWorker({
   triggers: [
     { type: "fetch", pattern: "trackdub.com/docs", zone: "trackdub.com" },
     { type: "fetch", pattern: "trackdub.com/docs/*", zone: "trackdub.com" },
+    // Docs HTML is served from its own origin so docs scripts cannot read
+    // trackdub.com localStorage. The docs host needs a proxied DNS record.
+    { type: "fetch", pattern: "docs.trackdub.com/*", zone: "trackdub.com" },
   ],
   observability: {
     logs: {
