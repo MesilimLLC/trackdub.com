@@ -1,4 +1,4 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, redirect } from "@tanstack/react-router";
 import { Container, SectionNumber, SiteShell } from "@/components/site-shell";
 import { SectionHeading } from "@/components/section-heading";
 
@@ -23,6 +23,14 @@ export const Route = createFileRoute("/docs")({
     ],
     links: [{ rel: "canonical", href: "/docs" }],
   }),
+  // The docs-proxy Worker routes trackdub.com/docs and /docs/* only. Cloudflare
+  // route patterns ignore query strings, so /docs?utm=... never reaches Docs7.
+  // Redirect it to /docs/ with the query kept, which the Worker does match.
+  beforeLoad: ({ location }) => {
+    if (location.pathname === "/docs" && location.searchStr && location.searchStr !== "?") {
+      throw redirect({ href: `/docs/${location.searchStr}`, replace: true });
+    }
+  },
   component: DocsPage,
 });
 
