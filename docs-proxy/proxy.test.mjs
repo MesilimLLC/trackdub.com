@@ -283,7 +283,10 @@ test("forwards conditional and content-encoding request headers upstream", async
 test("treats media-type q parameter names case-insensitively", async () => {
   const response = await proxyDocsRequest(
     new Request("https://trackdub.com/docs", { headers: { accept: "text/markdown;Q=0" } }),
-    { fetchImpl: async () => new Response("<html>docs</html>", { headers: { "content-type": "text/html" } }) },
+    {
+      fetchImpl: async () =>
+        new Response("<html>docs</html>", { headers: { "content-type": "text/html" } }),
+    },
   );
 
   assert.equal(response.headers.get("content-type"), "text/html");
