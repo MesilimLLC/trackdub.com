@@ -13,7 +13,12 @@ export async function proxyDocsRequest(request, options = {}) {
   }
 
   const upstream = new URL(incoming.pathname + incoming.search, DOCS_ORIGIN);
-  const headers = new Headers(request.headers);
+  const headers = new Headers();
+  // Forward only safe, content-negotiation headers to the upstream.
+  for (const name of ["accept", "accept-encoding", "accept-language", "content-type", "content-length"]) {
+    const value = request.headers.get(name);
+    if (value !== null) headers.set(name, value);
+  }
   headers.set("Host", upstream.host);
 
   const upstreamResponse = await fetchImpl(
