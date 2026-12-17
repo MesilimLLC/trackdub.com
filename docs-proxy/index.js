@@ -67,8 +67,10 @@ export function isDocsPath(pathname) {
 
 // Docs7 serves the documentation under /docs. The docs subdomain maps its root
 // onto that prefix: docs.trackdub.com/x → Docs7 /docs/x.
+// The root maps to Docs7's trailing-slash form, so the subdomain never asks
+// Docs7 for bare /docs, which could canonicalize back and loop.
 function upstreamPathFor(pathname) {
-  return pathname === "/" ? "/docs" : `/docs${pathname}`;
+  return pathname === "/" ? "/docs/" : `/docs${pathname}`;
 }
 
 // Inverse of upstreamPathFor: Docs7 /docs/x → docs.trackdub.com/x.
@@ -172,7 +174,13 @@ async function proxyToDocs7(request, incoming, fetchImpl) {
   }
   const location = responseHeaders.get("location");
   if (location) {
-    responseHeaders.set("location", rewriteLocation(location, upstream));
+    const rewritten = rewriteLocation(location, upstream);
+    // A redirect that lands on the same docs-subdomain URL would loop forever.
+    const target = new URL(rewritten, incoming);
+    if (target.pathname + target.search === incoming.pathname + incoming.search) {
+      return new Response("Docs redirect loop", { status: 502 });
+    }
+    responseHeaders.set("location", rewritten);
   }
 
   // Never cache proxied HTML; other asset types keep upstream cache headers.
