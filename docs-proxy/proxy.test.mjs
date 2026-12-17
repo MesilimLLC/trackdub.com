@@ -52,7 +52,7 @@ test("proxies the docs subdomain root to the Docs7 /docs path with the Docs7 Hos
     },
   });
 
-  assert.equal(upstreamRequest.url, `${ORIGIN}/docs/`);
+  assert.equal(upstreamRequest.url, `${ORIGIN}/docs`);
   assert.equal(upstreamRequest.headers.get("host"), "mesilimllc-trackdub.docs7.io");
   assert.equal(await response.text(), "<html>docs</html>");
 });
@@ -352,7 +352,7 @@ test("rewrites same-host http:// Docs7 redirects onto the docs subdomain", async
   assert.equal(response.headers.get("location"), `${DOCS}/new`);
 });
 
-test("does not request bare /docs for the docs subdomain root", async () => {
+test("requests the canonical /docs upstream for the docs subdomain root", async () => {
   const requested = [];
   await proxyDocsRequest(new Request(`${DOCS}/`), {
     fetchImpl: async (request) => {
@@ -361,7 +361,19 @@ test("does not request bare /docs for the docs subdomain root", async () => {
     },
   });
 
-  assert.deepEqual(requested, ["/docs/"]);
+  assert.deepEqual(requested, ["/docs"]);
+});
+
+test("does not double the /docs prefix on Docs7 absolute asset paths", async () => {
+  const requested = [];
+  await proxyDocsRequest(new Request(`${DOCS}/docs/_favicons/mark-32.png`), {
+    fetchImpl: async (request) => {
+      requested.push(new URL(request.url).pathname);
+      return new Response("png", { headers: { "content-type": "image/png" } });
+    },
+  });
+
+  assert.deepEqual(requested, ["/docs/_favicons/mark-32.png"]);
 });
 
 test("does not loop when Docs7 redirects the docs root back onto itself", async () => {

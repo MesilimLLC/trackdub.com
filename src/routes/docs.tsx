@@ -29,12 +29,16 @@ export const Route = createFileRoute("/docs")({
     if (location.pathname === "/docs" && location.searchStr && location.searchStr !== "?") {
       // Keep the fragment (e.g. #manifest): the redirect destination is rebuilt
       // from searchStr, so the hash has to be appended explicitly.
-      const hash = location.hash ? `#${location.hash}` : "";
+      // Location values must be ASCII, so percent-encode any non-ASCII character
+      // (a non-ASCII hash would make redirect() throw). Printable ASCII is left
+      // alone, so existing % escapes are not encoded twice.
+      const asciiSafe = (value: string) => value.replace(/[^ -~]/gu, (c) => encodeURIComponent(c));
+      const hash = location.hash ? `#${asciiSafe(location.hash)}` : "";
       // reloadDocument sends this as a full document request, so the Worker
       // handles /docs/?query instead of the client router repeating the redirect
       // (the router strips the trailing slash and lands on /docs again).
       throw redirect({
-        href: `/docs/${location.searchStr}${hash}`,
+        href: `/docs/${asciiSafe(location.searchStr)}${hash}`,
         replace: true,
         reloadDocument: true,
       });

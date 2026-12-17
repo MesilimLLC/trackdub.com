@@ -67,10 +67,13 @@ export function isDocsPath(pathname) {
 
 // Docs7 serves the documentation under /docs. The docs subdomain maps its root
 // onto that prefix: docs.trackdub.com/x → Docs7 /docs/x.
-// The root maps to Docs7's trailing-slash form, so the subdomain never asks
-// Docs7 for bare /docs, which could canonicalize back and loop.
+// The root maps to Docs7's canonical /docs (probed: /docs is 200, /docs/ is a
+// 308 back to /docs). Paths already under /docs are Docs7's own absolute asset
+// and page links from its HTML, so they are not prefixed a second time.
 function upstreamPathFor(pathname) {
-  return pathname === "/" ? "/docs/" : `/docs${pathname}`;
+  if (pathname === "/") return "/docs";
+  if (pathname === "/docs" || pathname.startsWith("/docs/")) return pathname;
+  return `/docs${pathname}`;
 }
 
 // Inverse of upstreamPathFor: Docs7 /docs/x → docs.trackdub.com/x.
