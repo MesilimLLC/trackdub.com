@@ -9,7 +9,7 @@ import { PRICING_PLANS } from "@/lib/pricing";
 import { PlanCard } from "@/components/plan-card";
 import { SectionHeading } from "@/components/section-heading";
 import { Github } from "lucide-react";
-import trackdubLogo from "@/assets/trackdub-logo.webp.asset.json";
+import trackdubLogo from "@/assets/trackdub-mark.webp.asset.json";
 const trackdubIcon = trackdubLogo.url;
 import nvidiaInceptionBadge from "@/assets/nvidia-inception-program-badge.png.asset.json";
 import { Container, SectionNumber } from "@/components/home/shared";
