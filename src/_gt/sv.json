@@ -1,9 +1,11 @@
 {
   "02a0af296b97b348": "DirectML · RTX 4070",
+  "03209b6468868fb3": "När du kör samma projekt igen hoppas redan slutförda steg över. Bara det som har ändrats körs om.",
   "03478bc79a30868f": "Ogiltig anropskropp",
   "035791190575fb1a": "Trackdub · En arbetsstation för videodubbning på din dator",
   "036ef9a9f29ee090": "Trackdub · leveransmanifest",
   "0388bc8d98cdeb5e": "Kan jag använda Trackdub kommersiellt?",
+  "03d39c2a87cfc100": "Om en exekveringsmotor saknas för ett steg kan resten av arbetsflödet ändå köras. Varje steg väljer den snabbaste exekveringsmotorn som din maskinvara stöder och växlar vid behov till en egen reservlösning.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "REST-API",
   "04cfd026df901620": "Röst genererad",
@@ -19,6 +21,7 @@
   "06815ef224aabd5b": "Acceleration",
   "07c6be9ddc56c453": "Ingen accelerator krävs; varje steg har CPU som reservlösning. En mekanisk hårddisk fungerar också, men du får vänta längre.",
   "086a65b9b3596a35": "Talaranpassad röstgenerering",
+  "08ba55da520606c4": "Reservlösningen väljs per steg, inte per projekt.",
   "09dddf11b89ce71e": "Röstreferenser",
   "0b5795833e7da810": "Open-core-motor",
   "0b91bed6338818a6": "Lokalt som standard",
@@ -58,8 +61,10 @@
   "1a55f3b76f962dfd": "42 identifierade",
   "1b077b1769298ec1": "Plattformsoberoende",
   "1b6c43e9112698e7": "Långsamt är okej. Stopp är det inte.",
+  "1ba64da4bdaf4981": "Exekveringsmotorer",
   "1c6148aaad5fbca6": "Windows ARM64 · Snapdragon",
   "1c907336af688713": "Byt namn · Slå ihop",
+  "1dcf64e89aec754e": "Mixa",
   "1e32d319fb9a53a3": [
     "Utvärderar du Trackdub för ett program, en fond eller ett partnerskap? ",
     {
@@ -85,14 +90,17 @@
   ],
   "20523f06033d5d6a": "Animationer: på",
   "208d2425c8163acb": "Manuellt redigerbart målmanus kopplat till tidskod.",
+  "21759e09a0690737": "Väljs automatiskt på GPU:er som stöds.",
   "21d0ef064eefa159": "Status",
   "22a7e24957e1c710": "tidslinjejustering",
   "2300f014980eba11": "Anonyma kraschrapporter och användningsräknare.",
   "239b1d7ba8a69c10": "TensorRT RTX",
   "255624ca3232b204": "Ja",
   "2570c2c3175e864e": "MT per rad",
+  "25dd91edfcaeec74": "Generera tal",
   "26b4fdd970ea51df": "Ja. När modellerna du har valt har laddats ner kan alla medföljande steg köras utan internetanslutning. Molnbaserade tjänster för översättning eller röstgenerering är valfria och konfigureras ett steg i taget.",
   "270517c5563ceb16": "16 GB+",
+  "271fddf3b3ba1735": "Fullständig referensdokumentation för API och SDK kommer med v1.",
   "27797b35185e4dd2": "Vad händer om ASR tolkar ett ord fel?",
   "28aadb8b0fa9ff77": "Produkt",
   "28d81a3b9602d6d5": {
@@ -148,6 +156,25 @@
   "2bc314b37d0e9f74": "Vilka operativsystem stöds?",
   "2c9f15303f6643dd": "Leverantör",
   "2cc095d72694d23f": "prosodi per rad",
+  "2cda629101be8963": [
+    "Vill du förstå hur arbetsflödets delar hänger ihop? Läs ",
+    {
+      "c": "guiden till AI-dubbning",
+      "i": 1,
+      "t": "Link"
+    },
+    ". Bygger du något som använder arbetsflödet redan nu? Skriv till ",
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_value_3",
+        "v": "v"
+      },
+      "i": 2,
+      "t": "a"
+    },
+    " så håller vi dig uppdaterad i takt med lanseringen."
+  ],
   "2d19d0cfa26ba12a": "Exportera",
   "2d2966dae08925dd": "Alltid tillgänglig som reservlösning för varje steg. Det finns alltid ett alternativ som fungerar.",
   "2da1d208a1f62245": "Varje medföljande modell, dess licenskategori och dess kontrollsumma anges i en enda JSON-fil.",
@@ -164,6 +191,7 @@
   "315aed33dad15199": "Förbehåll",
   "3188bc3b3c4508bc": "Integritetspolicy",
   "31a622009903ebec": "Måltext och valfri röstreferens för molnbaserad TTS.",
+  "32244e13cdff86b1": "Utför talardiarisering",
   "3230203820653db1": "Ändringslogg",
   "32336a76d213bb70": "Alla animationer är aktiverade. Klicka för att reducera dem.",
   "327e3727a26f393a": "16 GB · 8 GB fungerar när tunga steg körs i molnet",
@@ -172,11 +200,26 @@
   "34ae4cfd8c3d3b36": "medföljande · kommersiellt bruk",
   "3538ab50d4a1c657": "Dubbade repliker anpassas till originalets rytm. Musik och SFX från originalet bevaras och sänks under dialogen. Exportera en muxad video, stems eller undertexter – samma projektmanifest ger samma resultat.",
   "353b08f4363dbb2c": "Väntar",
+  "35fc6bd61fde07c5": "Arbetsflödets steg",
   "3693ebb773796fad": "ljudstyrka",
   "369e037840d439ca": "Röstgenerering i molnet",
+  "36e0b5f5294d9764": "Ingen separat motor för körning utan grafiskt gränssnitt, inga funktionsskillnader: samma steg, samma modeller, med skriptstöd för batchlokalisering eller CI. Ingår på alla nivåer, även Free.",
+  "36e7e352418327bd": [
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    " listar alla modeller som ingår i Trackdub: uppgift, licens, om kommersiell användning är tillåten och en kontrollsumma. Ingen nivå innehåller modellkontrollpunkter som enbart får användas för forskning eller icke-kommersiella ändamål."
+  ],
   "36e7f8b0252703b4": "Bredast GPU-stöd i Windows",
   "3725d2153aaf8692": "Guider",
   "379408adb9909921": "Sidans rullningsposition",
+  "3814002524e51184": "Neural Engine + GPU, väljs automatiskt på M-serien.",
   "3925202bea6c45c6": "AMD-acceleration via katalogen",
   "393e8f824873c6dc": "Verifieringen misslyckades",
   "396724319b61da4d": "tidsstämplar på ordnivå",
@@ -191,11 +234,13 @@
   "3bbcc1b826fef537": "Snabb",
   "3bc8dd7d2340512c": "GPU i RTX 4080 / 5080-klass, med TensorRT RTX",
   "3c7878007372b763": "Huvudnavigering",
+  "3c888047e68f562f": "Gruppera talare och koppla en röstreferens till var och en.",
   "3d1cb4b814c349c9": "Det ser inte ut som en e-postadress",
   "3dce758e399d7515": "Stämpla igen",
   "40c853fbe0c42b74": "Köralternativ för Qualcomms NPU:er/GPU:er på kompatibla enheter",
   "4108e654e13ef1b3": "Ej publicerat",
   "41241bc65cc3d32e": "Windows 11 · AMD",
+  "428bdce2dc352e82": "Zero-shot TTS för varje talare. Varje replik kan genereras på nytt oberoende av de andra.",
   "437267056f31a29d": "Talare 3",
   "43891478559ffda6": [
     {
@@ -231,6 +276,7 @@
   "45359caf253a59ff": "Körs på den hårdvara du redan har.",
   "45a57bd6318573e9": "Ligger kvar på disken. Används aldrig för att träna en gemensam modell.",
   "46b3ecaee4e561b9": "Windows, macOS eller Linux · x64 eller ARM64",
+  "472f3c7b3f5aacbc": "Det här är en första version av dokumentationen som beskriver hur du använder CLI, arbetsflödets steg, exekveringsmotorer och modellmanifestet. Fullständig referensdokumentation kommer med v1.",
   "48920a14ef7ae776": "Det gick inte att anmäla dig till listan. Försök igen om en stund.",
   "48b66c2610828825": "Vid start · kan inaktiveras",
   "4969e01042a603e2": "Animationer: av",
@@ -293,6 +339,7 @@
   "52034386af0a797b": "Röst",
   "547abd8510b16bb8": "Originalvideo och originalljud, proxyfiler och extraherade stem-filer.",
   "54879ca6890a9be8": "Modellmanifest",
+  "54f51c0121b7c017": "Alla medföljande modeller redovisas uttryckligen.",
   "555d5c129ec890df": [
     {
       "c": "Replik 42 · Anna",
@@ -305,6 +352,7 @@
       "t": "span"
     }
   ],
+  "5638b0d2c53d3fa4": "CLI kör samma arbetsflöde som skrivbordsappen.",
   "5692b3d251f7d53a": "Steg",
   "57e1641e95b5e917": "Omgenerera en rad, en talares rader eller ett steg. Du behöver aldrig köra om hela projektet för en liten ändring.",
   "57ec1d3c4e44ffcb": "scener",
@@ -339,6 +387,7 @@
     "i": 1,
     "t": "tr"
   },
+  "5add7c2499942e11": "Läs in",
   "5b9f5dcbe979994e": [
     "Fig. ",
     {
@@ -364,6 +413,7 @@
   "5fb46803afbc9054": "Visa/dölj menyn",
   "609ff1db0952fb56": "detektering av klipp och tystnad",
   "615f4451219cc1b4": "TTS-ljud per replik, mixens stem-filer och exporterade leveransfiler.",
+  "622268660e2e64dc": "Analysera behållaren, extrahera ljud, identifiera scener och tal.",
   "624b4ceabacc62fe": "Jobb som kan återupptas",
   "625579c61498276e": "Anna (EN)",
   "62570d4bfe4ab517": "Manuellt",
@@ -385,6 +435,7 @@
   ],
   "642459faa47a5674": "RAM",
   "6487c80ab6bb1372": "Röstkloning per talare",
+  "64e3491a7ce31a52": "Översättning",
   "65964946aced5181": "CPU",
   "65dc536dc401c7bb": "Utvecklare",
   "664bbd27d3635e35": "Laddas aldrig upp. Du väljer mapp och kan tömma den när som helst.",
@@ -399,9 +450,19 @@
   },
   "67262047483e8e87": "talarklustring",
   "67b29e3aace8a557": "Trackdub redovisar varje medföljande modell i ett manifest: källa, kontrollsumma, licenskategori. Här använder vi samma princip för själva produkten: allt som ingår, punkt för punkt.",
+  "67d2c21185a11583": [
+    "En fullständig interaktiv genomgång finns på ",
+    {
+      "c": "startsidan",
+      "i": 1,
+      "t": "a"
+    },
+    "."
+  ],
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · Intel-CPU, -GPU eller -NPU som stöds",
   "6825c3e780614781": "Sidan du letar efter finns inte eller har flyttats.",
   "68c537cb4a6497af": "Installeras via Windows ML:s leverantörskatalog och används endast för kompatibla steg.",
+  "69d573c65565933e": "Översätt",
   "69fc026b1720d5c2": "Det gick inte att spara e-postadressen",
   "6a48fd0a37e725a1": "Juridisk information",
   "6a99520c3c666d84": "Redigerbar transkription",
@@ -537,6 +598,7 @@
   "77d5b06bb2fc5c6d": "Priser",
   "785c1e9e69cf0d68": "Inget konto krävs",
   "78a7e3f8b9b9b14c": "CLI + SDK",
+  "791d5e78758a36bc": "Snabbstart för CLI",
   "7982b3041b9ae1d0": "Längd",
   "7a22786e4bde489b": "Lagras som lokala filer. Ingen molnsynkronisering om du inte konfigurerar det.",
   "7b95a2eafcb34537": [
@@ -642,6 +704,7 @@
   "81d7078b069c5f54": "medieanalys med ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Samma projektformat. Samma resultat.",
   "829051bc7b0a2e20": "Nej. CPU-körning är grunden som fungerar på alla plattformar. Med kompatibel maskinvara kan varje steg använda TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO eller QNN. En reservlösning används automatiskt när en kombination av leverantör och modell inte är tillgänglig.",
+  "82d7aa18448072d0": "Alltid tillgänglig. Ingen GPU krävs för att slutföra ett projekt.",
   "82f70a50364b9d1d": "Tidslinje",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Arbetsflöde",
@@ -655,9 +718,11 @@
   "87f08d8053749cc9": "Verifieringen har gått ut. Gör den igen.",
   "8855be12fc2f4d69": "Anmäl dig till lanseringslistan",
   "887be83f180b104e": "CLI",
+  "899b4d23fd0d81f4": "Synkronisera med originalet, sänk ljudnivån under bevarad musik/SFX och multiplexa exporten.",
   "8abe68bc0e59790c": "−14.1 LUFS",
   "8b2da7524e9c8d04": "Ja, manuell koppling talare→röst",
   "8c16445932c3c091": "containerformat",
+  "8cbf88ad463a8be1": "Sex steg. Varje steg ger en konkret artefakt som går att granska.",
   "8d8d909099f728ec": "64 GB",
   "8f34db7ec1fb1ab8": "SSD · 50 GB ledigt för modell- och motorcache",
   "911c28b61c54fc49": "Titta under huven i valfritt steg.",
@@ -782,6 +847,7 @@
     }
   ],
   "a549e57a361efcfd": "Mixa",
+  "a5f5ae053243a1e9": "Används på NVIDIA-kort utan RTX.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Snabbast på maskinvara som stöds",
   "a76e3ae104cb075e": "Till startsidan",
@@ -791,6 +857,7 @@
   "aa458fa097023a4e": "Redigerbara manusdokument, ordlistor och talarkopplingar.",
   "aa6aa0776d2eb78f": "Sparas i projektets utdatamapp. Du äger dem och har full kontroll över dem.",
   "aa78882e870cf9b2": "Stannar på den här sidan av gränsen",
+  "aaa1b93abd354e88": "Så fungerar arbetsflödet i praktiken.",
   "ab1bcbb3e6db2d7e": "Det här tar längre tid än vanligt. Webbplatsen kanske håller på att startas om. Prova att ladda om sidan – den bör vara klar om en liten stund.",
   "ab8d96b4c819d710": "Behöver jag en GPU?",
   "abbc11b9a760ec1f": "NVMe-SSD · 100 GB ledigt",
@@ -801,6 +868,7 @@
   "ae2c7d62cc279450": "E-postadressen är för lång",
   "af847848672f3f8a": "Endast appversion och information om operativsystemet. Inga mediefiler, inga projektdata.",
   "af8e9a47e1094565": "Ja. Du kan låta en leverantör som du konfigurerar sköta översättning eller röstgenerering, medan import, transkribering, tidsanpassning, mixning och resten av projektet körs lokalt.",
+  "b0ffc56fd93b09cd": "Transkribera",
   "b1302633b3229940": "Ljudkälleseparering",
   "b16f1d5008775285": "bilder/s",
   "b2d8a3c0391b2819": "ASR på källspråket med tidsstämplar på ordnivå. Transkriptionen är ett redigerbart dokument, inte ett dolt mellanresultat. Rätta ett ord här så följer ändringen med till alla efterföljande steg.",
@@ -822,6 +890,7 @@
   "bb263cc8fed21a95": "32 GB",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (version 19044) eller Windows 11",
   "bcc9a4b1c42d2680": "Start",
+  "bda5af471ef547e0": "Mer",
   "bdc029076778ded6": "Snabbaste nivån som stöds",
   "bdc544fff8b0161e": "Operativsystem",
   "be1da3273ffdb5bd": "Försök igen",
@@ -843,8 +912,11 @@
   "c31717190ed45ec7": "Bra flyt i 1080p-projekt.",
   "c3ad43fb8c725db5": "Nivå 01 · Endast CPU eller molnbearbetning",
   "c3bfb24e8ef886ac": "Dialog EN",
+  "c4c835c44717f499": "Bredast GPU-stöd på Windows, inklusive Intel Arc och AMD Radeon.",
   "c59720248f69d5aa": "Rekommenderat",
+  "c7bd905677a25394": "Per-line MT med ett redigerbart målmanus och en ordlista som underlag.",
   "c80123f6301ac7c6": "Redigerbara lokala filer samt ordlista och talarkopplingar.",
+  "c8ad3bd97fdf9cd7": "ASR på källspråket med tidsstämplar på ordnivå.",
   "c98f874c1ffe70ad": "Medieanalys",
   "c9a29a4982e8f839": "Ja. CLI ingår på alla nivåer, även Free. Samma arbetsflöde som appen kör kan styras med skript för batchlokalisering, CI eller en REST-worker i egen drift via SDK.",
   "ca080a1d56d4716a": "Korta ljudklipp med talarnas röster som används för röstkloning.",
@@ -853,6 +925,7 @@
   "cec3c8e41a4ec977": "På andra sidan gränsen · endast efter aktivt val",
   "cf10d7f3d4f07e94": "Analysera medier. Identifiera scener, tystnad och tal.",
   "cf81ff9be4f2287b": "0.98×",
+  "d151b6485d210a8e": "Talardiarisering",
   "d1e7c13a89a53ac8": [
     "Godkänd för kommersiellt bruk",
     {
@@ -923,6 +996,7 @@
   "df9230f45bba94a0": "Paus efter",
   "e0315c1971520881": "Telemetri",
   "e05ad7807e2a4f20": "Arbetsstation för AI-videodubbning på Windows, macOS och Linux, med lokalt i första hand som grundprincip.",
+  "e06b187d44ae3fbf": "Tidsjustering mot transkript",
   "e251680f0235d1cd": "Översättningen görs per rad, inte per fil. Idiom, namn och facktermer läggs i en projektordlista; målmanuset bevarar källans tidsättning så att senare steg kan anpassas efter den.",
   "e397bbee93c06e36": "Transkriptionen och översättningen är riktiga dokument med en ordlista, inte mellanresultat utan insyn.",
   "e3c60a8ba9fc76f6": "NPU/GPU-acceleration från Qualcomm",

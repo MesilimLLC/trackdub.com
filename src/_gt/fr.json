@@ -1,9 +1,11 @@
 {
   "02a0af296b97b348": "DirectML · RTX 4070",
+  "03209b6468868fb3": "Lorsque vous relancez le même projet, les étapes déjà terminées sont ignorées ; seules celles concernées par des modifications sont réexécutées.",
   "03478bc79a30868f": "Corps de requête non valide",
   "035791190575fb1a": "Trackdub · Une station de travail pour le doublage vidéo sur ordinateur",
   "036ef9a9f29ee090": "Trackdub · manifeste de distribution",
   "0388bc8d98cdeb5e": "Puis-je l’utiliser à des fins commerciales ?",
+  "03d39c2a87cfc100": "L’absence d’un fournisseur d’exécution pour une étape ne bloque pas le reste du pipeline : chaque étape choisit le fournisseur d’exécution le plus rapide compatible avec votre matériel et utilise sa propre solution de repli si nécessaire.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "API REST",
   "04cfd026df901620": "Voix générée",
@@ -19,6 +21,7 @@
   "06815ef224aabd5b": "Accélération",
   "07c6be9ddc56c453": "Aucun accélérateur requis ; chaque étape dispose d’une solution de repli sur processeur. Un disque dur convient aussi ; il vous fera simplement patienter.",
   "086a65b9b3596a35": "Génération vocale adaptée à chaque locuteur",
+  "08ba55da520606c4": "La solution de repli s’applique à chaque étape, pas à l’ensemble du projet.",
   "09dddf11b89ce71e": "Références vocales",
   "0b5795833e7da810": "Moteur open-core",
   "0b91bed6338818a6": "En local par défaut",
@@ -58,8 +61,10 @@
   "1a55f3b76f962dfd": "42 détectées",
   "1b077b1769298ec1": "Multiplateforme",
   "1b6c43e9112698e7": "Lent, d’accord. Bloqué, non.",
+  "1ba64da4bdaf4981": "Fournisseurs d’exécution",
   "1c6148aaad5fbca6": "Windows ARM64 · Snapdragon",
   "1c907336af688713": "Renommer · Fusionner",
+  "1dcf64e89aec754e": "Mixer",
   "1e32d319fb9a53a3": [
     "Vous évaluez Trackdub dans le cadre d’un programme, d’un fonds ou d’un partenariat ? ",
     {
@@ -85,14 +90,17 @@
   ],
   "20523f06033d5d6a": "Animations : activées",
   "208d2425c8163acb": "Script cible modifiable manuellement, lié au timecode.",
+  "21759e09a0690737": "Sélection automatique sur les GPU compatibles.",
   "21d0ef064eefa159": "État",
   "22a7e24957e1c710": "alignement sur la timeline",
   "2300f014980eba11": "Rapports de plantage anonymes et compteurs d’utilisation.",
   "239b1d7ba8a69c10": "TensorRT RTX",
   "255624ca3232b204": "Oui",
   "2570c2c3175e864e": "TA par ligne",
+  "25dd91edfcaeec74": "Générer les voix",
   "26b4fdd970ea51df": "Oui. Une fois les modèles sélectionnés téléchargés, toutes les étapes incluses peuvent s’exécuter sans connexion Internet. Le recours à des services hébergés de traduction ou de génération vocale est facultatif et se configure étape par étape.",
   "270517c5563ceb16": "16 Go+",
+  "271fddf3b3ba1735": "La documentation de référence complète de l’API et du SDK sera disponible avec la v1.",
   "27797b35185e4dd2": "Que faire si la RAP se trompe sur un mot ?",
   "28aadb8b0fa9ff77": "Produit",
   "28d81a3b9602d6d5": {
@@ -148,6 +156,25 @@
   "2bc314b37d0e9f74": "Quels systèmes d’exploitation sont pris en charge ?",
   "2c9f15303f6643dd": "Fournisseur",
   "2cc095d72694d23f": "prosodie par ligne",
+  "2cda629101be8963": [
+    "Vous découvrez le fonctionnement du pipeline ? Consultez le ",
+    {
+      "c": "guide du doublage par IA",
+      "i": 1,
+      "t": "Link"
+    },
+    ". Vous développez déjà une solution qui s’appuie sur le pipeline ? Écrivez-nous à ",
+    {
+      "c": {
+        "i": 3,
+        "k": "_gt_value_3",
+        "v": "v"
+      },
+      "i": 2,
+      "t": "a"
+    },
+    " et nous vous tiendrons au courant des prochaines disponibilités."
+  ],
   "2d19d0cfa26ba12a": "Export",
   "2d2966dae08925dd": "Toujours disponible comme solution de repli pour chaque étape. Il y a toujours une option qui fonctionne.",
   "2da1d208a1f62245": "Tous les modèles inclus sont répertoriés dans un seul fichier JSON, avec leur catégorie de licence et leur somme de contrôle.",
@@ -164,6 +191,7 @@
   "315aed33dad15199": "Point de vigilance",
   "3188bc3b3c4508bc": "Politique de confidentialité",
   "31a622009903ebec": "Texte cible et référence vocale facultative du locuteur pour la TTS hébergée.",
+  "32244e13cdff86b1": "Diariser",
   "3230203820653db1": "Historique des modifications",
   "32336a76d213bb70": "Toutes les animations sont activées. Cliquez pour les réduire.",
   "327e3727a26f393a": "16 Go · 8 Go peuvent suffire si les étapes gourmandes en ressources sont déportées vers le cloud",
@@ -172,11 +200,26 @@
   "34ae4cfd8c3d3b36": "inclus · usage commercial",
   "3538ab50d4a1c657": "Les répliques doublées se calent sur le rythme d’origine. La musique et les effets sonores de la source sont conservés et leur volume est réduit pendant les dialogues. Exportez une vidéo multiplexée, des stems ou des sous-titres : un même manifeste du projet donne un résultat déterministe.",
   "353b08f4363dbb2c": "En attente",
+  "35fc6bd61fde07c5": "Étapes du pipeline",
   "3693ebb773796fad": "sonie",
   "369e037840d439ca": "Génération vocale dans le cloud",
+  "36e0b5f5294d9764": "Pas de moteur distinct sans interface graphique, ni de fonctionnalités en moins : mêmes étapes, mêmes modèles, le tout pilotable par scripts pour la localisation par lots ou l’intégration continue. Incluse dans toutes les offres, y compris Free.",
+  "36e7e352418327bd": [
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    " répertorie tous les modèles fournis avec Trackdub : tâche, licence, autorisation ou non d’un usage commercial et somme de contrôle. Aucune offre n’inclut de point de contrôle réservé à la recherche ou aux usages non commerciaux."
+  ],
   "36e7f8b0252703b4": "La prise en charge la plus étendue des GPU sous Windows",
   "3725d2153aaf8692": "Guides",
   "379408adb9909921": "Position de défilement de la page",
+  "3814002524e51184": "Neural Engine + GPU, sélection automatique sur les puces de série M.",
   "3925202bea6c45c6": "Accélération AMD via le catalogue",
   "393e8f824873c6dc": "Échec de la vérification",
   "396724319b61da4d": "horodatage mot à mot",
@@ -191,11 +234,13 @@
   "3bbcc1b826fef537": "Rapide",
   "3bc8dd7d2340512c": "Carte de catégorie RTX 4080 / 5080, accélération TensorRT RTX",
   "3c7878007372b763": "Principale",
+  "3c888047e68f562f": "Regrouper les locuteurs et attribuer une référence vocale à chacun.",
   "3d1cb4b814c349c9": "Cette adresse e-mail ne semble pas valide",
   "3dce758e399d7515": "Tamponner à nouveau",
   "40c853fbe0c42b74": "Option d’accélération sur NPU/GPU Qualcomm pour les appareils compatibles",
   "4108e654e13ef1b3": "Non publié",
   "41241bc65cc3d32e": "Windows 11 · AMD",
+  "428bdce2dc352e82": "Synthèse vocale zero-shot par locuteur. Chaque réplique peut être régénérée indépendamment.",
   "437267056f31a29d": "Locuteur 3",
   "43891478559ffda6": [
     {
@@ -231,6 +276,7 @@
   "45359caf253a59ff": "Fonctionne sur le matériel que vous possédez déjà.",
   "45a57bd6318573e9": "Restent sur le disque. Jamais utilisés pour entraîner un modèle partagé.",
   "46b3ecaee4e561b9": "Windows, macOS ou Linux · x64 ou ARM64",
+  "472f3c7b3f5aacbc": "Voici une première version de la documentation : utilisation de la CLI, étapes du pipeline, fournisseurs d’exécution et manifeste des modèles. Une documentation de référence complète sera disponible avec la v1.",
   "48920a14ef7ae776": "Impossible de vous inscrire à la liste. Réessayez dans un instant.",
   "48b66c2610828825": "Au démarrage · peut être désactivée",
   "4969e01042a603e2": "Animations : désactivées",
@@ -293,6 +339,7 @@
   "52034386af0a797b": "Voix",
   "547abd8510b16bb8": "Vidéo/audio d’origine, médias proxy et stems extraits.",
   "54879ca6890a9be8": "Manifeste des modèles",
+  "54f51c0121b7c017": "Chaque modèle inclus est explicitement indiqué. Rien à deviner.",
   "555d5c129ec890df": [
     {
       "c": "Réplique 42 · Anna",
@@ -305,6 +352,7 @@
       "t": "span"
     }
   ],
+  "5638b0d2c53d3fa4": "La CLI exécute le même pipeline que l’application de bureau.",
   "5692b3d251f7d53a": "Étape",
   "57e1641e95b5e917": "Régénérez une ligne vocale, les lignes d’un locuteur ou une étape. Inutile de relancer tout le projet pour une petite correction.",
   "57ec1d3c4e44ffcb": "scènes",
@@ -339,6 +387,7 @@
     "i": 1,
     "t": "tr"
   },
+  "5add7c2499942e11": "Importer",
   "5b9f5dcbe979994e": [
     "Fig. ",
     {
@@ -364,6 +413,7 @@
   "5fb46803afbc9054": "Ouvrir ou fermer le menu",
   "609ff1db0952fb56": "détection des plans / silences",
   "615f4451219cc1b4": "Audio TTS généré par réplique, stems du mixage et livrables exportés.",
+  "622268660e2e64dc": "Analyser le conteneur, extraire l’audio, détecter les scènes et la parole.",
   "624b4ceabacc62fe": "Tâches avec reprise",
   "625579c61498276e": "Anna (EN)",
   "62570d4bfe4ab517": "Manuel",
@@ -385,6 +435,7 @@
   ],
   "642459faa47a5674": "Mémoire vive",
   "6487c80ab6bb1372": "Clonage vocal par locuteur",
+  "64e3491a7ce31a52": "Traduction",
   "65964946aced5181": "Processeur",
   "65dc536dc401c7bb": "Développeurs",
   "664bbd27d3635e35": "Jamais envoyés en ligne. Vous choisissez le dossier et pouvez le vider à tout moment.",
@@ -399,9 +450,19 @@
   },
   "67262047483e8e87": "regroupement par locuteur",
   "67b29e3aace8a557": "Trackdub répertorie chaque modèle inclus dans un manifeste : source, somme de contrôle, catégorie de licence. Le même principe s’applique ici au produit lui-même : tout ce qu’il contient, en détail.",
+  "67d2c21185a11583": [
+    "Démonstration interactive complète sur la ",
+    {
+      "c": "page d’accueil",
+      "i": 1,
+      "t": "a"
+    },
+    "."
+  ],
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · processeur, GPU ou NPU Intel pris en charge",
   "6825c3e780614781": "La page que vous recherchez n’existe pas ou a été déplacée.",
   "68c537cb4a6497af": "Installation via le catalogue de fournisseurs d’exécution Windows ML ; utilisation limitée aux étapes compatibles.",
+  "69d573c65565933e": "Traduire",
   "69fc026b1720d5c2": "Impossible d’enregistrer l’adresse e-mail",
   "6a48fd0a37e725a1": "Mentions légales",
   "6a99520c3c666d84": "Transcription modifiable",
@@ -537,6 +598,7 @@
   "77d5b06bb2fc5c6d": "Tarifs",
   "785c1e9e69cf0d68": "Aucun compte requis",
   "78a7e3f8b9b9b14c": "CLI + SDK",
+  "791d5e78758a36bc": "Démarrage rapide avec la CLI",
   "7982b3041b9ae1d0": "Durée",
   "7a22786e4bde489b": "Stockés sous forme de fichiers locaux. Aucune synchronisation avec le cloud, sauf si vous la configurez.",
   "7b95a2eafcb34537": [
@@ -642,6 +704,7 @@
   "81d7078b069c5f54": "analyse des médias avec ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Même format de projet. Même résultat.",
   "829051bc7b0a2e20": "Non. L’exécution sur processeur est la base commune à toutes les plateformes. Avec du matériel compatible, chaque étape peut utiliser TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, ou QNN, avec recours automatique à une solution de repli lorsqu’un fournisseur ou une combinaison avec un modèle n’est pas disponible.",
+  "82d7aa18448072d0": "Toujours disponible. Aucun GPU requis pour mener un projet à terme.",
   "82f70a50364b9d1d": "Chronologie",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Pipeline",
@@ -655,9 +718,11 @@
   "87f08d8053749cc9": "La vérification a expiré. Veuillez la recommencer.",
   "8855be12fc2f4d69": "S’inscrire pour le lancement",
   "887be83f180b104e": "CLI",
+  "899b4d23fd0d81f4": "Caler sur le minutage d’origine, atténuer le volume sous la musique et les effets sonores conservés, multiplexer le fichier d’export.",
   "8abe68bc0e59790c": "−14.1 LUFS",
   "8b2da7524e9c8d04": "Oui, association manuelle locuteur→voix",
   "8c16445932c3c091": "conteneur",
+  "8cbf88ad463a8be1": "Six étapes. Chacune produit un résultat concret et vérifiable.",
   "8d8d909099f728ec": "64 Go",
   "8f34db7ec1fb1ab8": "SSD · 50 Go libres pour le modèle + le cache du moteur",
   "911c28b61c54fc49": "Découvrez les rouages de chaque étape.",
@@ -794,6 +859,7 @@
     }
   ],
   "a549e57a361efcfd": "Mixage",
+  "a5f5ae053243a1e9": "Utilisé sur les cartes NVIDIA non RTX.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
   "a6ff5ae62f4e0491": "Performances maximales sur le matériel pris en charge",
   "a76e3ae104cb075e": "Retour à l’accueil",
@@ -803,6 +869,7 @@
   "aa458fa097023a4e": "Scripts modifiables, glossaires et tables de correspondance des locuteurs.",
   "aa6aa0776d2eb78f": "Enregistrés dans le dossier de sortie de votre projet. Ils vous appartiennent et restent sous votre contrôle.",
   "aa78882e870cf9b2": "Ce qui reste de ce côté de la réplique",
+  "aaa1b93abd354e88": "Comment fonctionne concrètement le pipeline.",
   "ab1bcbb3e6db2d7e": "Le chargement prend plus de temps que d’habitude. Le site est peut-être en cours de redémarrage. Essayez de recharger la page : il devrait être disponible dans un instant.",
   "ab8d96b4c819d710": "Ai-je besoin d’un GPU ?",
   "abbc11b9a760ec1f": "SSD NVMe · 100 Go disponibles",
@@ -813,6 +880,7 @@
   "ae2c7d62cc279450": "L’adresse e-mail est trop longue",
   "af847848672f3f8a": "Version de l’application et informations sur le système d’exploitation uniquement. Aucun média, aucune donnée de projet.",
   "af8e9a47e1094565": "Oui. Vous pouvez confier la traduction ou la génération vocale à un fournisseur que vous configurez, tout en conservant l’importation, la transcription, le calage temporel, le mixage et le reste du projet en local.",
+  "b0ffc56fd93b09cd": "Transcrire",
   "b1302633b3229940": "Séparation des sources",
   "b16f1d5008775285": "i/s",
   "b2d8a3c0391b2819": "RAP dans la langue source avec horodatage mot à mot. La transcription est un véritable document modifiable, pas un résultat intermédiaire opaque. Corrigez un mot ici : toutes les étapes suivantes en tiennent compte.",
@@ -834,6 +902,7 @@
   "bb263cc8fed21a95": "32 Go",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (build 19044) ou Windows 11",
   "bcc9a4b1c42d2680": "Début",
+  "bda5af471ef547e0": "Plus",
   "bdc029076778ded6": "L’option prise en charge la plus rapide",
   "bdc544fff8b0161e": "Système d’exploitation",
   "be1da3273ffdb5bd": "Réessayer",
@@ -855,8 +924,11 @@
   "c31717190ed45ec7": "Pour travailler confortablement sur des projets en 1080p.",
   "c3ad43fb8c725db5": "Configuration 01 · Processeur seul ou traitement déporté vers le cloud",
   "c3bfb24e8ef886ac": "Dialogue EN",
+  "c4c835c44717f499": "La compatibilité GPU la plus étendue sous Windows, notamment avec Intel Arc et AMD Radeon.",
   "c59720248f69d5aa": "Recommandée",
+  "c7bd905677a25394": "TA par ligne avec un script cible modifiable et un glossaire.",
   "c80123f6301ac7c6": "Fichiers locaux modifiables, avec glossaire et tables de correspondance des locuteurs.",
+  "c8ad3bd97fdf9cd7": "RAP en langue source avec horodatage de chaque mot.",
   "c98f874c1ffe70ad": "Analyse du média",
   "c9a29a4982e8f839": "Oui. La CLI est incluse dans toutes les offres, y compris Free. Le pipeline utilisé par l’application est pilotable par script pour la localisation par lots, l’intégration continue ou un service de traitement REST sur site via le SDK.",
   "ca080a1d56d4716a": "Courts extraits audio des locuteurs utilisés pour le clonage vocal.",
@@ -865,6 +937,7 @@
   "cec3c8e41a4ec977": "De l’autre côté de la réplique · uniquement avec votre accord",
   "cf10d7f3d4f07e94": "Analyse des médias. Détection des scènes, des silences et de la parole.",
   "cf81ff9be4f2287b": "0.98×",
+  "d151b6485d210a8e": "Diarisation",
   "d1e7c13a89a53ac8": [
     "Compatible avec un usage commercial",
     {
@@ -935,6 +1008,7 @@
   "df9230f45bba94a0": "Pause après",
   "e0315c1971520881": "Télémétrie",
   "e05ad7807e2a4f20": "Station de travail pour le doublage vidéo par IA sous Windows, macOS et Linux, avec priorité au traitement local.",
+  "e06b187d44ae3fbf": "Alignement forcé",
   "e251680f0235d1cd": "La traduction se fait par ligne, et non par fichier. Expressions idiomatiques, noms et jargon sont consignés dans un glossaire de projet ; le script cible conserve le calage temporel de la source pour que les étapes suivantes puissent s’y aligner.",
   "e397bbee93c06e36": "La transcription et la traduction sont de vrais documents avec un glossaire, pas des fichiers intermédiaires opaques.",
   "e3c60a8ba9fc76f6": "Accélération via NPU/GPU Qualcomm",
