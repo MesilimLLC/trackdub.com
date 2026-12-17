@@ -1,0 +1,250 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+
+import worker, { isDocsPath, proxyDocsRequest } from "./index.js";
+
+const ORIGIN = "https://mesilimllc-trackdub.docs7.io";
+
+test("matches only /docs and /docs/* paths", () => {
+  assert.equal(isDocsPath("/docs"), true);
+  assert.equal(isDocsPath("/docs/getting-started"), true);
+  assert.equal(isDocsPath("/docs/"), true);
+  assert.equal(isDocsPath("/"), false);
+  assert.equal(isDocsPath("/documentation"), false);
+  assert.equal(isDocsPath("/docsx"), false);
+});
+
+test("proxies /docs to the Docs7 origin with the Docs7 Host header", async () => {
+  let upstreamRequest;
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs"), {
+    fetchImpl: async (request) => {
+      upstreamRequest = request;
+      return new Response("<html>docs</html>", {
+        headers: { "content-type": "text/html; charset=utf-8" },
+      });
+    },
+  });
+
+  assert.equal(upstreamRequest.url, `${ORIGIN}/docs`);
+  assert.equal(upstreamRequest.headers.get("host"), "mesilimllc-trackdub.docs7.io");
+  assert.equal(await response.text(), "<html>docs</html>");
+});
+
+test("does not forward cookies, authorization, or CF-* headers upstream", async () => {
+  let upstreamRequest;
+  await proxyDocsRequest(
+    new Request("https://trackdub.com/docs", {
+      headers: {
+        cookie: "session=secret",
+        authorization: "Bearer token",
+        "cf-connecting-ip": "1.2.3.4",
+        accept: "text/html",
+        "accept-language": "en-US",
+      },
+    }),
+    {
+      fetchImpl: async (request) => {
+        upstreamRequest = request;
+        return new Response("ok", { headers: { "content-type": "text/plain" } });
+      },
+    },
+  );
+
+  assert.equal(upstreamRequest.headers.get("cookie"), null);
+  assert.equal(upstreamRequest.headers.get("authorization"), null);
+  assert.equal(upstreamRequest.headers.get("cf-connecting-ip"), null);
+  assert.equal(upstreamRequest.headers.get("accept"), "text/html");
+  assert.equal(upstreamRequest.headers.get("accept-language"), "en-US");
+});
+
+test("proxies nested paths and query strings", async () => {
+  let upstreamRequest;
+  await proxyDocsRequest(new Request("https://trackdub.com/docs/guides/intro?lang=en"), {
+    fetchImpl: async (request) => {
+      upstreamRequest = request;
+      return new Response("ok", { headers: { "content-type": "text/plain" } });
+    },
+  });
+
+  assert.equal(upstreamRequest.url, `${ORIGIN}/docs/guides/intro?lang=en`);
+});
+
+test("does not cache HTML responses, case-insensitively", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs"), {
+    fetchImpl: async () =>
+      new Response("<html>docs</html>", {
+        headers: { "content-type": "Text/HTML; charset=utf-8", "cache-control": "public, max-age=3600" },
+      }),
+  });
+
+  assert.equal(response.headers.get("cache-control"), "no-store");
+});
+
+test("keeps upstream cache headers for non-HTML assets", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/app.css"), {
+    fetchImpl: async () =>
+      new Response("body{}", {
+        headers: { "content-type": "text/css", "cache-control": "public, max-age=86400" },
+      }),
+  });
+
+  assert.equal(response.headers.get("cache-control"), "public, max-age=86400");
+});
+
+test("strips security-sensitive upstream response headers", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs"), {
+    fetchImpl: async () =>
+      new Response("<html>docs</html>", {
+        headers: {
+          "content-type": "text/html",
+          "set-cookie": "session=evil; Path=/",
+          "clear-site-data": '"cookies"',
+          "strict-transport-security": "max-age=63072000",
+          "content-security-policy": "default-src 'none'",
+          "access-control-allow-origin": "*",
+          etag: '"abc123"',
+        },
+      }),
+  });
+
+  assert.equal(response.headers.get("set-cookie"), null);
+  assert.equal(response.headers.get("clear-site-data"), null);
+  assert.equal(response.headers.get("strict-transport-security"), null);
+  assert.equal(response.headers.get("content-security-policy"), null);
+  assert.equal(response.headers.get("access-control-allow-origin"), null);
+  assert.equal(response.headers.get("etag"), '"abc123"');
+});
+
+test("forwards request methods and bodies", async () => {
+  let upstreamRequest;
+  const response = await proxyDocsRequest(
+    new Request("https://trackdub.com/docs/search", {
+      method: "POST",
+      body: JSON.stringify({ q: "dub" }),
+      headers: { "content-type": "application/json" },
+    }),
+    {
+      fetchImpl: async (request) => {
+        upstreamRequest = request;
+        return new Response("{}", { headers: { "content-type": "application/json" } });
+      },
+    },
+  );
+
+  assert.equal(upstreamRequest.method, "POST");
+  assert.equal(await upstreamRequest.text(), JSON.stringify({ q: "dub" }));
+  assert.equal(await response.text(), "{}");
+});
+
+test("passes through root-relative redirects unchanged", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
+    fetchImpl: async () =>
+      new Response(null, { status: 301, headers: { location: "/docs/new" } }),
+  });
+
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get("location"), "/docs/new");
+});
+
+test("rewrites absolute Docs7 redirects back to trackdub.com", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 302,
+        headers: { location: `${ORIGIN}/docs/new?from=old` },
+      }),
+  });
+
+  assert.equal(response.status, 302);
+  assert.equal(response.headers.get("location"), "https://trackdub.com/docs/new?from=old");
+});
+
+test("rewrites protocol-relative Docs7 redirects back to trackdub.com", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 302,
+        headers: { location: "//mesilimllc-trackdub.docs7.io/docs/new" },
+      }),
+  });
+
+  assert.equal(response.headers.get("location"), "https://trackdub.com/docs/new");
+});
+
+test("leaves external redirects unchanged", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/docs/old"), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 302,
+        headers: { location: "https://example.com/elsewhere" },
+      }),
+  });
+
+  assert.equal(response.headers.get("location"), "https://example.com/elsewhere");
+});
+
+test("serves curated markdown for Accept: text/markdown on /docs", async () => {
+  let called = false;
+  const response = await proxyDocsRequest(
+    new Request("https://trackdub.com/docs", { headers: { accept: "text/markdown" } }),
+    {
+      fetchImpl: async () => {
+        called = true;
+        return new Response("should not be proxied");
+      },
+    },
+  );
+
+  assert.equal(called, false);
+  assert.equal(response.headers.get("content-type"), "text/markdown; charset=utf-8");
+  assert.equal(response.headers.get("vary"), "accept");
+  const body = await response.text();
+  assert.match(body, /# Docs · Trackdub/);
+  assert.equal(response.headers.get("x-markdown-tokens"), String(Math.max(1, Math.ceil(body.length / 4))));
+});
+
+test("serves curated markdown for /docs/ with trailing slash", async () => {
+  let called = false;
+  const response = await proxyDocsRequest(
+    new Request("https://trackdub.com/docs/", { headers: { accept: "text/markdown" } }),
+    {
+      fetchImpl: async () => {
+        called = true;
+        return new Response("should not be proxied");
+      },
+    },
+  );
+
+  assert.equal(called, false);
+  assert.equal(response.headers.get("content-type"), "text/markdown; charset=utf-8");
+  assert.match(await response.text(), /# Docs · Trackdub/);
+});
+
+test("proxies /docs when HTML is preferred over markdown", async () => {
+  let upstreamRequest;
+  await proxyDocsRequest(
+    new Request("https://trackdub.com/docs", {
+      headers: { accept: "text/html, text/markdown;q=0.5" },
+    }),
+    {
+      fetchImpl: async (request) => {
+        upstreamRequest = request;
+        return new Response("<html>docs</html>", { headers: { "content-type": "text/html" } });
+      },
+    },
+  );
+
+  assert.equal(upstreamRequest.url, `${ORIGIN}/docs`);
+});
+
+test("returns 404 for non-docs paths", async () => {
+  const response = await proxyDocsRequest(new Request("https://trackdub.com/pricing"), {
+    fetchImpl: async () => new Response("should not be called"),
+  });
+
+  assert.equal(response.status, 404);
+});
+
+test("default export is a worker with a fetch handler", () => {
+  assert.equal(typeof worker.fetch, "function");
+});
