@@ -1,4 +1,6 @@
 {
+  "025110e6170b5e1d": "Foutmeldingen noemen de stap en de oorzaak, in plaats van alleen ‘mislukt’ te melden.",
+  "027505f342265e49": "Aandachtspunt",
   "02a0af296b97b348": "DirectML · RTX 4070",
   "03209b6468868fb3": "Als je hetzelfde project opnieuw uitvoert, worden voltooide stappen overgeslagen; alleen wat is gewijzigd, wordt opnieuw uitgevoerd.",
   "03478bc79a30868f": "Ongeldige aanvraaginhoud",
@@ -8,6 +10,7 @@
   "03d39c2a87cfc100": "Ontbreekt er bij één stap een provider? Dan blijft de rest van de pipeline gewoon werken. Elke stap kiest de snelste provider die je hardware ondersteunt en schakelt zo nodig zelfstandig over op een terugvaloptie.",
   "03fe0c89cefa1f5a": "−16 LUFS",
   "04a630e476a886ce": "REST API",
+  "04c5c72935b08474": "AI voor nasynchronisatie bestaat uit een reeks modellen die spraak uit het bronmateriaal transcriberen en vertalen, sprekers toewijzen, stemmen in de doeltaal genereren en die weer mengen met de oorspronkelijke muziek en effecten. Het is een pipeline, geen afzonderlijk model.",
   "04cfd026df901620": "Ingesproken",
   "05bb03bf4194da4c": "Elke stap in detail",
   "0630509589f2bdd4": [
@@ -22,9 +25,11 @@
   "07c6be9ddc56c453": "Geen hardwareversneller nodig; elke stap heeft een CPU-terugvaloptie. Een HDD werkt ook, maar dan moet je langer wachten.",
   "086a65b9b3596a35": "Stemgeneratie per spreker",
   "08ba55da520606c4": "Een terugvaloptie per stap, niet per project.",
+  "09d8c79151086e55": "Verlaag het volume van de oorspronkelijke dialogen, behoud muziek en effecten en render een voorvertoning die je echt kunt beoordelen. Een mix die rekening houdt met stems maakt het verschil tussen een demo en een productieklaar resultaat. Exporteer video met samengevoegd beeld en geluid, stems of ondertitels vanuit dezelfde projectstatus.",
   "09dddf11b89ce71e": "Stemreferenties",
   "0b5795833e7da810": "Open-core-engine",
   "0b91bed6338818a6": "Standaard lokaal",
+  "0c0b9d002f59cc89": "Ja — dat is precies het doel van een local-first workflow. Media, transcripties en stemprofielen blijven op je computer. Cloudverwerking schakel je expliciet in per project en per stap; dat gebeurt nooit automatisch.",
   "0c1c3c83a17f1148": "Premium",
   "0c56aa61e7ca3a68": "Controle",
   "0c66f54d3cffeb14": "Linux",
@@ -57,6 +62,8 @@
   "16fe64c5bf428e81": "Trackdub wordt geladen",
   "1756a7226ae6678d": "Andere platforms · voorlopige vereisten totdat die versies beschikbaar zijn",
   "17b186b90b83e27a": "Het werkstation",
+  "18a1170b665be141": "AI voor nasynchronisatie in 2026: een praktische gids voor local-first videonasynchronisatie met AI",
+  "19632a3d867c9f34": "AI-transcriptie (ASR)",
   "19f3a5477f99b4ad": "Trackdub op GitHub",
   "1a55f3b76f962dfd": "42 gedetecteerd",
   "1b077b1769298ec1": "Platformonafhankelijk",
@@ -95,9 +102,11 @@
   "22a7e24957e1c710": "uitlijning op de tijdlijn",
   "2300f014980eba11": "Anonieme crashrapporten en gebruikstellers.",
   "239b1d7ba8a69c10": "TensorRT RTX",
+  "2446be46629bd64d": "Alles wat er gebeurt tussen een bronclip en een voltooide nasynchronisatie — hoe moderne videonasynchronisatie met AI stap voor stap werkt, wat er misgaat en waarom professionele teams hun AI-nasynchronisatiesoftware van de cloud naar lokale werkstations verhuizen.",
   "255624ca3232b204": "Ja",
   "2570c2c3175e864e": "MT per regel",
   "25dd91edfcaeec74": "Spraak genereren",
+  "26388507461dac72": "Hervatbare taken, getypeerde foutcategorieën",
   "26b4fdd970ea51df": "Ja. Zodra de geselecteerde modellen zijn gedownload, kan elke meegeleverde stap zonder internetverbinding draaien. Gehoste vertaal- of spraakdiensten zijn optioneel en worden per stap ingesteld.",
   "270517c5563ceb16": "16 GB+",
   "271fddf3b3ba1735": "De volledige API- en SDK-naslagdocumentatie verschijnt bij v1.",
@@ -137,6 +146,7 @@
     "t": "Branch"
   },
   "295fd6f0c4504c8f": "stemreferentie per spreker",
+  "29c7b9517cd0882f": "Vertaal de transcriptie naar de doeltaal met oog voor de context — uitdrukkingen, register, tekst in beeld en merkterminologie. Woordelijke MT levert houterige nasynchronisaties op. De beste tools laten je terminologie vastzetten, een regel inkorten of verlengen en alleen de spraak van die regel opnieuw genereren.",
   "29dcd99873ec9c92": [
     {
       "c": "Golfvorm",
@@ -152,6 +162,7 @@
   "2a4ef55be53e8064": "Tempo",
   "2a7772ce43199a72": "Updatecontroles",
   "2a85b1847d2c7ecd": "Automatisch gegenereerd · tempo 1.00× · pauze 200 ms",
+  "2b1578b4f284325e": "Bekijk de checklist als PDF in een nieuw tabblad",
   "2b78708c991661e1": "−9 dB",
   "2bc314b37d0e9f74": "Welke besturingssystemen worden ondersteund?",
   "2c9f15303f6643dd": "Provider",
@@ -176,6 +187,7 @@
     " en we houden je op de hoogte zodra er onderdelen beschikbaar komen."
   ],
   "2d19d0cfa26ba12a": "Exporteren",
+  "2d2957593e33dc4d": "Ondertiteling is goedkoper en behoudt de oorspronkelijke vertolking, maar schiet tekort als kijkers niet kunnen of willen lezen. AI-nasynchronisatie bereikt een breder publiek en houdt de aandacht bij het beeld, maar vereist bewerkbare stappen om namen, toon en timing aan te passen. Veel teams leveren beide: een nagesynchroniseerde mix voor de beleving en ondertiteling voor de toegankelijkheid.",
   "2d2966dae08925dd": "Altijd beschikbaar als terugvaloptie per stap. Er is altijd een optie die werkt.",
   "2da1d208a1f62245": "Elk meegeleverd model, de bijbehorende licentiecategorie en de controlesom staan vermeld in één JSON-bestand.",
   "2e9d2135995807a9": "Gegevens",
@@ -186,8 +198,16 @@
     "i": 1,
     "t": "TextLink"
   },
+  "2f4dd3225835bdf6": "Trackdub is een desktopwerkstation dat draait om deze filosofie: AI voor nasynchronisatie als een pipeline die jij aanstuurt, niet als een dienst waaraan je alles uit handen geeft. Voeg een clip toe, kies een doeltaal en Trackdub voert import, ASR, vertaling, sprekerdiarisatie, AI-nasynchronisatie en mix uit als afzonderlijke stappen die je zelf kunt controleren. Corrigeer één regel, wijs een andere spreker toe, vervang een stem — de rest van het project blijft intact. Media blijven lokaal, tenzij je voor een stap expliciet een cloudmodel inschakelt.",
+  "2fc600d10c1557df": "Lokaal werkstation voor AI-nasynchronisatie",
+  "31059e40f46dc26a": "Zo synchroniseer je een video na met AI in Trackdub",
   "3125988b84a40c72": "Local-first-checklist",
   "3148fc80764202cb": "OpenVINO",
+  "314bd8cd0d81f926": {
+    "c": "Handleidingen",
+    "i": 1,
+    "t": "Link"
+  },
   "315aed33dad15199": "Kanttekening",
   "3188bc3b3c4508bc": "Privacybeleid",
   "31a622009903ebec": "Doeltekst en een optionele sprekerreferentie voor gehoste TTS.",
@@ -233,6 +253,7 @@
   "3ba5a300a6a271ce": "Alleen voor het betreffende project. Worden nooit gebruikt om een gedeeld model te trainen.",
   "3bbcc1b826fef537": "Snel",
   "3bc8dd7d2340512c": "GPU uit de RTX 4080 / 5080-klasse, TensorRT RTX-pad",
+  "3c584fd0acfe083d": "Hoe videonasynchronisatie met AI werkt: de zes stappen",
   "3c7878007372b763": "Hoofdnavigatie",
   "3c888047e68f562f": "Groepeer spraak per spreker en koppel aan elke spreker een stemreferentie.",
   "3d1cb4b814c349c9": "Dat lijkt geen e-mailadres",
@@ -241,6 +262,7 @@
   "4108e654e13ef1b3": "Niet gepubliceerd",
   "41241bc65cc3d32e": "Windows 11 · AMD",
   "428bdce2dc352e82": "Zero-shot TTS per spreker. Elke regel kan afzonderlijk opnieuw worden gegenereerd.",
+  "42f8084e45cb816a": "AI voor nasynchronisatie in 2026: een praktische gids voor local-first videonasynchronisatie met AI",
   "437267056f31a29d": "Spreker 3",
   "43891478559ffda6": [
     {
@@ -274,9 +296,12 @@
   "44a3e68a9641b4e2": "CUDA",
   "451bb96ccd44f765": "Pers",
   "45359caf253a59ff": "Werkt op de hardware die je al hebt.",
+  "457ade94a7cd01fa": "Controle",
   "45a57bd6318573e9": "Blijven op je schijf. Worden nooit gebruikt om een gedeeld model te trainen.",
+  "45f39c3c6b731ff4": "Checklist voor een local-first nasynchronisatieworkflow",
   "46b3ecaee4e561b9": "Windows, macOS of Linux · x64 of ARM64",
   "472f3c7b3f5aacbc": "Dit is een eerste versie van de documentatie over CLI-gebruik, pipelinestappen, uitvoeringsproviders en het modelmanifest. De volledige naslagdocumentatie verschijnt bij v1.",
+  "486a9630739933dc": "Waar je op moet letten",
   "48920a14ef7ae776": "Aanmelden voor de lijst mislukt. Probeer het zo opnieuw.",
   "48b66c2610828825": "Bij het opstarten · kan worden uitgeschakeld",
   "4969e01042a603e2": "Animaties: uit",
@@ -323,21 +348,27 @@
     "."
   ],
   "4cf18c29e3312244": "Na bewerking van tekst + prosodie",
+  "4cf65c4757d3116e": "Betrouwbaarheid",
   "4d487f2802c108e8": "Trackdub vergeleken met de gebruikelijke manieren van nasynchroniseren.",
   "4dc294516110b2e5": "Wordt geïnstalleerd via de Windows ML-providercatalogus; de beschikbaarheid hangt af van het model en het apparaat.",
   "4e3d435e7527af7e": "Windows · elke DirectX 12-GPU · 4 GB+ VRAM",
   "4ec1d9a36249339a": "Dezelfde pipeline die de app gebruikt, is via scripts aan te sturen voor batchverwerking, CI of on-premisesautomatisering.",
+  "4f09b30cf74d67cd": "Download de checklist voor een local-first nasynchronisatieworkflow (PDF, 2 pagina’s)",
   "50432d6e58445081": "Open manifest",
   "50a08c6237d2e48f": "Gegenereerde audio",
   "50a58212955a60e0": "handmatig samenvoegen / splitsen",
   "50fa11060f20e18d": "Windows 11 24H2+ · ondersteunde AMD-GPU",
   "510a4af3e34cb659": "Nauwkeurig getimed brontranscript met spreekbeurten.",
+  "514b848341235dca": "Is AI-nasynchronisatie nauwkeurig genoeg voor professioneel werk?",
   "5156a11ec0daa5ea": "Elk meegeleverd model staat in het modelmanifest, met bron, controlesom en licentiecategorie voor commercieel gebruik. Modellen met onbekende licenties of licenties die alleen onderzoek toestaan, gelden niet als veilige standaardmodellen om mee te leveren.",
   "517bf0e864bad7d7": "Een desktopwerkstation voor het nasynchroniseren van video's. Local-first. Bij elke stap bewerkbaar.",
   "5197d57d1ffb829e": "Beveiligingscontrole opnieuw proberen",
   "51aa36f9ad2a3e24": "Opnieuw genereren per regel",
   "52034386af0a797b": "Stem",
+  "532d77c8c89a8d06": "Kan ik een video lokaal op mijn eigen pc nasynchroniseren met AI?",
+  "53d2443383a9badb": "Kostenmodel",
   "547abd8510b16bb8": "Originele video/audio, proxybestanden en geëxtraheerde stems.",
+  "5486226051f539f2": "Gids · AI voor nasynchronisatie",
   "54879ca6890a9be8": "Modelmanifest",
   "54f51c0121b7c017": "Elk meegeleverd model expliciet vermeld, niet alleen gesuggereerd.",
   "555d5c129ec890df": [
@@ -352,9 +383,13 @@
       "t": "span"
     }
   ],
+  "5579b6a28cf9f38f": "AI-nasynchronisatie of ondertiteling: wat moet ik gebruiken?",
   "5638b0d2c53d3fa4": "De CLI voert dezelfde pipeline uit als de desktopapp.",
   "5692b3d251f7d53a": "Stap",
+  "5736fb340a55163c": "Vrij te delen en aan te passen met naamsvermelding.",
   "57e1641e95b5e917": "Genereer één gesproken regel, één spreker of één stap opnieuw. Je hoeft nooit het hele project over te doen voor een kleine correctie.",
+  "57e3ece38aecbc17": "Blijft mijn beeldmateriaal privé bij lokale AI-nasynchronisatie?",
+  "57e80016962f2b2f": "Elke stap is bewerkbaar, niet alleen de uiteindelijke uitvoer.",
   "57ec1d3c4e44ffcb": "scènes",
   "58b9d79f2aaf054d": "Sluit de app geforceerd af tijdens de uitvoering. Open het project opnieuw. Ga verder vanaf de laatst voltooide stap.",
   "5ad6ef4b7b4fda44": {
@@ -405,8 +440,12 @@
   "5c36c8ddca31e3ef": "Interesse in Trackdub? Meld je aan voor de lanceringslijst en hoor als eerste wanneer downloads, releaseopmerkingen en uitnodigingen voor de preview beschikbaar zijn.",
   "5c51a6d3fd1b9942": "Met stemklonen per spreker wordt elke regel met de beoogde duur gegenereerd. Je kunt de prosodie aanpassen (tempo, nadruk, pauzes) en elke regel afzonderlijk opnieuw genereren zonder de rest over te doen.",
   "5c86c5aa18fd9ded": "Altijd CPU als terugvaloptie",
+  "5cddcb52d44a0a9c": "Eerlijk over beperkingen",
   "5cf58c81cc989ecb": "Synchroniseer dit na in het Spaans. Behoud de oorspronkelijke muziek. Genereer regel 42 opnieuw met een tragere prosodie. Lever het vóór de lunch op.",
   "5dde67a3df456d8a": "mp4 / h264 / aac",
+  "5e521a6cb0292211": "Moet je morgenochtend een video opleveren van iemand die in beeld spreekt, met perfecte lipsynchronisatie in twintig talen? Dan kan een cloudoplossing die lipsynchronisatie vooropstelt een geschikt startpunt zijn. Lever je een seizoen op onder een geheimhoudingsovereenkomst, met controle over de woordenlijst en per-line correcties? Dan biedt local-first audionasynchronisatie een werkstation waarop je kunt blijven bouwen.",
+  "5ed19c3790ec25c7": "Blijven op je computer, tenzij je expliciet toestemming geeft",
+  "5eef6d5b0f42ffd7": "Genereer elke regel met een stem die bij de spreker past, binnen de beschikbare tijd van het shot. Prosodie, spreektempo en stemidentiteit zijn belangrijker dan alleen helderheid. In professionele workflows kun je één opname opnieuw genereren zonder dat aangrenzende regels of de mix ongeldig worden.",
   "5f56c5e0a555440f": "TensorRT RTX · CUDA · DirectML · CoreML · MIGraphX · OpenVINO · QNN · CPU",
   "5f62877b100726c0": "10 GB voor app + meegeleverde modellen",
   "5fb141a999fb5a80": "Trackdub richt zich op Windows, macOS en Linux, met hetzelfde projectformaat. Welke versnellingsproviders beschikbaar zijn, hangt af van het besturingssysteem en de hardware. Uitvoering op de CPU blijft de hardwareonafhankelijke terugvaloptie.",
@@ -434,14 +473,21 @@
     }
   ],
   "642459faa47a5674": "RAM",
+  "64552c3e26c92704": "Ja. Een moderne consumenten-GPU met DirectML of TensorRT RTX voert de volledige keten voor videonasynchronisatie met AI — ASR, vertaling, TTS en mix — sneller dan realtime uit. Met de CPU als terugvaloptie is ook een laptop bruikbaar voor kortere taken.",
+  "647558003c5ba85a": "AI-vertaling",
   "6487c80ab6bb1372": "Stemklonen per spreker",
+  "6493abc423975d00": "Cloudtools rekenen doorgaans per minuut uitvoer, vaak zolang je ze blijft gebruiken. Traditionele nasynchronisatie in een studio kan tientallen dollars per afgewerkte minuut kosten. Het Free-pakketniveau van Trackdub heeft een watermerk en een limiet van vijf minuten; met Pro betaal je eenmalig $149 voor onbeperkte lokale verwerking, zonder kosten per minuut.",
   "64e3491a7ce31a52": "Vertaling",
+  "6501acd419fa3211": "AI-nasynchronisatiedienst in de cloud",
+  "65623c67b52b5921": "Sprekerdiarisatie en sprekertoewijzing",
   "65964946aced5181": "CPU",
   "65dc536dc401c7bb": "Ontwikkelaars",
+  "6604334a5c5732bc": "Een afdrukbare checklist waarmee je stap voor stap met AI nagesynchroniseerde video's oplevert zonder de controle uit handen te geven. Acht onderdelen over import, ASR, vertaling, sprekerdiarisatie, TTS, mix, betrouwbaarheid en privacy — elk punt geeft concreet aan wat je moet controleren voordat je een pipeline productieklaar noemt.",
   "664bbd27d3635e35": "Worden nooit geüpload. Je kiest de map en kunt die op elk moment leegmaken.",
   "665cbb7042a42206": "Vertalen",
   "66769786996a90cd": "DirectML",
   "6686cba3be3db999": "Achtergrondmuziek",
+  "668d43c9f227822c": "Wat is AI voor nasynchronisatie?",
   "66bd3142519d2858": "Vertaling in de cloud",
   "66d40eb84aa4527e": {
     "c": "Alle prijzen, licentievoorwaarden en veelgestelde vragen →",
@@ -462,10 +508,19 @@
   "67eb3177fbcb4ae5": "Windows 11 24H2+ · ondersteunde Intel-CPU, -GPU of -NPU",
   "6825c3e780614781": "De pagina die je zoekt, bestaat niet of is verplaatst.",
   "68c537cb4a6497af": "Wordt geïnstalleerd via de Windows ML-providercatalogus en alleen gebruikt voor compatibele stappen.",
+  "68f95bfabbf06b23": "Stel vanaf nul de specificaties op voor een nieuwe lokale AI-nasynchronisatieworkflow.",
   "69d573c65565933e": "Vertalen",
   "69fc026b1720d5c2": "E-mailadres opslaan mislukt",
   "6a48fd0a37e725a1": "Juridisch",
   "6a99520c3c666d84": "Bewerkbare transcriptie",
+  "6afd6051dbdb2685": [
+    {
+      "c": "Montagepakketten met beperkte nasynchronisatie",
+      "i": 1,
+      "t": "strong"
+    },
+    " (zoals Descript): korte video's binnen een bestaande montageomgeving, geen lokalisatiefabriek."
+  ],
   "6b6a99f6ee7ce3e1": {
     "c": "Voltooi de beveiligingscontrole om de aanmeldknop te activeren.",
     "d": {
@@ -554,6 +609,7 @@
   "70cd10ee2e0047bf": "luidheidsreferentie (LUFS)",
   "73e2485222d94b65": "Brontekst van de regels die je naar een gehoste aanbieder stuurt.",
   "73e770f60f061d36": "Vereist een compatibel model, een geschikt stuurprogramma en een geïnstalleerde providerbundel. Bij de eerste uitvoering kan een enginecache worden gecompileerd.",
+  "7401a95dca5e0899": "Wanneer gebruik je wat?",
   "74022c028692b769": "Ubuntu 22.04+ / Debian 12+ of een gelijkwaardige glibc-distributie, x64 of arm64. NVIDIA CUDA voor versnelling; anders de CPU.",
   "7416b7e8a119ac3c": [
     {
@@ -573,6 +629,7 @@
       "t": "a"
     }
   ],
+  "7469a46be5363b3e": "Waar je op moet letten bij een AI-nasynchronisatietool",
   "755d296440d29392": "Transcriberen",
   "75baf3aad054b5fe": [
     "Brontranscript · ",
@@ -583,6 +640,20 @@
     }
   ],
   "75f6cd8e71f906ba": "Het manifest",
+  "75f9f8ffffc135aa": [
+    "Link je naar deze checklist? Verwijs dan naar ",
+    {
+      "c": {
+        "i": 2,
+        "k": "_gt_value_2",
+        "v": "v"
+      },
+      "i": 1,
+      "t": "code"
+    },
+    "."
+  ],
+  "766a0a479a05cafb": "Groepeer spreekbeurten per spreker, zodat de juiste stem de juiste regels voorleest. Vooral panelgesprekken, interviews en overlappende dialogen zijn lastig. Als sprekertoewijzingen niet bewerkbaar zijn, moet je bij één verkeerde toewijzing alles opnieuw nasynchroniseren. Lokale werkstations moeten de toewijzingen tonen en je spreekbeurten laten splitsen, samenvoegen of opnieuw toewijzen.",
   "768fde7e1fd1f925": [
     {
       "c": "Kies je configuratie.",
@@ -595,8 +666,10 @@
       "t": "span"
     }
   ],
+  "7794ed04726fb21a": "Welke AI-nasynchronisatiesoftware het beste is, hangt af van je werk. Clouddiensten zijn prima voor incidentele clips voor sociale media. Voor terugkerend werk, beeldmateriaal dat onder een geheimhoudingsovereenkomst valt of een achterstand in klantopdrachten biedt een local-first AI-nasynchronisatietool zoals Trackdub je controle per stap en hervatbare taken, zonder kosten per minuut.",
   "77d5b06bb2fc5c6d": "Prijzen",
   "785c1e9e69cf0d68": "Geen account nodig",
+  "7889c7830434f9b2": "Hoeveel kost AI-nasynchronisatie?",
   "78a7e3f8b9b9b14c": "CLI + SDK",
   "791d5e78758a36bc": "CLI-snelstart",
   "7982b3041b9ae1d0": "Duur",
@@ -648,7 +721,9 @@
       "t": "div"
     }
   ],
+  "7b9dd87156c3e2d8": "AI voor nasynchronisatie",
   "7c102ef7ac17682b": "Lanceringslijst",
+  "7cf485ba13d0ad82": "Toets een bestaande AI-nasynchronisatiepipeline aan vaste specificaties.",
   "7d37d13ae87e059f": "SDK",
   "7e59370f73695a66": "VRAM",
   "7e5d32a73a2011b3": [
@@ -663,8 +738,10 @@
       "t": "span"
     }
   ],
+  "7e6fca5c143fe0ee": "Op deze pagina",
   "7f3add9ecb2a821e": "De functies van Descript en ElevenLabs Dubbing zijn gebaseerd op de openbare documentatie van beide leveranciers, gecontroleerd in juli 2026. Functies veranderen; controleer het actuele aanbod voordat je beslist.",
   "7f7a17a1d7f0ef76": "Bewaard in de projectmap die je kiest. Verwijderd wanneer je het project verwijdert.",
+  "7f8f7be485660528": "Wat is AI voor nasynchronisatie?",
   "7fbb2cefc22d488b": "Server onjuist geconfigureerd",
   "7fdd0fd1819e0639": [
     {
@@ -704,16 +781,19 @@
   "81d7078b069c5f54": "media-analyse met ffprobe",
   "821fa43e26e238fe": "Windows, macOS, Linux. Hetzelfde projectformaat. Hetzelfde resultaat.",
   "829051bc7b0a2e20": "Nee. Uitvoering op de CPU is de hardwareonafhankelijke basis. Compatibele hardware kan per stap TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO of QNN gebruiken, met een automatische terugvaloptie wanneer een provider of modelcombinatie niet beschikbaar is.",
+  "82a313262a8242a0": "De categorieën lopen in elkaar over. Test met je eigen beeldmateriaal, niet met leveranciersdemo's — let vooral op namen, wisselingen tussen sprekers en achtergrondmuziek.",
   "82d7aa18448072d0": "Altijd beschikbaar. Geen GPU nodig om een project te voltooien.",
   "82f70a50364b9d1d": "Tijdlijn",
   "83a636fd4edd2f70": "220 ms",
   "8466b4072e134859": "Pipeline",
+  "852370558d34bc2a": "Volledige taken mislukken bij tijdelijke fouten",
   "85962fdfb2bb766d": "Brede ondersteuning",
   "861a366527caee7f": "Een werkstation, niet zomaar een schil rond een model.",
   "863236a311da83e5": "Wat gebeurt er met mijn gegevens als ik de app verwijder?",
   "8632e1f71130db0b": "De domein-, applicatie- en inferentiecomponenten, SDK en CLI worden uitgebracht onder Apache 2.0. De desktopapp en licentielaag hebben inzichtelijke broncode.",
   "8675abcc6bfb6c9c": "Wijs sprekers toe. Koppel aan elke spreker een stemreferentie.",
   "86c0c64ab3d35ba2": "API, wachtlijst voor bedrijven",
+  "86f15bbf0ecbcb3f": "Beschouw elke stap als een contract met duidelijk vastgelegde invoer en uitvoer. Klinkt er iets niet goed in de eindmix, dan zit de oplossing vrijwel altijd op een van deze zes plekken — niet in ‘alles opnieuw genereren’.",
   "8780d6603f08b2d9": "De beschikbaarheid in de catalogus en de modelondersteuning bepalen of een stap het QNN-pad kan gebruiken.",
   "87f08d8053749cc9": "Verificatie verlopen. Voer de controle opnieuw uit.",
   "8855be12fc2f4d69": "Aanmelden voor de lanceringslijst",
@@ -723,8 +803,12 @@
   "8b2da7524e9c8d04": "Ja, handmatige koppeling spreker→stem",
   "8c16445932c3c091": "container",
   "8cbf88ad463a8be1": "Zes stappen. Elk met een concreet resultaat dat je kunt inspecteren.",
+  "8d088a9a26ac644e": "Prijzen",
+  "8d3de537508d7443": "De zes stappen",
   "8d8d909099f728ec": "64 GB",
+  "8e52d8e628024533": "Welke oplossing kies je wanneer?",
   "8f34db7ec1fb1ab8": "SSD · 50 GB vrij voor modelcache + enginecache",
+  "90013eaf8d5ef73f": "Gegevens",
   "911c28b61c54fc49": "Kijk bij elke stap onder de motorkap.",
   "913a5f5bc3ad1d5a": "Lees meer →",
   "922a35c6dca4ebd6": "Windows 11 · Intel",
@@ -767,6 +851,9 @@
   },
   "94dd445417b89798": "Snel NVIDIA-pad voor algemeen gebruik",
   "9573917d101ff42d": "ducking van muziek / SFX",
+  "9588289bb956e0d6": "Documentatie",
+  "958cc72c70f393d9": "Bekijk de volledige workflow op de homepage van Trackdub →",
+  "960e67ffe0e06384": "Eén knop, ondoorzichtige pipeline",
   "9619b582cd03e49b": "Local-first",
   "97163091024e0bde": "Luidheid",
   "9735baecc99c74b8": "mp4 + stems",
@@ -777,6 +864,7 @@
   "983a52e1b633c340": "Configuratie 02 · Voor dagelijks gebruik",
   "986935b281da8893": "Windows · elke DX12-GPU",
   "987f6bc062f1c1c9": "[ Regel opnieuw genereren ] [ Spreker opnieuw genereren ]",
+  "996b16933eea5078": "Zet spraak uit het bronmateriaal om in tekst met tijdstempels. Hier gaat het vaak mis met namen, vakjargon, accenten en overlappende spraak. Spoor fouten al in deze stap op: een onjuiste eigennaam werkt door in de vertaling en TTS. Bewerkbare transcripties met per-line timing zijn waardevoller dan ondoorzichtige ‘betrouwbaarheidsscores’ waar je niets mee kunt.",
   "998a95f1c5cc46c0": {
     "c": [
       {
@@ -796,6 +884,7 @@
   "99ab764badc13bb8": "Architectuur",
   "99cc9fe75bc6ca8f": "Systeemvereisten",
   "9aff26336546eab2": "Elke gedetecteerde spreker krijgt één kort referentiefragment dat je kunt beluisteren of vervangen. De stap voor spraakgeneratie gebruikt die referentie: één stem per persoon, niet één ‘AI-stem’ voor de hele video. Referentiefragmenten blijven op je eigen schijf.",
+  "9be6854f39e5aec7": "Eerlijk over beperkingen",
   "9c6ade88deb99ba0": "Trackdub is een desktopwerkstation voor het vertalen, inspreken en mixen van video's. Elke stap in de pipeline kun je inspecteren, bewerken en opnieuw uitvoeren, van de transcriptie tot de eindmix. Je media verlaten je computer nooit zonder jouw toestemming.",
   "9d5673ff5fec5a77": "12 kernen of meer",
   "9da0c7ba5ba09980": "Linux of geavanceerde Windows-configuratie · NVIDIA-GPU",
@@ -849,8 +938,13 @@
   "a549e57a361efcfd": "Mixen",
   "a5f5ae053243a1e9": "Wordt gebruikt op NVIDIA-kaarten zonder RTX.",
   "a60790dd5d444d8e": "Windows / Linux · NVIDIA",
+  "a6bba7aa7ee41420": "De taalondersteuning hangt af van de onderliggende ASR-, MT- en TTS-modellen. Trackdub ondersteunt bij de lancering tientallen bron- en doeltalen en voegt er meer toe naarmate de onderliggende modellen verbeteren.",
   "a6ff5ae62f4e0491": "Het snelst op ondersteunde hardware",
   "a76e3ae104cb075e": "Naar de startpagina",
+  "a77846da344f556b": "Elke stap is te bekijken en opnieuw uit te voeren",
+  "a78b3a209ee30ba6": "Checklist voor je workflow",
+  "a9735b0520c93fe2": "Voert meestal alles opnieuw uit",
+  "a97ad187e492b586": "AI-nasynchronisatie (TTS)",
   "a98bc616cbb633ad": "Afb. 06  ·  De standaardgegevensstromen. Niets passeert de stippellijn, tenzij je daar per stap expliciet voor kiest.",
   "a9e01b356234a1aa": "Lijn uit, pas ducking toe onder muziek en mux het eindbestand.",
   "aa0f9aa9f2d322af": "Worden nooit geüpload. Decodering, analyse en export gebeuren lokaal.",
@@ -859,12 +953,14 @@
   "aa78882e870cf9b2": "Blijft aan deze kant van de lijn",
   "aaa1b93abd354e88": "Zo werkt de pipeline in de praktijk.",
   "ab1bcbb3e6db2d7e": "Dit duurt langer dan normaal. Mogelijk wordt de site opnieuw opgestart. Probeer de pagina opnieuw te laden. De site zou zo weer beschikbaar moeten zijn.",
+  "ab336e37b770cb09": "AI-nasynchronisatiediensten in de cloud zijn handig voor losse clips. Voor serieus werk — een serie, een stapel klantprojecten, beeldmateriaal onder een geheimhoudingsovereenkomst — stapelen de nadelen ten opzichte van een lokale AI-nasynchronisatietool zich snel op.",
   "ab8d96b4c819d710": "Heb ik een GPU nodig?",
   "abbc11b9a760ec1f": "NVMe SSD · 100 GB vrij",
   "ac59b9f0267c0eb3": "Modelcache",
   "ac794cc44fcae3b6": "ONNX-modellen en enginecaches. Te wissen via Voorkeuren.",
   "ad7d541bed3361d2": "Intel-versnelling via de catalogus",
   "ae00e5922a0d9149": "N.v.t.",
+  "ae0ebdd90d21833b": "Na een correctie aan één regel blijft de rest van het project bruikbaar.",
   "ae2c7d62cc279450": "E-mailadres is te lang",
   "af847848672f3f8a": "Alleen appversie en informatie over het besturingssysteem. Geen media, geen projectgegevens.",
   "af8e9a47e1094565": "Ja. Je kunt vertaling of spraakgeneratie naar een zelf ingestelde aanbieder sturen, terwijl import, transcriptie, timing, mixen en de rest van het project lokaal blijven.",
@@ -879,21 +975,42 @@
   "b370e3ee964af29f": "CLI en SDK",
   "b4829cbdd68a2c91": "Vereiste",
   "b4ee73c27153c899": "Trackdub is een local-first desktopwerkstation om video's in andere talen na te synchroniseren. Bewerkbare stappen, deterministische uitvoeringen. Je media blijven op je eigen computer.",
+  "b5a0e8fc4c4acc6e": "Splits het bronbestand in afzonderlijke mediastromen, normaliseer de samplefrequentie en laat het oorspronkelijke beeld ongemoeid. Een goede import behoudt stems en timingmetadata, zodat latere stappen geen synchronisatieproblemen veroorzaken. Fouten in deze stap leiden tot ontbrekende kanalen, onjuiste beeldsnelheden of exports die uit de pas lopen met de tijdlijn.",
   "b6403816f110b442": "Altijd beschikbaar. Er is geen hardwareversneller nodig om een project af te ronden.",
   "b77ea82b4bf9fe64": "spraak",
   "b7b15ab6653f6eff": "Geen nodig. Inferentie op de CPU, of laat de zware stappen uitvoeren door een cloudaanbieder",
   "b7bc36de32157704": "Hoe wordt er met modellicenties omgegaan?",
   "b8115ae9b3917292": "NVIDIA Inception Program",
+  "b8a461cfd622e1d7": "Blijvend betalen per minuut",
   "b97c3e3196b4dab8": "Opgeslagen in de uitvoermap die je kiest.",
   "bab590de844c94df": "Gids voor AI-nasynchronisatie",
   "bacd8e8d2e13c5e1": "CPU-terugvaloptie",
+  "bae4fceabda94406": "Eén regel corrigeren",
   "bb263cc8fed21a95": "32 GB",
   "bb8088ae97d65812": "Windows 10 Enterprise LTSC 2021 (build 19044) of Windows 11",
+  "bc6d87f230091b41": "AI-nasynchronisatiesoftware in de cloud versus local-first werkstations",
   "bcc9a4b1c42d2680": "Start",
+  "bd371561062e0771": [
+    "Gepubliceerd ",
+    {
+      "i": 1,
+      "k": "_gt_date_1",
+      "v": "d"
+    },
+    " · Bijgewerkt ",
+    {
+      "i": 2,
+      "k": "_gt_date_2",
+      "v": "d"
+    },
+    " · 12 min leestijd"
+  ],
   "bda5af471ef547e0": "Meer",
+  "bdb9f5405c6f1641": "Hoe AI voor nasynchronisatie in 2026 stap voor stap werkt — ASR, vertaling, sprekerdiarisatie, TTS en mix — en hoe lokale software voor videonasynchronisatie met AI zich verhoudt tot clouddiensten.",
   "bdc029076778ded6": "Snelste ondersteunde niveau",
   "bdc544fff8b0161e": "Besturingssysteem",
   "be1da3273ffdb5bd": "Opnieuw proberen",
+  "bea02e42d1d87f78": "Taken kunnen worden hervat na crashes, geheugentekorten of annuleringen.",
   "bf4dbd7280164dbd": [
     {
       "i": 1,
@@ -902,29 +1019,50 @@
     " GitHub"
   ],
   "bfd26db3588a4a52": "Ja. De automatische modus kiest per stap de beste compatibele provider. Met een uitvoeringsbeleid kun je voorkeursproviders instellen of providers uitsluiten. Een stap kan een terugvaloptie gebruiken zonder dat de rest van het project verandert.",
+  "bfe1e0b97f971684": "Mixen en voorbeluisteren",
   "c0242706b34d90a6": "84% (VAD)",
   "c0da923bb9251762": "Absoluut minimum",
   "c1348d46998fa2de": "8 GB",
   "c1955dd729aa1afa": "Je staat op de lijst.",
   "c1d11fd61b62513e": "Jouw schijf, jouw bestanden",
+  "c223809da3d34e53": "Wat is de beste AI-nasynchronisatiesoftware in 2026?",
   "c23d04f37cae3c25": "CoreML",
   "c2f3340c5fc9d5b2": "Local-first nasynchronisatie, stap voor stap. Bewerkbaar script, stem per regel, uitlijning, mix: alles inzichtelijk.",
   "c31717190ed45ec7": "Comfortabel werken aan 1080p-projecten.",
   "c3ad43fb8c725db5": "Configuratie 01 · Alleen CPU of via de cloud",
   "c3bfb24e8ef886ac": "Dialoog EN",
+  "c40ae4ee32e3624f": "AI voor nasynchronisatie is een keten van modellen, niet één enkel model. Een bronvideo wordt getranscribeerd, vertaald, opgedeeld in spreekbeurten, opnieuw ingesproken met synthetische spraak en gemixt met de oorspronkelijke muziek en effecten. Tools voor videonasynchronisatie met AI verbinden deze stappen tot één pipeline; de kwaliteit van de uiteindelijke nasynchronisatie wordt bepaald door de zwakste schakel. Bij elke stap kan iets anders misgaan — verkeerd getranscribeerde namen, vertalingen die de toon missen, de verkeerde spreker bij een regel of een TTS-opname die langer duurt dan het shot.",
   "c4c835c44717f499": "De breedste GPU-ondersteuning op Windows, inclusief Intel Arc en AMD Radeon.",
   "c59720248f69d5aa": "Aanbevolen",
+  "c6421dd90c20ac07": "Mensen zoeken naar deze combinatie van technologieën onder allerlei namen: nasynchronisatie met AI, videonasynchronisatie met AI, AI-nasynchronisatie of simpelweg ‘een video nasynchroniseren met AI’. Achter elke benaming doet dezelfde pipeline met zes stappen het werk. Het verschil tussen tools zit in hoeveel je van die pipeline kunt bekijken, bewerken en opnieuw uitvoeren zonder van voren af aan te beginnen.",
   "c7bd905677a25394": "Per-line MT op basis van een bewerkbaar doelscript en een woordenlijst.",
   "c80123f6301ac7c6": "Bewerkbare lokale bestanden, plus een woordenlijst en sprekerkoppelingen.",
   "c8ad3bd97fdf9cd7": "ASR in de brontaal met tijdstempels op woordniveau.",
+  "c94699313a39bc09": [
+    {
+      "c": "Volledige nasynchronisatie in de cloud",
+      "i": 1,
+      "t": "strong"
+    },
+    " (tools zoals Rask / HeyGen en vergelijkbare oplossingen): snelle eenmalige projecten, clips voor sociale media en demo's waarbij het uploadrisico aanvaardbaar is."
+  ],
   "c98f874c1ffe70ad": "Media-analyse",
   "c9a29a4982e8f839": "Ja. De CLI is inbegrepen bij elke versie, ook Free. Dezelfde pipeline die de app uitvoert, kun je via scripts aansturen voor batchlokalisatie, CI of een REST-worker op je eigen infrastructuur via de SDK.",
   "ca080a1d56d4716a": "Korte audiofragmenten van sprekers voor stemklonen.",
   "cac3c75ae7f88025": "Deze pagina kon niet worden geladen",
+  "cb0404660b15bffb": [
+    {
+      "c": "Local-first werkstations",
+      "i": 1,
+      "t": "strong"
+    },
+    " (Trackdub): series op grote schaal verwerken, privacy, bewerkbare stappen, hervatbare taken en voorspelbare kosten na een eenmalige licentieaankoop."
+  ],
   "ce083b4711793d10": "Windows of Linux · NVIDIA RTX 30 / 40 / 50-serie",
   "cec3c8e41a4ec977": "Aan de andere kant · alleen als je daarvoor kiest",
   "cf10d7f3d4f07e94": "Analyseer media. Detecteer scènes, stilte en spraak.",
   "cf81ff9be4f2287b": "0.98×",
+  "d0c3f0fa84378652": "Cloud versus local-first",
   "d151b6485d210a8e": "Sprekerdiarisatie",
   "d1e7c13a89a53ac8": [
     "Geschikt voor commercieel gebruik",
@@ -980,14 +1118,18 @@
     "i": 1,
     "t": "Branch"
   },
+  "da3e86915cc9715c": "Download de checklist (PDF)",
   "daea603e2b1cbaa0": "Gebruikt de Apple Neural Engine en GPU waar mogelijk",
+  "db56acfbc5fcd4fa": "Sommige cloudproducten genereren mondbewegingen beeld voor beeld opnieuw. Trackdub richt zich op audionasynchronisatie: transcriptie, vertaling, sprekerafhankelijke TTS, timing en mix. Lipsynchronisatie staat op de planning als een controleerbare stap, niet als een ondoorzichtige standaardfunctie. Is het nu vooral belangrijk dat de spraak aansluit op de mondbewegingen in beeld? Vergelijk dan een lokaal audiowerkstation met een cloudtool die op lipsynchronisatie is gericht.",
   "dbfe36d2b6baf944": "Trackdub groepeert stemmen, waarna je ze een naam kunt geven, samenvoegen of opsplitsen. Elke spreker krijgt een kort referentiefragment waarop de spraakgeneratie wordt afgestemd: één kloon per persoon, niet één stem voor de hele video.",
   "dc5d1e290a042f6d": "Wordt geselecteerd als het model en de RTX-runtime compatibel zijn",
+  "dc98ce6e8cf6467d": "Moderne AI-nasynchronisatie gaat goed om met toon, spreektempo en sprekeridentiteit, maar geen enkel model is foutloos bij namen, vakjargon of overlappende spraak. Professionele resultaten bereik je met tools waarmee je de transcriptie, vertaling, sprekertoewijzing en afzonderlijke TTS-opnamen kunt bewerken zonder de hele pipeline opnieuw uit te voeren.",
   "dcd404de1af2eff3": "Kan de hele pipeline offline draaien?",
   "dd2308e4e235db4b": "Pagina opnieuw laden",
   "dd2f9d599b88a0e8": "Draait lokaal",
   "dd3f019dd4a099fb": "Vragen",
   "dea5973142beab92": "Elke 64-bits x64- of ARM64-processor",
+  "deb113fd7a8960e3": "Moderne consumenten-GPU's voeren de volledige AI-stack voor nasynchronisatie snel genoeg uit voor productiewerk. Met DirectML en TensorRT RTX werken ASR en AI-nasynchronisatie op een middenklassekaart veel sneller dan realtime; een CPU-terugvaloptie houdt de pipeline bruikbaar op laptops. Zodra inferentie op je eigen hardware draait, veranderen je zeggenschap, kosten en iteratiesnelheid tegelijk.",
   "deb1b32812bbc1a1": "Spraak genereren",
   "dee8a2bed5fa47ca": "De pipeline",
   "def9cfcf29316966": "Duidelijke antwoorden.",
@@ -1011,30 +1153,39 @@
   ],
   "e3ffbb156b9e1e20": "Informatie",
   "e439b47a90578ee7": "Opnieuw genereren per regel / clip",
+  "e4911e502264cb64": "Op deze pagina",
   "e58a767100a9d293": "niet nodig",
+  "e5b77823629ab486": "Omvat AI-nasynchronisatie ook lipsynchronisatie?",
   "e61504b1e7c2d5bb": "SFX",
   "e649279548008790": "Standaard uit · per project, per stap",
   "e70890d72f30e576": "Ja, met elke versie, ook Free. Exports met Free hebben een klein watermerk en zijn maximaal 5 minuten lang; Pro heft beide beperkingen op. Elk meegeleverd model is volgens het manifest geschikt voor commercieel gebruik. Modellen die alleen voor onderzoek zijn toegestaan, worden dus nooit geladen.",
   "e717c407a86d5f06": "CPU (ONNX Runtime)",
+  "e79304e4e0ef9442": "Stems (stemmen, muziek, effecten) kunnen worden gescheiden en opnieuw gemixt.",
   "e7d756ecad12dd76": "Hervatten",
   "e8591734b1e56d65": "Rond de beveiligingscontrole hieronder af om je aan te melden voor de lanceringslijst.",
   "e91e30033a833aaf": "Prestaties",
   "e953997d7b8c9c60": "Ja, stemklonen per clip of spoor",
   "ea124823bd95851a": "Bronreferentie",
   "ea7c857d726ee352": "video + stems + ondertitels",
+  "ea987531a1e44392": "De prijs sluit aan bij je werk: gratis uitproberen zonder creditcard, daarna een duidelijke overstap naar onbeperkt lokaal gebruik. Het pakketniveau Free van Trackdub voorziet de uitvoer van een watermerk en heeft een limiet van vijf minuten; Pro kost eenmalig $149, zonder kosten per minuut.",
   "eae6f55ed460a001": "Trackdub kan per stap TensorRT RTX, CUDA, DirectML, CoreML, MIGraphX, OpenVINO, QNN of CPU selecteren. Stel zelf de selectievoorkeuren in of laat Trackdub automatisch kiezen. De onderstaande prestatieniveaus zijn indicatief; meetresultaten verschijnen vóór de lancering van v1 via DubBench.",
   "ec8e528936b96b22": "Beveiliging",
   "ecb625bc5f1e5646": "Hetzelfde projectmanifest + dezelfde modellen = dezelfde uitvoer. Elke stap legt vast welke invoer is gebruikt.",
   "ece15ce7955e5f0e": "Je staat op de lijst. We mailen je zodra Trackdub beschikbaar is.",
   "ed5e16b03e8717b7": "Platformen",
   "ed72225c302b8bb1": "Via de catalogus beschikbare optie voor Intel-CPU's, -GPU's en -NPU's",
+  "edbff7a9eab3e514": "Hoe Trackdub dit aanpakt",
   "eeb65e3e78be9c85": "Ongeldig e-mailadres",
+  "eec49a41f4b73c3a": "Kruimelpad",
+  "ef4387d1f324732b": "De meeste AI-nasynchronisatiediensten in de cloud bieden een beperkt gratis pakketniveau met watermerken en minutenlimieten. Trackdub biedt een gratis pakketniveau voor de desktop met een projectlimiet van vijf minuten en een watermerk, en een Pro-licentie voor eenmalig $149 voor onbeperkt lokaal gebruik zonder watermerk.",
   "ef8139080e5db3b2": "De server is niet bereikbaar. Probeer het zo opnieuw.",
   "efc6741f5800696b": "Zero-shot TTS. Genereer elke regel afzonderlijk opnieuw.",
   "f02b226d6de5f1f0": "Een helder, inzichtelijk traject van bronmedia tot eindmix. Niets blijft verborgen.",
   "f043b2c5d1f95e56": "bewerkbare transcriptie",
   "f07aff8d64b7e77b": "De compatibiliteit van het model bepaalt of een stap op CoreML blijft draaien of de CPU als terugvaloptie gebruikt.",
   "f08afb1daf7281d0": "Pagina niet gevonden",
+  "f09cebe39ce5e0b9": "Geen enkele AI-nasynchronisatietool kan toveren. Overlappende spraak, sterke accenten, tekst in beeld die de gesproken regel tegenspreekt en achtergrondmuziek die in de spraak doorklinkt, vereisen nog steeds menselijk beoordelingsvermogen. Beeld opnieuw genereren voor lipsynchronisatie is een ander vraagstuk dan audio nasynchroniseren: sommige cloudproducten lopen daarin momenteel voorop. Trackdub geeft prioriteit aan controleerbare audiostappen en beschouwt lipsynchronisatie als een toekomstige stap in de pipeline, niet als een verborgen aanpassing van je beeld.",
+  "f0c7675c948a3bbe": "Lokale versnelling werkt echt — via DirectML, TensorRT RTX of een gelijkwaardig alternatief — met een daadwerkelijk bruikbare CPU-terugvaloptie.",
   "f2cfd211a6a09388": "Selecteer een bestand of map in Trackdub. De app leest de container, extraheert audio en detecteert shotovergangen en spraakactiviteit. Zo legt Trackdub de basis voor alle volgende stappen.",
   "f2e393e1419f8c99": "Documentatie",
   "f310f1406a3ff9ff": [
@@ -1045,6 +1196,7 @@
     },
     " van 06"
   ],
+  "f50ab9d48e279948": "Veelgestelde vragen over AI voor nasynchronisatie",
   "f6750fb4edac7f1e": "4K, lange producties, veel sprekers, geen wachttijd.",
   "f68afb6225ff5be8": [
     {
@@ -1058,19 +1210,34 @@
       "t": "div"
     }
   ],
+  "f6ea8737623cbea9": [
+    {
+      "c": "API's gericht op stemgeneratie",
+      "i": 1,
+      "t": "strong"
+    },
+    " (ElevenLabs en vergelijkbare aanbieders): pipelines op maat als je ASR en vertaling al zelf hebt geregeld en alleen TTS nodig hebt."
+  ],
   "f75bd3576a170a71": "Apple Neural Engine + GPU",
   "f76fe6fca89853f3": "Media, transcripties, stemreferenties en gegenereerde audio blijven op je schijf. Je schakelt de cloud zelf in, per project en per stap.",
   "f7b8371dee79d7f5": "Trackdub-startpagina",
+  "f855847a9ce49e42": "Eenmalige licentie, onbeperkt lokaal uitvoeren",
   "f9097401d0cbdd63": "Vocale en instrumentale stems worden automatisch gescheiden, bewaard en zachter gezet onder de dialoog. Of handmatig, als je dat liever hebt.",
   "f98fad4920db864b": "Regel 004",
   "f9ddaeacc9c7163f": "Vul je e-mailadres in",
   "fa7a2f89ec8d765d": "Ducking",
+  "fa813b6fbf1b09d9": "Alleen die regel opnieuw genereren, de rest behouden",
+  "fa815a36906050ba": "Hoeveel talen ondersteunt videonasynchronisatie met AI?",
+  "fb32ac21dec7c1bf": "Bekijk in de browser →",
   "fbc54fbbd428380b": "Opslag",
   "fc7d44df4ecd976d": "Ga naar {section}",
   "fc89bf0e1baeb927": "E-mailadres",
+  "fca0aa6fe5d4b4ee": "Gratis download · PDF · 2 pagina's",
   "fcff74cf3de471e7": "Uitlijnen",
+  "fd6fbc2b063a52c5": "Is er een gratis AI-nasynchronisatietool?",
   "fd95fdbeaea41d3f": "Via de catalogus beschikbare optie voor AMD-GPU's en compatibele ONNX-grafen",
   "fdc137aa9519a441": "Bronmedia",
+  "fe2adda3c8edb500": "Media worden naar een derde partij geüpload",
   "fe59f0da51464140": "Woordenlijst · 12 termen vergrendeld",
   "ff0abbcce5b9f0f9": "Terugvaloptie die ook compatibel is met oudere Intel-, AMD- en NVIDIA-hardware; modelondersteuning verschilt per stap.",
   "ff6fb67a9eeaeaff": "Uitvoering",
