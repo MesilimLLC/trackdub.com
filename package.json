@@ -26,6 +26,9 @@
     "build:sites-proxy": "node sites-proxy/build.mjs",
     "deploy:sites-proxy": "bun install --cwd sites-proxy --frozen-lockfile && cd sites-proxy && npx cf deploy",
     "test:sites-proxy": "node --test sites-proxy/proxy.test.mjs",
+    "build:docs-proxy": "node docs-proxy/build.mjs",
+    "deploy:docs-proxy": "bun install --cwd docs-proxy --frozen-lockfile && cd docs-proxy && npx cf deploy",
+    "test:docs-proxy": "node --test docs-proxy/proxy.test.mjs",
     "test:web-bot-auth": "bun test src/lib/web-bot-auth/web-bot-auth.test.ts"
   },
   "dependencies": {
