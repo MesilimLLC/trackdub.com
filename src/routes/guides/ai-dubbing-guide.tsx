@@ -496,9 +496,11 @@ function GuidePage() {
                 Pricing
               </Link>
               {" · "}
-              <Link to="/docs" className="underline underline-offset-4">
+              {/* Plain anchor: /docs is served by the docs-proxy Worker, so this must
+                  be a full document navigation, not a client-side route change. */}
+              <a href="/docs" className="underline underline-offset-4">
                 Docs
-              </Link>
+              </a>
             </p>
           </section>
 
