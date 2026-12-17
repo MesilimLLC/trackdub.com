@@ -4,6 +4,14 @@ export const PUBLISHED = "2026-07-01";
 export const MODIFIED = "2026-07-27";
 export const URL = "https://trackdub.com/guides/ai-dubbing-guide";
 export const OG_IMAGE = "https://trackdub.com/og-ai-dubbing-guide.png";
+// Social-card copy is translated in the loader with the same m() as the title,
+// so non-English pages don't show English social previews.
+export const SOCIAL_DESCRIPTION =
+  "A stage-by-stage guide to dubbing AI — ASR, translation, diarization, TTS, mix — and why local AI dubbing software beats black-box cloud services for serious work.";
+export const TWITTER_DESCRIPTION =
+  "Dubbing AI stage by stage — and why local AI video dubbing software beats black-box cloud pipelines.";
+export const OG_IMAGE_ALT =
+  "Dubbing AI in 2026 — a practical guide to local-first AI video dubbing";
 
 export const TOC: { id: string; label: string }[] = [
   { id: "what-is-dubbing-ai", label: msg("What is dubbing AI?") },

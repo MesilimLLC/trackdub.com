@@ -9,8 +9,11 @@ import {
   FAQS,
   MODIFIED,
   OG_IMAGE,
+  OG_IMAGE_ALT,
   PUBLISHED,
+  SOCIAL_DESCRIPTION,
   TITLE,
+  TWITTER_DESCRIPTION,
   URL,
 } from "@/components/guides/ai-dubbing-guide-data";
 
@@ -20,41 +23,36 @@ export const Route = createFileRoute("/guides/ai-dubbing-guide")({
     return {
       title: m(TITLE),
       description: m(DESCRIPTION),
+      socialDescription: m(SOCIAL_DESCRIPTION),
+      twitterDescription: m(TWITTER_DESCRIPTION),
+      imageAlt: m(OG_IMAGE_ALT),
       faqs: FAQS.map(({ q, a }) => ({ q: m(q), a: m(a) })),
     };
   },
   head: ({ loaderData }) => {
     const title = loaderData?.title ?? mFallback(TITLE);
     const description = loaderData?.description ?? mFallback(DESCRIPTION);
+    const socialDescription = loaderData?.socialDescription ?? mFallback(SOCIAL_DESCRIPTION);
+    const twitterDescription = loaderData?.twitterDescription ?? mFallback(TWITTER_DESCRIPTION);
+    const imageAlt = loaderData?.imageAlt ?? mFallback(OG_IMAGE_ALT);
     const faqs = loaderData?.faqs ?? FAQS.map(({ q, a }) => ({ q: mFallback(q), a: mFallback(a) }));
     return {
       meta: [
         { title },
         { name: "description", content: description },
         { property: "og:title", content: title },
-        {
-          property: "og:description",
-          content:
-            "A stage-by-stage guide to dubbing AI — ASR, translation, diarization, TTS, mix — and why local AI dubbing software beats black-box cloud services for serious work.",
-        },
+        { property: "og:description", content: socialDescription },
         { property: "og:type", content: "article" },
         { property: "og:url", content: URL },
         { property: "og:image", content: OG_IMAGE },
         { property: "og:image:width", content: "1200" },
         { property: "og:image:height", content: "630" },
-        {
-          property: "og:image:alt",
-          content: "Dubbing AI in 2026 — a practical guide to local-first AI video dubbing",
-        },
+        { property: "og:image:alt", content: imageAlt },
         { property: "article:published_time", content: PUBLISHED },
         { property: "article:modified_time", content: MODIFIED },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: title },
-        {
-          name: "twitter:description",
-          content:
-            "Dubbing AI stage by stage — and why local AI video dubbing software beats black-box cloud pipelines.",
-        },
+        { name: "twitter:description", content: twitterDescription },
         { name: "twitter:image", content: OG_IMAGE },
         { name: "robots", content: "index,follow" },
       ],

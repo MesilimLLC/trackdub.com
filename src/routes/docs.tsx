@@ -30,7 +30,14 @@ export const Route = createFileRoute("/docs")({
       // Keep the fragment (e.g. #manifest): the redirect destination is rebuilt
       // from searchStr, so the hash has to be appended explicitly.
       const hash = location.hash ? `#${location.hash}` : "";
-      throw redirect({ href: `/docs/${location.searchStr}${hash}`, replace: true });
+      // reloadDocument sends this as a full document request, so the Worker
+      // handles /docs/?query instead of the client router repeating the redirect
+      // (the router strips the trailing slash and lands on /docs again).
+      throw redirect({
+        href: `/docs/${location.searchStr}${hash}`,
+        replace: true,
+        reloadDocument: true,
+      });
     }
   },
   component: DocsPage,

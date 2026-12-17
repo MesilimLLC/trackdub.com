@@ -52,7 +52,7 @@ test("proxies the docs subdomain root to the Docs7 /docs path with the Docs7 Hos
     },
   });
 
-  assert.equal(upstreamRequest.url, `${ORIGIN}/docs`);
+  assert.equal(upstreamRequest.url, `${ORIGIN}/docs/`);
   assert.equal(upstreamRequest.headers.get("host"), "mesilimllc-trackdub.docs7.io");
   assert.equal(await response.text(), "<html>docs</html>");
 });
@@ -350,4 +350,38 @@ test("rewrites same-host http:// Docs7 redirects onto the docs subdomain", async
   });
 
   assert.equal(response.headers.get("location"), `${DOCS}/new`);
+});
+
+test("does not request bare /docs for the docs subdomain root", async () => {
+  const requested = [];
+  await proxyDocsRequest(new Request(`${DOCS}/`), {
+    fetchImpl: async (request) => {
+      requested.push(new URL(request.url).pathname);
+      return new Response("<html>docs</html>", { headers: { "content-type": "text/html" } });
+    },
+  });
+
+  assert.deepEqual(requested, ["/docs/"]);
+});
+
+test("does not loop when Docs7 redirects the docs root back onto itself", async () => {
+  // Docs7 answers /docs/ with a redirect to /docs. Rewriting that to the
+  // subdomain root would send the browser straight back to the Worker.
+  const response = await proxyDocsRequest(new Request(`${DOCS}/`), {
+    fetchImpl: async () => new Response(null, { status: 301, headers: { location: "/docs" } }),
+  });
+
+  assert.equal(response.status, 502);
+});
+
+test("does not loop on an absolute Docs7 redirect back to the same docs URL", async () => {
+  const response = await proxyDocsRequest(new Request(`${DOCS}/guides`), {
+    fetchImpl: async () =>
+      new Response(null, {
+        status: 301,
+        headers: { location: `${ORIGIN}/docs/guides` },
+      }),
+  });
+
+  assert.equal(response.status, 502);
 });
