@@ -790,7 +790,6 @@ function SectionRail() {
           const id = n.href.slice(1);
           const isActive = active === id;
           const isHovered = hovered === id;
-          const showTip = isHovered;
           return (
             <a
               key={id}
