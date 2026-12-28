@@ -7,12 +7,12 @@ This repository uses [opencode-review-threads](https://github.com/tonythethompso
 | File | Trigger | Purpose |
 |---|---|---|
 | `.github/workflows/opencode-review.yml` | `pull_request` (opened, reopened, synchronize, ready_for_review) | Posts one structured GitHub review per run: a short summary body plus inline, individually resolvable review threads, authored by `opencode-agent[bot]` |
-| `.github/workflows/opencode.yml` | PR conversation or review comments containing `/oc` / `/opencode`; `workflow_dispatch` with `prompt` | On-demand OpenCode agent. `/oc fix ...` prompts can edit code and push commits to the PR branch; `/oc autopilot` runs a merge-readiness pass (conflicts, unresolved threads, failing CI) |
+| `.github/workflows/opencode.yml` | PR review comments containing `/oc` / `/opencode`; `workflow_dispatch` with `prompt` | On-demand OpenCode agent. `/oc fix ...` prompts can edit code and push commits to the PR branch; `/oc autopilot` runs a merge-readiness pass (conflicts, unresolved threads, failing CI) |
 
 ## Gates
 
 - **Review:** same-repository PRs only (fork PRs receive no secrets), non-draft, author association `OWNER`/`MEMBER`/`COLLABORATOR`/`CONTRIBUTOR`, and neither the PR author nor the triggering actor may be a bot. A `model` input is an explicit opt-in bypass of the association check.
-- **Bot:** commenters must have `OWNER`/`MEMBER`/`COLLABORATOR`/`CONTRIBUTOR` association, and the triggering actor must not be a bot (bot-triggered runs cannot mint the OIDC/secrets the reusable call needs and fail at startup).
+- **Bot:** review commenters must have `OWNER`/`MEMBER`/`COLLABORATOR` association, and the triggering actor must not be a bot (bot-triggered runs cannot mint the OIDC/secrets the reusable call needs and fail at startup). Ordinary issue comments do not trigger the bot.
 
 ## Incremental reviews
 

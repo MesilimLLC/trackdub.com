@@ -2,19 +2,13 @@ name: Post-deploy smoke
 
 on:
   workflow_dispatch:
-  workflow_run:
-    workflows: [Workers Build]
-    types: [completed]
 
-permissions: {}
+permissions:
+  contents: read
 
 jobs:
   smoke:
     name: Verify production routing and CORS
-    if: >-
-      github.event_name == 'workflow_dispatch' ||
-      (github.event.workflow_run.conclusion == 'success' &&
-      github.event.workflow_run.head_branch == github.event.repository.default_branch)
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
