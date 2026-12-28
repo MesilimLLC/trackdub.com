@@ -1072,7 +1072,7 @@ function MotionToggle() {
 function Lead() {
   return (
     <section id="top" className="border-b border-border">
-      <div className="mx-auto w-full max-w-[1600px] px-6 py-12 sm:px-10 sm:py-9 lg:pb-8 lg:pt-9">
+      <div className="mx-auto w-full max-w-[1600px] px-6 py-12 sm:px-10 sm:py-9 lg:pb-8 lg:pt-9 xl:pl-gallery">
         <div className="grid items-start gap-12 lg:grid-cols-[minmax(0,0.78fr)_minmax(0,1.22fr)] lg:gap-10 xl:gap-14">
           <div>
             <CompanyAttribution className="mb-4" />
@@ -1726,7 +1726,7 @@ function PipelineFeature() {
 
   return (
     <section id="pipeline" data-reveal className="reveal border-b border-border">
-      <div className="mx-auto w-full max-w-[1600px] px-6 sm:px-10">
+      <div className="mx-auto w-full max-w-[1600px] px-6 sm:px-10 xl:pl-gallery">
         <div className="grid border-b border-border lg:grid-cols-[220px_320px_1fr]">
           <div className="flex items-center border-b border-border py-8 lg:border-b-0 lg:border-r lg:py-10">
             <span className="font-serif text-[112px] leading-[0.75] tracking-[-0.06em] text-[var(--burgundy)] sm:text-[150px]">

@@ -5,6 +5,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+/* Attached design system's gallery spacing reserves room for the desktop rail. */
+@theme {
+  --spacing-gallery: 240px;
+}
+
 /*
  * Self-hosted fonts — replaces the fonts.googleapis.com stylesheet + preconnects.
  * Same files Google serves (fetched directly from fonts.gstatic.com), just
