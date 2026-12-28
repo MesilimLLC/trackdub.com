@@ -43,3 +43,6 @@ dist-ssr
 /.dirac-cache
 Trackdub-Monorepo-Archive/
 /.freebuff
+
+# Lovable sandbox workspace directory
+.workspace/
