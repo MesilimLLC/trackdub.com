@@ -1,4 +1,5 @@
 [[libraries]]
-project_id = "62c4f6d1-8fbb-40e4-ab76-f314da70a2dd"
-version = "1.1.0"
-slug = "design-system-studio-95f532"
+  name = "Design System Studio"
+  project_id = "62c4f6d1-8fbb-40e4-ab76-f314da70a2dd"
+  slug = "design-system-studio-95f532"
+  version = "1.1.0"
