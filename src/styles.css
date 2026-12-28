@@ -5,9 +5,13 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Attached design system's gallery spacing reserves room for the desktop rail. */
+/* Compose the attached system's hero and inset steps for compact rail clearance. */
 @theme {
-  --spacing-gallery: 240px;
+  --spacing-hero: 96px;
+  --spacing-inset: 16px;
+}
+@theme inline {
+  --spacing-rail-clearance: calc(var(--spacing-hero) + var(--spacing-hero) + var(--spacing-inset));
 }
 
 /*
