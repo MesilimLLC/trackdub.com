@@ -1,0 +1,27 @@
+/* Typography-only trial: use the attached Booth display face without importing
+   its surface recipes. Existing chapter colors and display sizes are retained. */
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 600; font-display: swap; src: url("./design-system/design-system-studio-95f532/assets/fonts/barlow-condensed-600.ttf") format("truetype"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 700; font-display: swap; src: url("./design-system/design-system-studio-95f532/assets/fonts/barlow-condensed-700.ttf") format("truetype"); }
+
+@theme inline {
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+h1,
+h2,
+h3,
+.trial-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: normal;
+}
+
+.type-trial-label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.024em;
+}

@@ -24,7 +24,7 @@ export function SectionNumber({ n, label }: { n: string; label: string }) {
           {n}
         </span>
         <span className="h-6 w-px self-center bg-border" aria-hidden />
-        <span className="font-serif text-[20px] leading-tight tracking-tight text-foreground sm:text-[24px]">
+        <span className="type-trial-label text-[20px] leading-tight tracking-tight text-foreground sm:text-[24px]">
           {label}
         </span>
       </div>

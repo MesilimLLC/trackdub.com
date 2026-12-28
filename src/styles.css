@@ -1,5 +1,6 @@
 @import "tailwindcss" source(none);
 @import "tw-animate-css";
+@import "./typography-trial.css";
 @source "../src";
 
 @custom-variant dark (&:is(.dark *));

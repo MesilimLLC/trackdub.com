@@ -1,5 +1,7 @@
 # Current work
 
+- [x] Apply and verify a Barlow Condensed typography trial while preserving chapter colors and branding.
+
 - [x] Restore and verify the approved cream, burgundy, rust, and ink chapter panes while preserving the uploaded logo.
 
 - [x] Set up the attached design system theme and shared controls while retaining approved website branding.
