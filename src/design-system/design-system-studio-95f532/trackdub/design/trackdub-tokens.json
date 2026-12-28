@@ -1,0 +1,281 @@
+{
+  "name": "Trackdub",
+  "appearance": "Booth default; Editorial opt-in",
+  "color": {
+    "background": {
+      "value": "#170909",
+      "role": "Oxblood ground behind everything"
+    },
+    "card": {
+      "value": "#261010",
+      "role": "Raised surface: cards, selected rows"
+    },
+    "input": {
+      "value": "#2e1414",
+      "role": "Text fields"
+    },
+    "secondary": {
+      "value": "#341818",
+      "role": "Quiet fills, pressed states, a lane that is waiting"
+    },
+    "muted": {
+      "value": "#341818",
+      "role": "Same as secondary; skeletons and placeholders"
+    },
+    "border": {
+      "value": "#3d1f1f",
+      "role": "Hairline separators"
+    },
+    "foreground": {
+      "value": "#f6ead6",
+      "role": "Cream ink: main text, anything settled"
+    },
+    "mutedForeground": {
+      "value": "#c9ae9a",
+      "role": "Sand ink: secondary text, captions"
+    },
+    "accent": {
+      "value": "#ff7a1a",
+      "role": "Signal orange: only what needs you, plus TRACK in the wordmark and text links"
+    },
+    "primary": {
+      "value": "#c2410c",
+      "role": "Burnt orange: fill of the one main button"
+    },
+    "primaryForeground": {
+      "value": "#ffffff",
+      "role": "Label on the main button"
+    },
+    "destructive": {
+      "value": "#ff6b5e",
+      "role": "Coral: delete and errors"
+    },
+    "destructiveForeground": {
+      "value": "#1f0a05",
+      "role": "Label on a destructive fill"
+    }
+  },
+  "font": {
+    "display": {
+      "family": "Barlow Condensed",
+      "weights": {
+        "semi": 600,
+        "bold": 700
+      },
+      "case": "uppercase",
+      "fallback": "'Arial Narrow', sans-serif"
+    },
+    "body": {
+      "family": "IBM Plex Sans",
+      "fallback": "-apple-system, 'Segoe UI', Roboto, sans-serif"
+    },
+    "editorial": {
+      "family": "Instrument Serif",
+      "weights": [
+        400
+      ]
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "weights": [
+        400,
+        500
+      ]
+    }
+  },
+  "type": {
+    "displayHero": {
+      "font": "display",
+      "weight": 700,
+      "size": 44,
+      "lineHeight": 46
+    },
+    "wordmark": {
+      "font": "display",
+      "weight": 700,
+      "size": 28,
+      "lineHeight": 34,
+      "letterSpacing": "0.054em"
+    },
+    "displayTitle": {
+      "font": "display",
+      "weight": 700,
+      "size": 22,
+      "lineHeight": 26
+    },
+    "label": {
+      "font": "display",
+      "weight": 600,
+      "size": 17,
+      "letterSpacing": "0.024em"
+    },
+    "labelSmall": {
+      "font": "display",
+      "weight": 600,
+      "size": 15,
+      "letterSpacing": "0.027em"
+    },
+    "body": {
+      "font": "body",
+      "weight": 400,
+      "size": 17
+    },
+    "bodyStrong": {
+      "font": "body",
+      "weight": 600,
+      "size": 17
+    },
+    "secondary": {
+      "font": "body",
+      "weight": 400,
+      "size": 15
+    },
+    "caption": {
+      "font": "body",
+      "weight": 400,
+      "size": 13
+    }
+  },
+  "space": {
+    "inline": 4,
+    "stack": 8,
+    "item": 12,
+    "inset": 16,
+    "margin": 20,
+    "group": 32,
+    "pause": 48,
+    "hero": 96
+  },
+  "radius": {
+    "control": 12,
+    "card": 22,
+    "hero": 28,
+    "lane": 3,
+    "editorial": "0.25rem"
+  },
+  "size": {
+    "minTarget": 44,
+    "hairline": 1,
+    "laneBar": 6,
+    "readableWidth": 640
+  },
+  "motion": {
+    "press": {
+      "duration": 240,
+      "use": "Buttons, toggles, small state changes"
+    },
+    "card": {
+      "duration": 400,
+      "use": "Cards, sheets, expanding parts"
+    },
+    "screen": {
+      "duration": 550,
+      "use": "Whole-screen entrances"
+    },
+    "easing": "critically damped spring (no bounce); CSS stand-in cubic-bezier(0.2, 0.8, 0.2, 1)",
+    "entrance": {
+      "rise": 16,
+      "stagger": 45,
+      "maxStaggered": 6,
+      "fade": 120
+    },
+    "reducedMotion": "No movement; state changes apply at once"
+  },
+  "lanes": {
+    "order": [
+      "Transcript",
+      "Translation",
+      "Voice",
+      "Mix"
+    ],
+    "state": {
+      "done": {
+        "color": "#f6ead6",
+        "word": "Done"
+      },
+      "fix": {
+        "color": "#ff7a1a",
+        "word": "Needs you"
+      },
+      "ready": {
+        "color": "#f6ead673",
+        "word": "Ready"
+      },
+      "waiting": {
+        "color": "#341818",
+        "word": "Waiting"
+      }
+    }
+  },
+  "wordmark": {
+    "text": "TRACKDUB",
+    "parts": [
+      {
+        "text": "TRACK",
+        "color": "#ff7a1a"
+      },
+      {
+        "text": "DUB",
+        "color": "#f6ead6"
+      }
+    ],
+    "font": "Barlow Condensed 700",
+    "letterSpacing": "0.054em",
+    "lineHeight": 1.21,
+    "ground": "#170909"
+  },
+  "mark": {
+    "asset": "src/assets/logos/trackdub-app-logo.svg",
+    "artwork": "Approved transparent close-up Dub loop; preserve unchanged",
+    "shape": "rounded square"
+  },
+  "editorialPalette": {
+    "paper": {
+      "value": "oklch(0.955 0.024 78)",
+      "role": "Editorial paper palette anchor"
+    },
+    "paper-2": {
+      "value": "oklch(0.915 0.032 74)",
+      "role": "Editorial paper-2 palette anchor"
+    },
+    "ink-raw": {
+      "value": "oklch(0.14 0.028 45)",
+      "role": "Editorial ink-raw palette anchor"
+    },
+    "ash": {
+      "value": "oklch(0.215 0.028 46)",
+      "role": "Editorial ash palette anchor"
+    },
+    "burgundy": {
+      "value": "oklch(0.32 0.115 32)",
+      "role": "Editorial burgundy palette anchor"
+    },
+    "rust": {
+      "value": "oklch(0.44 0.14 42)",
+      "role": "Editorial rust palette anchor"
+    },
+    "amber": {
+      "value": "oklch(0.74 0.17 62)",
+      "role": "Editorial amber palette anchor"
+    },
+    "gold": {
+      "value": "oklch(0.86 0.15 82)",
+      "role": "Editorial gold palette anchor"
+    },
+    "cream": {
+      "value": "oklch(0.965 0.024 78)",
+      "role": "Editorial cream palette anchor"
+    }
+  },
+  "surfaceModes": {
+    "default": "booth",
+    "editorial": [
+      "paper",
+      "cream",
+      "burgundy",
+      "rust",
+      "ink",
+      "ash"
+    ]
+  }
+}

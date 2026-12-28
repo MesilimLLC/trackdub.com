@@ -1,0 +1,509 @@
+/*
+ * Tailwind v4 entry: config lives here, with no tailwind.config.js or PostCSS plugin.
+ * - Keep every @import in this top block, above @theme and the rest of the file. Install an
+ *   npm package before @importing its CSS. Never @import a remote URL (web fonts, CDN CSS): the
+ *   build resolves @import from the filesystem. Load those with a <link> in the head() of
+ *   src/routes/__root.tsx and name the family in a --font-* token in @theme inline below.
+ */
+@import "tw-animate-css";
+
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/ibm-plex-sans-400.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("../assets/fonts/ibm-plex-sans-500.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("../assets/fonts/ibm-plex-sans-600.woff2") format("woff2"); }
+@font-face { font-family: "IBM Plex Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/ibm-plex-sans-700.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/instrument-serif-400.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 400; font-display: swap; src: url("../assets/fonts/jetbrains-mono-400.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-style: normal; font-weight: 500; font-display: swap; src: url("../assets/fonts/jetbrains-mono-500.woff2") format("woff2"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 600; font-display: swap; src: url("../assets/fonts/barlow-condensed-600.ttf") format("truetype"); }
+@font-face { font-family: "Barlow Condensed"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/barlow-condensed-700.ttf") format("truetype"); }
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The design lives in this file: oklch color tokens on the shadcn variables
+ * (--background, --foreground, --primary, --secondary, --muted, --accent, ...) plus
+ * new tokens as needed, font tokens, and custom styles and animations.
+ * --popover colours dropdown, select, menu and popover panels and follows --card;
+ * --accent colours their highlighted item.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-lane-done: var(--lane-done);
+  --color-lane-fix: var(--lane-fix);
+  --color-lane-ready: var(--lane-ready);
+  --color-lane-waiting: var(--lane-waiting);
+  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-attention: var(--attention);
+  --color-decoration: var(--decoration);
+  --color-link: var(--link);
+  --color-control-border: var(--control-border);
+  --color-overlay: var(--overlay);
+  --color-action-hover: var(--action-hover);
+  --radius-control: var(--corner-control);
+  --radius-card: var(--corner-card);
+  --radius-hero: var(--corner-hero);
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Trackdub scales. Use only these steps for spacing, corners and motion. */
+@theme {
+  --spacing-inline: 4px;
+  --spacing-stack: 8px;
+  --spacing-item: 12px;
+  --spacing-inset: 16px;
+  --spacing-margin: 20px;
+  --spacing-group: 32px;
+  --spacing-pause: 48px;
+  --spacing-hero: 96px;
+  --spacing-target: 44px;
+  --spacing-mark: 64px;
+
+  --radius-lane: 3px;
+  --radius-editorial: 0.25rem;
+  --spacing-icon: 20px;
+  --spacing-lane-label: 96px;
+  --spacing-lane-state: 80px;
+  --spacing-lane-bar: 6px;
+  --spacing-gallery: 240px;
+  --spacing-specimen: 192px;
+  --spacing-textarea: 96px;
+  --spacing-menu: 128px;
+  --spacing-submenu: 192px;
+  --spacing-command: 320px;
+  --spacing-hairline: 1px;
+  --spacing-stroke: 2px;
+  --text-title: 22px;
+  --text-heading: 28px;
+  --radius-indicator: 3px;
+  --text-body: 17px;
+  --text-secondary: 15px;
+  --text-caption: 13px;
+
+  --container-readable: 640px;
+  --container-library: 1120px;
+
+  --ease-td: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/*
+ * Trackdub is dark only: one palette on :root, no light theme.
+ * Hex source values are in src/design/trackdub-tokens.json.
+ */
+:root, [data-surface="booth"] {
+  color-scheme: dark;
+  --radius: 12px;
+  --corner-control: 12px;
+  --corner-card: 22px;
+  --corner-hero: 28px;
+  --attention: var(--accent);
+  --decoration: var(--amber);
+  --link: var(--accent);
+  --control-border: var(--muted-foreground);
+  --overlay: color-mix(in oklab, var(--background) 80%, transparent);
+  --skeleton-width-default: 70%;
+  --sidebar-width-default: 256px;
+  --sidebar-width-mobile: 288px;
+  --sidebar-width-icon-default: 48px;
+  --action-hover: var(--secondary);
+
+  --background: oklch(0.1614 0.0251 20.18); /* #170909 oxblood ground */
+  --foreground: oklch(0.9412 0.0295 80.66); /* #f6ead6 cream ink */
+  --card: oklch(0.2061 0.037 20.77); /* #261010 raised surface */
+  --card-foreground: var(--foreground);
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --primary: oklch(0.5534 0.1739 38.4); /* #c2410c burnt orange: main button fill */
+  --primary-foreground: oklch(1 0 0); /* #ffffff */
+  --secondary: oklch(0.2492 0.045 20.79); /* #341818 quiet fills, pressed states */
+  --secondary-foreground: var(--foreground);
+  --muted: var(--secondary);
+  --muted-foreground: oklch(0.769 0.042 58.61); /* #c9ae9a sand ink */
+  --accent: oklch(0.7236 0.1868 48.9); /* #ff7a1a signal orange: what needs you */
+  --accent-foreground: var(--background);
+  --destructive: oklch(0.7094 0.1831 27.67); /* #ff6b5e coral */
+  --destructive-foreground: oklch(0.1772 0.0386 36.88); /* #1f0a05 */
+  --border: oklch(0.2802 0.0468 20.45); /* #3d1f1f hairline */
+  --input: oklch(0.2296 0.0426 20.92); /* #2e1414 text fields */
+  --ring: var(--accent);
+
+  --lane-done: var(--foreground);
+  --lane-fix: var(--accent);
+  --lane-ready: color-mix(in oklab, var(--foreground) 45%, transparent);
+  --lane-waiting: var(--secondary);
+
+  --tempo-press: 240ms;
+  --tempo-card: 400ms;
+  --tempo-screen: 550ms;
+
+  --chart-1: var(--accent);
+  --chart-2: var(--foreground);
+  --chart-3: var(--primary);
+  --chart-4: var(--muted-foreground);
+  --chart-5: var(--destructive);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--secondary);
+  --sidebar-accent-foreground: var(--foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: 1.4;
+  }
+}
+
+/* Type styles. Barlow Condensed is always capitals; everything read or tapped is the system font. */
+@utility type-hero {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(44px, 9vw, 64px);
+  line-height: calc(46 / 44);
+  text-transform: uppercase;
+}
+@utility type-wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 28px;
+  line-height: calc(34 / 28);
+  letter-spacing: 0.054em;
+  text-transform: uppercase;
+}
+@utility type-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 26px;
+  text-transform: uppercase;
+}
+@utility type-label {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-body);
+  line-height: 1.2;
+  letter-spacing: 0.024em;
+  text-transform: uppercase;
+}
+@utility type-label-sm {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--text-secondary);
+  line-height: 1.2;
+  letter-spacing: 0.027em;
+  text-transform: uppercase;
+}
+@utility type-body {
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.4;
+}
+@utility type-secondary {
+  font-family: var(--font-sans);
+  font-size: var(--text-secondary);
+  line-height: 1.4;
+  color: var(--muted-foreground);
+}
+@utility type-caption {
+  font-family: var(--font-sans);
+  font-size: var(--text-caption);
+  line-height: 1.4;
+  color: var(--muted-foreground);
+}
+
+/* Lane bar: 6 high, radius 3. Colour it with bg-lane-done / -fix / -ready / -waiting. */
+@utility lane-bar {
+  height: var(--spacing-lane-bar);
+  border-radius: var(--radius-lane);
+  background-color: var(--lane-waiting);
+  transition: background-color var(--tempo-press) var(--ease-td);
+}
+
+/* Lay over a picture so titles sit on oxblood, not on the photo. */
+@utility scrim-ground {
+  background-image: linear-gradient(
+    to bottom,
+    transparent 35%,
+    color-mix(in oklab, var(--background) 80%, transparent) 80%,
+    var(--background) 100%
+  );
+}
+
+/* First-view entrance: rise 16, 45ms apart (set --rise-index 0 to 5), opaque within 120ms. */
+@utility rise-in {
+  animation:
+    td-rise var(--tempo-screen) var(--ease-td) both,
+    td-fade 120ms linear both;
+  animation-delay: calc(var(--rise-index, 0) * 45ms);
+}
+@keyframes td-rise {
+  from {
+    transform: translateY(16px);
+  }
+}
+@keyframes td-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Shared Autumn Harvest anchors: never substitute these for attention states. */
+:root {
+  --paper: oklch(0.955 0.024 78);
+  --paper-2: oklch(0.915 0.032 74);
+  --ink-raw: oklch(0.14 0.028 45);
+  --ash: oklch(0.215 0.028 46);
+  --burgundy: oklch(0.32 0.115 32);
+  --rust: oklch(0.44 0.14 42);
+  --amber: oklch(0.74 0.17 62);
+  --gold: oklch(0.86 0.15 82);
+  --cream: oklch(0.965 0.024 78);
+}
+
+[data-surface="editorial"][data-chapter="paper"], [data-surface="editorial"]:not([data-chapter]) {
+  color-scheme: light;
+  --background: var(--paper); --foreground: var(--ink-raw);
+  --card: var(--paper-2); --card-foreground: var(--ink-raw);
+  --popover: var(--paper-2); --popover-foreground: var(--ink-raw);
+  --secondary: var(--paper-2); --secondary-foreground: var(--ink-raw);
+  --muted: var(--paper-2); --muted-foreground: var(--ink-raw);
+  --input: var(--paper-2); --control-border: var(--ink-raw);
+  --border: color-mix(in oklch, var(--ink-raw) 30%, var(--paper) 70%);
+  --primary: var(--burgundy); --primary-foreground: var(--paper);
+  --action-hover: var(--rust);
+  --accent: var(--burgundy);
+  --accent-foreground: var(--paper); --link: var(--accent);
+  --decoration: var(--amber);
+  --attention: var(--burgundy);
+  --destructive: var(--burgundy);
+  --destructive-foreground: var(--paper); --ring: var(--ink-raw);
+  --overlay: color-mix(in oklab, var(--ink-raw) 80%, transparent);
+  --radius: var(--radius-editorial);
+  --corner-control: var(--radius-editorial); --corner-card: var(--radius-editorial); --corner-hero: var(--radius-editorial);
+  --lane-done: var(--ink-raw); --lane-fix: var(--attention);
+  --lane-ready: color-mix(in oklab, var(--ink-raw) 45%, transparent); --lane-waiting: var(--border);
+  --sidebar: var(--paper-2); --sidebar-foreground: var(--ink-raw); --sidebar-primary: var(--burgundy); --sidebar-primary-foreground: var(--paper);
+  --sidebar-accent: var(--paper-2); --sidebar-accent-foreground: var(--ink-raw); --sidebar-border: var(--border); --sidebar-ring: var(--ring);
+  --chart-1: var(--ink-raw); --chart-2: var(--accent); --chart-3: var(--decoration); --chart-4: var(--muted-foreground); --chart-5: var(--destructive);
+  background-color: var(--background); color: var(--foreground);
+}
+
+[data-surface="editorial"][data-chapter="cream"] {
+  color-scheme: light;
+  --background: color-mix(in oklch, var(--paper) 88%, var(--gold) 12%); --foreground: var(--ink-raw);
+  --card: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --card-foreground: var(--ink-raw);
+  --popover: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --popover-foreground: var(--ink-raw);
+  --secondary: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --secondary-foreground: var(--ink-raw);
+  --muted: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --muted-foreground: var(--ink-raw);
+  --input: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --control-border: var(--ink-raw);
+  --border: color-mix(in oklch, var(--ink-raw) 30%, color-mix(in oklch, var(--paper) 88%, var(--gold) 12%) 70%);
+  --primary: var(--burgundy); --primary-foreground: var(--paper);
+  --action-hover: var(--rust);
+  --accent: var(--burgundy);
+  --accent-foreground: var(--paper); --link: var(--accent);
+  --decoration: var(--amber);
+  --attention: var(--burgundy);
+  --destructive: var(--burgundy);
+  --destructive-foreground: var(--paper); --ring: var(--ink-raw);
+  --overlay: color-mix(in oklab, var(--ink-raw) 80%, transparent);
+  --radius: var(--radius-editorial);
+  --corner-control: var(--radius-editorial); --corner-card: var(--radius-editorial); --corner-hero: var(--radius-editorial);
+  --lane-done: var(--ink-raw); --lane-fix: var(--attention);
+  --lane-ready: color-mix(in oklab, var(--ink-raw) 45%, transparent); --lane-waiting: var(--border);
+  --sidebar: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --sidebar-foreground: var(--ink-raw); --sidebar-primary: var(--burgundy); --sidebar-primary-foreground: var(--paper);
+  --sidebar-accent: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%); --sidebar-accent-foreground: var(--ink-raw); --sidebar-border: var(--border); --sidebar-ring: var(--ring);
+  --chart-1: var(--ink-raw); --chart-2: var(--accent); --chart-3: var(--decoration); --chart-4: var(--muted-foreground); --chart-5: var(--destructive);
+  background-color: var(--background); color: var(--foreground);
+}
+
+[data-surface="editorial"][data-chapter="burgundy"] {
+  color-scheme: dark;
+  --background: var(--burgundy); --foreground: var(--cream);
+  --card: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --card-foreground: var(--cream);
+  --popover: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --popover-foreground: var(--cream);
+  --secondary: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --secondary-foreground: var(--cream);
+  --muted: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --muted-foreground: var(--cream);
+  --input: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --control-border: var(--cream);
+  --border: color-mix(in oklch, var(--cream) 30%, var(--burgundy) 70%);
+  --primary: var(--cream); --primary-foreground: var(--ink-raw);
+  --action-hover: var(--paper-2);
+  --accent: var(--gold);
+  --accent-foreground: var(--ink-raw); --link: var(--accent);
+  --decoration: var(--gold);
+  --attention: var(--gold);
+  --destructive: var(--cream);
+  --destructive-foreground: var(--ink-raw); --ring: var(--cream);
+  --overlay: color-mix(in oklab, var(--ink-raw) 80%, transparent);
+  --radius: var(--radius-editorial);
+  --corner-control: var(--radius-editorial); --corner-card: var(--radius-editorial); --corner-hero: var(--radius-editorial);
+  --lane-done: var(--cream); --lane-fix: var(--attention);
+  --lane-ready: color-mix(in oklab, var(--cream) 45%, transparent); --lane-waiting: var(--border);
+  --sidebar: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --sidebar-foreground: var(--cream); --sidebar-primary: var(--cream); --sidebar-primary-foreground: var(--ink-raw);
+  --sidebar-accent: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%); --sidebar-accent-foreground: var(--cream); --sidebar-border: var(--border); --sidebar-ring: var(--ring);
+  --chart-1: var(--cream); --chart-2: var(--accent); --chart-3: var(--decoration); --chart-4: var(--muted-foreground); --chart-5: var(--destructive);
+  background-color: var(--background); color: var(--foreground);
+}
+
+[data-surface="editorial"][data-chapter="rust"] {
+  color-scheme: dark;
+  --background: color-mix(in oklch, var(--ash) 78%, var(--rust) 22%); --foreground: var(--cream);
+  --card: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --card-foreground: var(--cream);
+  --popover: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --popover-foreground: var(--cream);
+  --secondary: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --secondary-foreground: var(--cream);
+  --muted: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --muted-foreground: var(--cream);
+  --input: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --control-border: var(--cream);
+  --border: color-mix(in oklch, var(--cream) 30%, color-mix(in oklch, var(--ash) 78%, var(--rust) 22%) 70%);
+  --primary: var(--cream); --primary-foreground: var(--ink-raw);
+  --action-hover: var(--paper-2);
+  --accent: var(--gold);
+  --accent-foreground: var(--ink-raw); --link: var(--accent);
+  --decoration: var(--gold);
+  --attention: var(--gold);
+  --destructive: var(--cream);
+  --destructive-foreground: var(--ink-raw); --ring: var(--cream);
+  --overlay: color-mix(in oklab, var(--ink-raw) 80%, transparent);
+  --radius: var(--radius-editorial);
+  --corner-control: var(--radius-editorial); --corner-card: var(--radius-editorial); --corner-hero: var(--radius-editorial);
+  --lane-done: var(--cream); --lane-fix: var(--attention);
+  --lane-ready: color-mix(in oklab, var(--cream) 45%, transparent); --lane-waiting: var(--border);
+  --sidebar: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --sidebar-foreground: var(--cream); --sidebar-primary: var(--cream); --sidebar-primary-foreground: var(--ink-raw);
+  --sidebar-accent: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%); --sidebar-accent-foreground: var(--cream); --sidebar-border: var(--border); --sidebar-ring: var(--ring);
+  --chart-1: var(--cream); --chart-2: var(--accent); --chart-3: var(--decoration); --chart-4: var(--muted-foreground); --chart-5: var(--destructive);
+  background-color: var(--background); color: var(--foreground);
+}
+
+[data-surface="editorial"][data-chapter="ink"] {
+  color-scheme: dark;
+  --background: var(--ink-raw); --foreground: var(--cream);
+  --card: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --card-foreground: var(--cream);
+  --popover: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --popover-foreground: var(--cream);
+  --secondary: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --secondary-foreground: var(--cream);
+  --muted: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --muted-foreground: var(--cream);
+  --input: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --control-border: var(--cream);
+  --border: color-mix(in oklch, var(--cream) 30%, var(--ink-raw) 70%);
+  --primary: var(--cream); --primary-foreground: var(--ink-raw);
+  --action-hover: var(--paper-2);
+  --accent: var(--gold);
+  --accent-foreground: var(--ink-raw); --link: var(--accent);
+  --decoration: var(--gold);
+  --attention: var(--gold);
+  --destructive: var(--cream);
+  --destructive-foreground: var(--ink-raw); --ring: var(--cream);
+  --overlay: color-mix(in oklab, var(--ink-raw) 80%, transparent);
+  --radius: var(--radius-editorial);
+  --corner-control: var(--radius-editorial); --corner-card: var(--radius-editorial); --corner-hero: var(--radius-editorial);
+  --lane-done: var(--cream); --lane-fix: var(--attention);
+  --lane-ready: color-mix(in oklab, var(--cream) 45%, transparent); --lane-waiting: var(--border);
+  --sidebar: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --sidebar-foreground: var(--cream); --sidebar-primary: var(--cream); --sidebar-primary-foreground: var(--ink-raw);
+  --sidebar-accent: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%); --sidebar-accent-foreground: var(--cream); --sidebar-border: var(--border); --sidebar-ring: var(--ring);
+  --chart-1: var(--cream); --chart-2: var(--accent); --chart-3: var(--decoration); --chart-4: var(--muted-foreground); --chart-5: var(--destructive);
+  background-color: var(--background); color: var(--foreground);
+}
+
+[data-surface="editorial"][data-chapter="ash"] {
+  color-scheme: dark;
+  --background: var(--ash); --foreground: var(--cream);
+  --card: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --card-foreground: var(--cream);
+  --popover: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --popover-foreground: var(--cream);
+  --secondary: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --secondary-foreground: var(--cream);
+  --muted: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --muted-foreground: var(--cream);
+  --input: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --control-border: var(--cream);
+  --border: color-mix(in oklch, var(--cream) 30%, var(--ash) 70%);
+  --primary: var(--cream); --primary-foreground: var(--ink-raw);
+  --action-hover: var(--paper-2);
+  --accent: var(--gold);
+  --accent-foreground: var(--ink-raw); --link: var(--accent);
+  --decoration: var(--gold);
+  --attention: var(--gold);
+  --destructive: var(--cream);
+  --destructive-foreground: var(--ink-raw); --ring: var(--cream);
+  --overlay: color-mix(in oklab, var(--ink-raw) 80%, transparent);
+  --radius: var(--radius-editorial);
+  --corner-control: var(--radius-editorial); --corner-card: var(--radius-editorial); --corner-hero: var(--radius-editorial);
+  --lane-done: var(--cream); --lane-fix: var(--attention);
+  --lane-ready: color-mix(in oklab, var(--cream) 45%, transparent); --lane-waiting: var(--border);
+  --sidebar: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --sidebar-foreground: var(--cream); --sidebar-primary: var(--cream); --sidebar-primary-foreground: var(--ink-raw);
+  --sidebar-accent: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%); --sidebar-accent-foreground: var(--cream); --sidebar-border: var(--border); --sidebar-ring: var(--ring);
+  --chart-1: var(--cream); --chart-2: var(--accent); --chart-3: var(--decoration); --chart-4: var(--muted-foreground); --chart-5: var(--destructive);
+  background-color: var(--background); color: var(--foreground);
+}
+
+@utility type-editorial { font-family: var(--font-serif); font-size: clamp(44px, 9vw, 64px); line-height: calc(46 / 44); font-weight: 400; }
+@utility type-mono { font-family: var(--font-mono); font-size: var(--text-caption); line-height: 1.4; }
+@utility type-editorial-wordmark { font-family: var(--font-serif); font-size: 28px; line-height: calc(34 / 28); letter-spacing: -0.035em; }
+@utility specimen-focus { outline: 2px solid var(--ring); outline-offset: 2px; }
+@utility specimen-hover { background-color: var(--secondary); }
+@utility specimen-active { background-color: var(--secondary); }
+
+@utility text-secondary-size { font-size: var(--text-secondary); }

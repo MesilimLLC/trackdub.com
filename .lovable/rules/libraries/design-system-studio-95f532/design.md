@@ -7,7 +7,7 @@
 
 A dubbing booth: an oxblood ground, cream ink, and signal orange for what needs you.
 Taken from the Trackdub mobile app and written so it applies to any screen: web, desktop or phone.
-Exact values are in `src/design/trackdub-tokens.json`; the same values as CSS tokens are in `src/styles.css`.
+Exact values are in `src/trackdub/design/trackdub-tokens.json`; the same values as CSS tokens are in `src/trackdub/styles.css`.
 
 ## The idea
 
@@ -25,11 +25,11 @@ Cream means settled. Orange means it needs you. Nothing else competes for attent
 - Never recolour the halves, swap them, add a space, or set it in lower case.
 - In running text write "Trackdub".
 
-**Mark:** the official supplied Dub loop artwork in `src/assets/logos/trackdub-app-logo.svg`. Used as the app icon and wherever the wordmark does not fit. Preserve the original artwork, colours, gradients and proportions unchanged; do not redraw it as T and D letters. The artwork's embedded values are an exception to UI token rules. The browser icon uses the same original SVG.
+**Mark:** the approved transparent close-up Dub loop artwork in `src/assets/logos/trackdub-app-logo.svg`. Used as the app icon and wherever the wordmark does not fit. Preserve the original artwork, colours, gradients and proportions unchanged; do not redraw it as T and D letters. The artwork's embedded values are an exception to UI token rules. The browser icon uses the same original SVG.
 
 ## Colour
 
-Dark only. There is no light theme.
+Booth is dark-only. Editorial is opt-in for marketing; see the shared surface rules below.
 
 | Token | Value | Use |
 | --- | --- | --- |
@@ -64,14 +64,14 @@ Rules:
 | Display title | Barlow Condensed 700 | 22 / 26 | Capitals |
 | Label | Barlow Condensed 600 | 17 | Capitals, spacing 0.024em: lane names |
 | Small label | Barlow Condensed 600 | 15 | Capitals, spacing 0.027em |
-| Body | System font 400 | 17 | Strong is 600 |
-| Secondary | System font 400 | 15 | Sand ink |
-| Caption | System font 400 | 13 | Sand ink |
+| Body | IBM Plex Sans 400 | 17 | Strong is 600 |
+| Secondary | IBM Plex Sans 400 | 15 | Sand ink |
+| Caption | IBM Plex Sans 400 | 13 | Sand ink |
 
 Rules:
 
 1. **Barlow Condensed is always capitals** and only for titles, lane names and the wordmark: track-sheet lettering.
-2. **Everything you read or tap is the system font**, sentence case. No capitals in buttons or body text.
+2. **Everything you read or tap is IBM Plex Sans with system-font fallback**, sentence case. No capitals in buttons or body text.
 3. Emphasis comes from weight (600) or colour (cream against sand), never from italics or underlines.
 4. On larger screens the hero may grow, but keep the 44:46 size-to-line ratio and the two-line limit.
 
@@ -136,7 +136,22 @@ Everything above is already set up. Use these instead of raw values.
 - **Corners:** `rounded-control`, `rounded-card`, `rounded-hero`, `rounded-lane`.
 - **Motion:** `duration-(--tempo-press)`, `duration-(--tempo-card)`, `duration-(--tempo-screen)` with `ease-td`. `rise-in` with `--rise-index` 0 to 5 for a first-view entrance.
 - **Pictures:** lay `scrim-ground` over a picture.
-- **Parts:** `Wordmark` and `Mark` in `src/components/trackdub`, `LaneStrip` and `LaneSheet` in `src/components/trackdub/lanes.tsx`, lane order and state words in `src/lib/lanes.ts`. `Button` (default = the one main button, `secondary` = tint, `link` = accent text, `destructive`), `Input` and `Card` in `src/components/ui` already follow these rules.
+- **Parts:** `Wordmark` and `Mark` in `src/trackdub/components/trackdub`, `LaneStrip` and `LaneSheet` in `src/components/trackdub/lanes.tsx`, lane order and state words in `src/trackdub/lib/lanes.ts`. `Button` (default = the one main button, `secondary` = tint, `link` = accent text, `destructive`), `Input` and `Card` in `src/components/ui` already follow these rules.
+
+
+## Shared surfaces: Booth and Editorial
+
+Booth remains the default; the rules above describe its workspace treatment. Editorial is opt-in for the marketing story and does not restore the removed deep-red Booth token. Use `Surface` to select the mode and chapter; its React context carries the recipe into library overlays. Nested Booth surfaces restore their own palette.
+
+Editorial preserves Workflow Studio's exact Autumn Harvest anchors and chapter recipes: paper, gold-tinted cream, burgundy, rust (an ash/rust blend), ink and ash. Read values from the token JSON and source theme. Each pane maps the same background, foreground, card, input, border, action, link, attention and focus roles. Body and secondary text must be at least 4.5:1 on their intended surfaces; visible control boundaries and focus indicators need 3:1.
+
+Use IBM Plex Sans for body and controls in both modes, JetBrains Mono for technical labels, Instrument Serif for Editorial headings and the sentence-case `Trackdub` lockup. Keep Barlow Condensed for Booth titles, lane lettering and the compact `TRACKDUB` lockup. The compact wordmark belongs on Booth ground only; the Editorial wordmark retains the marketing punctuation.
+
+Editorial has a tight 0.25rem corner. Booth keeps 12/22/28 control/card/hero corners. Both share the existing spacing scale, the 44 target and reduced-motion rules. Editorial grids may be wider, but prose stays constrained.
+
+`text-decoration` is a brand accent, not status or body text. `text-attention` names what needs a decision. `text-link` is the readable link role. Do not treat decorative amber on cream as body text. Menu highlights use secondary, never attention orange.
+
+The canonical mark is now the approved transparent close-up artwork from Trackdub Workflow Studio, copied unchanged. The older framed icon is available only as `legacyFramedLogo` for migration. Version 2's icon and shared body-font changes are breaking visual changes; review `.lovable/migration-v2.md` before publication. Publishing and accepting the update in each consumer are separate, explicit steps.
 
 
 <!-- END THIRD-PARTY LIBRARY CONTENT: design-system/design-system-studio-95f532 -->

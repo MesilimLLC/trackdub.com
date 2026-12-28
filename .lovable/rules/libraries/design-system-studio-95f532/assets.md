@@ -17,6 +17,21 @@ The full machine-readable catalog lives in this library's `design-system.json` (
 ## Logos
 
 - `@/design-system/design-system-studio-95f532/assets/logos/trackdub-app-logo.svg` (svg)
+- `@/design-system/design-system-studio-95f532/assets/logos/trackdub-legacy-framed.svg` (svg)
+
+## Fonts
+
+- `@/design-system/design-system-studio-95f532/assets/fonts/barlow-condensed-600.ttf` (ttf)
+- `@/design-system/design-system-studio-95f532/assets/fonts/barlow-condensed-700.ttf` (ttf)
+- `@/design-system/design-system-studio-95f532/assets/fonts/ibm-plex-sans-400-italic.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/ibm-plex-sans-400.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/ibm-plex-sans-500.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/ibm-plex-sans-600.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/ibm-plex-sans-700.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/instrument-serif-400-italic.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/instrument-serif-400.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/jetbrains-mono-400.woff2` (woff2)
+- `@/design-system/design-system-studio-95f532/assets/fonts/jetbrains-mono-500.woff2` (woff2)
 
 
 

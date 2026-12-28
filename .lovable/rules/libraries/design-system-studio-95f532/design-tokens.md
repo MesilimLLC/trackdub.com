@@ -13,6 +13,11 @@ Apply with any color utility: `bg-<name>`, `text-<name>`, `border-<name>`, `ring
 
 | Name | CSS variable |
 |---|---|
+| `attention` | `--attention` |
+| `decoration` | `--decoration` |
+| `link` | `--link` |
+| `control-border` | `--control-border` |
+| `action-hover` | `--action-hover` |
 | `background` | `--background` |
 | `foreground` | `--foreground` |
 | `card` | `--card` |
@@ -49,6 +54,15 @@ Apply with any color utility: `bg-<name>`, `text-<name>`, `border-<name>`, `ring
 | `sidebar-accent-foreground` | `--sidebar-accent-foreground` |
 | `sidebar-border` | `--sidebar-border` |
 | `sidebar-ring` | `--sidebar-ring` |
+| `paper` | `--paper` |
+| `paper-2` | `--paper-2` |
+| `ink-raw` | `--ink-raw` |
+| `ash` | `--ash` |
+| `burgundy` | `--burgundy` |
+| `rust` | `--rust` |
+| `amber` | `--amber` |
+| `gold` | `--gold` |
+| `cream` | `--cream` |
 
 ## Typography
 
@@ -56,8 +70,15 @@ Typography classes (`font-*` for families, `text-*` for sizes):
 
 | Class | CSS variable |
 |---|---|
+| `font-serif` | `--font-serif` |
+| `font-mono` | `--font-mono` |
 | `font-display` | `--font-display` |
 | `font-sans` | `--font-sans` |
+| `text-title` | `--text-title` |
+| `text-heading` | `--text-heading` |
+| `text-body` | `--text-body` |
+| `text-secondary` | `--text-secondary` |
+| `text-caption` | `--text-caption` |
 
 ## Spacing
 
@@ -75,6 +96,18 @@ Apply with any spacing utility: `p-<name>`, `m-<name>`, `gap-<name>`, `space-<na
 | `hero` | `--spacing-hero` |
 | `target` | `--spacing-target` |
 | `mark` | `--spacing-mark` |
+| `icon` | `--spacing-icon` |
+| `lane-label` | `--spacing-lane-label` |
+| `lane-state` | `--spacing-lane-state` |
+| `lane-bar` | `--spacing-lane-bar` |
+| `gallery` | `--spacing-gallery` |
+| `specimen` | `--spacing-specimen` |
+| `textarea` | `--spacing-textarea` |
+| `menu` | `--spacing-menu` |
+| `submenu` | `--spacing-submenu` |
+| `command` | `--spacing-command` |
+| `hairline` | `--spacing-hairline` |
+| `stroke` | `--spacing-stroke` |
 
 ## Border Radius
 
@@ -89,10 +122,12 @@ Border-radius classes:
 | `rounded-3xl` | `--radius-3xl` |
 | `rounded-4xl` | `--radius-4xl` |
 | `rounded-lane` | `--radius-lane` |
-| `rounded-control` | `--radius-control` |
-| `rounded-card` | `--radius-card` |
-| `rounded-hero` | `--radius-hero` |
+| `rounded-editorial` | `--radius-editorial` |
+| `rounded-indicator` | `--radius-indicator` |
 | `rounded` | `--radius` |
+| — | `--corner-control` |
+| — | `--corner-card` |
+| — | `--corner-hero` |
 
 ## Other
 
@@ -101,7 +136,13 @@ Reference via `var(--name)` in inline styles or CSS.
 | CSS variable |
 |---|
 | `--container-readable` |
+| `--container-library` |
 | `--ease-td` |
+| `--overlay` |
+| `--skeleton-width-default` |
+| `--sidebar-width-default` |
+| `--sidebar-width-mobile` |
+| `--sidebar-width-icon-default` |
 | `--lane-ready` |
 | `--tempo-press` |
 | `--tempo-screen` |
