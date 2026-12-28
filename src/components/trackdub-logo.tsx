@@ -1,4 +1,4 @@
-import logoAsset from "@/assets/trackdub-logo-dub-loop.svg.asset.json";
+import logoAsset from "@/assets/trackdub-logo-transparent.svg.asset.json";
 
 /** The approved Dub loop icon, paired with the editorial name. */
 export function TrackdubLogo() {
