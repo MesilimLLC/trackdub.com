@@ -889,7 +889,7 @@ function Masthead() {
           className="flex shrink-0 items-center gap-3 font-serif text-2xl leading-none tracking-tight text-foreground sm:text-[38px]"
           aria-label={gt("Trackdub home")}
         >
-          <TrackdubLogo />
+          <TrackdubLogo display />
         </a>
         <nav
           className="hidden flex-1 items-center justify-center gap-x-7 md:flex"

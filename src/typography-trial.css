@@ -25,3 +25,13 @@ h3,
   text-transform: uppercase;
   letter-spacing: 0.024em;
 }
+
+/* Reference lettering on the existing light header; retain its readable ink. */
+.header-wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-style: normal;
+  line-height: calc(34 / 28);
+  letter-spacing: 0.054em;
+  text-transform: uppercase;
+}
