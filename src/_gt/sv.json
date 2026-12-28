@@ -555,27 +555,6 @@
       "t": "span"
     }
   ],
-  "6c0ce492a92cce23": [
-    {
-      "d": {
-        "alt": ""
-      },
-      "i": 1,
-      "t": "img"
-    },
-    {
-      "c": [
-        "Trackdub",
-        {
-          "c": ".",
-          "i": 3,
-          "t": "span"
-        }
-      ],
-      "i": 2,
-      "t": "span"
-    }
-  ],
   "6c2470fb8ab6b4f1": "generera om enbart rad 42",
   "6c5271ae5e29f51f": "Talare",
   "6d33776c58a4c00a": "Genererat ljud och stem-filer",
