@@ -1,10 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { z } from "zod";
+import { isNewWaitlistSignup, type WaitlistInsertResult } from "@/lib/waitlist";
 
 type CloudflareEnv = {
   WAITLIST_DB?: {
     prepare: (sql: string) => {
-      bind: (...args: unknown[]) => { run: () => Promise<unknown> };
+      bind: (...args: unknown[]) => { run: () => Promise<WaitlistInsertResult> };
     };
   };
   TURNSTILE_SECRET?: string;
@@ -156,14 +157,16 @@ export const Route = createFileRoute("/api/waitlist")({
 
         // Unverified callers may only add new rows; an existing signup is never
         // rewritten because the caller has not proven control of the address.
+        let isNewSignup = false;
         try {
-          await db
+          const result = await db
             .prepare(
               `INSERT INTO waitlist_emails (email, interest) VALUES (?, ?)
                ON CONFLICT(email) DO NOTHING`,
             )
             .bind(email.toLowerCase(), interest ?? null)
             .run();
+          isNewSignup = isNewWaitlistSignup(result);
         } catch (err) {
           console.error("[waitlist] D1 insert failed", err);
           return Response.json(
@@ -175,8 +178,13 @@ export const Route = createFileRoute("/api/waitlist")({
         // Email confirmation is non-blocking: the D1 row is already saved, so a
         // Resend failure must not undo the signup. We log and move on; the user
         // is still on the waitlist regardless of whether the email lands.
+        // Only a newly created row gets a confirmation: a repeat request for an
+        // address already on the list must not send that address another email.
+        // The response stays identical so callers cannot learn who has signed up.
         const apiKey = env?.RESEND_API_KEY;
-        if (!apiKey) {
+        if (!isNewSignup) {
+          // Already on the list: nothing to confirm.
+        } else if (!apiKey) {
           console.warn("[waitlist] RESEND_API_KEY missing; skipping confirmation email");
         } else {
           const from = env?.RESEND_FROM_EMAIL ?? DEFAULT_FROM;
