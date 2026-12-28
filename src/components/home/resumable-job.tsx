@@ -263,7 +263,7 @@ export default function ResumableJob() {
 
   return (
     <section id="resume" data-reveal className="reveal border-b border-border bg-background">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <SectionHeading

@@ -1,5 +1,7 @@
 # Current work
 
+- [x] Tighten chapter spacing and verify timeline clearance across desktop and mobile.
+
 - [x] Apply and verify a Barlow Condensed typography trial while preserving chapter colors and branding.
 
 - [x] Restore and verify the approved cream, burgundy, rust, and ink chapter panes while preserving the uploaded logo.

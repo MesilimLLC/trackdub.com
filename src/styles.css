@@ -9,6 +9,8 @@
 @theme {
   --spacing-hero: 96px;
   --spacing-inset: 16px;
+  --spacing-group: 32px;
+  --spacing-pause: 48px;
 }
 @theme inline {
   --spacing-rail-clearance: calc(var(--spacing-hero) + var(--spacing-hero) + var(--spacing-inset));

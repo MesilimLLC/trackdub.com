@@ -892,7 +892,7 @@ function Masthead() {
           <TrackdubLogo display />
         </a>
         <nav
-          className="hidden flex-1 items-center justify-center gap-x-7 md:flex"
+          className="hidden flex-1 items-center justify-center gap-x-7 lg:flex"
           aria-label={gt("Primary")}
         >
           {NAV.map((n) => (
@@ -907,7 +907,7 @@ function Masthead() {
             </a>
           ))}
         </nav>
-        <div className="hidden shrink-0 items-center gap-4 md:flex lg:gap-5">
+        <div className="hidden shrink-0 items-center gap-4 lg:flex lg:gap-5">
           <a
             href={GITHUB_REPO}
             target="_blank"
@@ -925,7 +925,7 @@ function Masthead() {
           </InkButton>
         </div>
         <button
-          className="md:hidden font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground"
+          className="lg:hidden font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-label={gt("Toggle menu")}
@@ -936,7 +936,7 @@ function Masthead() {
         </button>
       </div>
       {open && (
-        <div className="border-t border-border bg-background md:hidden">
+        <div className="border-t border-border bg-background lg:hidden">
           <Container className="flex flex-col py-4">
             {NAV.map((n) => (
               <a
@@ -1771,7 +1771,7 @@ function PipelineFeature() {
           ))}
         </dl>
 
-        <div className="grid gap-14 py-20 lg:grid-cols-12 lg:gap-16 sm:py-24">
+        <div className="grid gap-pause py-pause lg:grid-cols-12 lg:gap-pause sm:py-hero">
           <div className="lg:col-span-5">
             <T>
               <h3 className="font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
@@ -1827,7 +1827,7 @@ function StageChapters() {
   const gt = useGT();
   return (
     <section data-reveal className="reveal border-b border-border bg-surface">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <SectionNumber n="03" label={gt("Each stage, in detail")} />
         <h2 className="mt-2 font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
           <T>Open the hood on any stage.</T>
@@ -2222,7 +2222,7 @@ function Control() {
   const gt = useGT();
   return (
     <section id="control" data-reveal className="reveal border-b border-border">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <SectionNumber n="03b" label={gt("You can fix anything, and only that thing")} />
         <div className="mt-8 grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
@@ -2299,7 +2299,7 @@ function Performance() {
   const gt = useGT();
   return (
     <section id="performance" data-reveal className="reveal border-b border-border bg-surface">
-      <div className="mx-auto w-full max-w-[1600px] px-6 py-20 sm:px-10 sm:py-28">
+      <div className="mx-auto w-full max-w-[1600px] px-6 py-pause sm:px-10 sm:py-hero xl:pl-rail-clearance">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <SectionHeading
@@ -2477,7 +2477,7 @@ function WhatYouGet() {
   ];
   return (
     <section id="manifest" data-reveal className="reveal scroll-mt-24 border-b border-border">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <SectionHeading
           eyebrow={<SectionNumber n="06" label={gt("The manifest")} />}
           title={gt("A workstation, not a wrapper around a model.")}
@@ -2578,7 +2578,7 @@ function ComparedTo() {
   ];
   return (
     <section data-reveal className="reveal border-b border-border bg-surface">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <SectionHeading
           eyebrow={<SectionNumber n="07" label={gt("Compared to")} />}
           title={gt("Trackdub, next to how dubbing usually gets done.")}
@@ -2637,14 +2637,14 @@ function Pricing() {
   const plans = PRICING_PLANS;
   return (
     <section id="pricing" data-reveal className="reveal border-b border-border">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <SectionNumber n="08" label={gt("Pricing")} />
         <h2 className="mt-6 max-w-2xl font-serif text-4xl leading-[1.05] tracking-tight text-foreground sm:text-5xl">
           <T>Three ways to run it. All of them local-first.</T>
         </h2>
         <ul
           role="list"
-          className="mt-14 grid list-none divide-y divide-border border-y border-border md:grid-cols-3 md:divide-x md:divide-y-0"
+          className="mt-14 grid list-none divide-y divide-border border-y border-border lg:grid-cols-3 lg:divide-x lg:divide-y-0"
         >
           {plans.map((p) => (
             <PlanCard
@@ -2678,7 +2678,7 @@ function FAQ() {
   const items = FAQ_ITEMS;
   return (
     <section id="faq" data-reveal className="reveal border-b border-border bg-surface">
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <SectionHeading
@@ -2744,7 +2744,7 @@ function FAQ() {
 function Endnote() {
   return (
     <section id="waitlist" data-reveal className="reveal border-b border-border">
-      <Container className="py-24 sm:py-36 text-center">
+      <Container className="py-pause sm:py-hero text-center">
         <p className="mx-auto max-w-3xl trial-display text-4xl leading-[1.12] tracking-tight text-foreground sm:text-5xl">
           <T>
             Dub this in Spanish. Keep the original music. Regenerate line 42 with slower prosody.
@@ -3427,7 +3427,7 @@ function LocalFirst() {
       data-reveal
       className="reveal scroll-mt-24 border-b border-border bg-surface"
     >
-      <Container className="py-20 sm:py-28">
+      <Container className="py-pause sm:py-hero">
         <SectionNumber n="05" label={gt("Local-first, drawn as a map")} />
         <div className="flex flex-wrap items-end justify-between gap-6">
           <T>
