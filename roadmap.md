@@ -1,5 +1,7 @@
 # Current work
 
+- [x] Create and inspect two distinctly new dubbing app icon concepts in the existing palette without replacing website branding.
+
 - [x] Verify and fix invisible deferred demos after client-side homepage navigation.
 - [x] Split the pipeline walkthrough and resumable-job simulator into deferred chunks while preserving readable server-rendered content and chapter anchors.
 - [x] Reduce offscreen visual rendering work without changing rail geometry.
