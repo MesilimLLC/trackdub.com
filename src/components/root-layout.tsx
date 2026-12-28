@@ -16,6 +16,7 @@ import { useEffect, type ReactNode } from "react";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Toaster } from "@/components/ui/sonner";
 import { WebMcpProvider } from "@/components/webmcp-provider";
+import { TrackdubLogo } from "@/components/trackdub-logo";
 import {
   bootMonitoringScript,
   markBootReady,
@@ -128,9 +129,8 @@ function BootSplash() {
 
   return (
     <div id="td-boot" role="status" aria-label={gt("Trackdub is loading")}>
-      <img src="/favicon.png" alt="" width={44} height={44} />
       <div className="td-word">
-        Trackdub<em>.</em>
+        <TrackdubLogo />
       </div>
       <div className="td-bar" aria-hidden="true">
         <i />

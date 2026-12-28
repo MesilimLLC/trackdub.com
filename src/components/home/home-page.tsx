@@ -9,8 +9,7 @@ import { PRICING_PLANS } from "@/lib/pricing";
 import { PlanCard } from "@/components/plan-card";
 import { SectionHeading } from "@/components/section-heading";
 import { Github } from "lucide-react";
-import trackdubLogo from "@/assets/trackdub-final-mark.webp.asset.json";
-const trackdubIcon = trackdubLogo.url;
+import { TrackdubLogo } from "@/components/trackdub-logo";
 import nvidiaInceptionBadge from "@/assets/nvidia-inception-program-badge.png.asset.json";
 import { Container, SectionNumber } from "@/components/home/shared";
 import { DeferredDemo, Walkthrough, ResumableJob } from "@/components/home/deferred-demo";
@@ -890,17 +889,7 @@ function Masthead() {
           className="flex shrink-0 items-center gap-3 font-serif text-2xl leading-none tracking-tight text-foreground sm:text-[38px]"
           aria-label={gt("Trackdub home")}
         >
-          <T>
-            <img
-              src={trackdubIcon}
-              alt=""
-              aria-hidden="true"
-              className="h-[1.1em] w-auto shrink-0 -translate-y-[0.03em]"
-            />
-            <span>
-              Trackdub<span className="text-accent">.</span>
-            </span>
-          </T>
+          <TrackdubLogo />
         </a>
         <nav
           className="hidden flex-1 items-center justify-center gap-x-7 md:flex"
@@ -3132,17 +3121,7 @@ function Colophon() {
               className="flex items-center gap-3 font-serif text-3xl leading-none text-foreground"
               aria-label={gt("Trackdub home")}
             >
-              <T>
-                <img
-                  src={trackdubIcon}
-                  alt=""
-                  aria-hidden="true"
-                  className="h-[1.1em] w-auto shrink-0 -translate-y-[0.03em]"
-                />
-                <span>
-                  Trackdub<span className="text-accent">.</span>
-                </span>
-              </T>
+              <TrackdubLogo />
             </a>
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted-foreground">
               <T>A desktop workstation for dubbing video. Local-first. Editable at every stage.</T>

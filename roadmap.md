@@ -1,4 +1,4 @@
-# Page-speed improvements
+# Current work
 
 - [x] Verify and fix invisible deferred demos after client-side homepage navigation.
 - [x] Split the pipeline walkthrough and resumable-job simulator into deferred chunks while preserving readable server-rendered content and chapter anchors.
@@ -6,3 +6,5 @@
 - [x] Add lossless responsive screenshot sizes while preserving the full-resolution original.
 - [x] Verify normal loading, demo edits/recovery, chapter links, and mobile layout.
 - [ ] Track work in Linear — no Linear connection is available in this workspace.
+- [x] Replace the boxed logo with the editorial serif logo and matching solid app icons.
+- [x] Verify the new logo on desktop and mobile, plus browser/app icons.

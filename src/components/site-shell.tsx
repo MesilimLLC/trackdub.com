@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { CompanyAttribution, CompanyReturnBar } from "./company-identity";
+import { TrackdubLogo } from "./trackdub-logo";
 
 export function SiteShell({ children }: { children: React.ReactNode }) {
   return (
@@ -17,7 +18,7 @@ export function TopBar() {
       <CompanyReturnBar />
       <Container className="flex items-center justify-between py-5">
         <Link to="/" className="font-serif text-2xl leading-none text-foreground">
-          Trackdub<span className="text-accent">.</span>
+          <TrackdubLogo />
         </Link>
         <Link
           to="/"
