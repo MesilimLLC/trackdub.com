@@ -1,5 +1,7 @@
 # Current work
 
+- [x] Export and inspect the selected Dub loop Windows icon without replacing website branding.
+
 - [x] Create and inspect two distinctly new dubbing app icon concepts in the existing palette without replacing website branding.
 
 - [x] Verify and fix invisible deferred demos after client-side homepage navigation.
