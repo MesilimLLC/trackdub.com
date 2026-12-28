@@ -8,6 +8,17 @@ export type PricingPlan = {
   featured?: boolean;
 };
 
+// Only confirmed display amounts become machine-readable USD offers.
+export function pricingOffers(plans: readonly PricingPlan[]) {
+  return plans.flatMap((plan) => {
+    const amount = plan.price === "Free" ? "0" : /^\$(\d+(?:\.\d{1,2})?)$/.exec(plan.price)?.[1];
+    if (amount === undefined) return [];
+    const price = Number(amount);
+    if (!Number.isFinite(price)) return [];
+    return [{ "@type": "Offer", name: plan.name, price, priceCurrency: "USD" }];
+  });
+}
+
 // Single source of truth for the homepage pricing section and the
 // standalone /pricing route, so the two can't drift out of sync.
 export const PRICING_PLANS: PricingPlan[] = [

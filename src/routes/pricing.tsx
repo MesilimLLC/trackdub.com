@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Container, SectionNumber, SiteShell } from "@/components/site-shell";
 import { SectionHeading } from "@/components/section-heading";
-import { PRICING_PLANS } from "@/lib/pricing";
+import { PRICING_PLANS, pricingOffers } from "@/lib/pricing";
 import { PlanCard } from "@/components/plan-card";
 
 export const Route = createFileRoute("/pricing")({
@@ -13,18 +13,18 @@ export const Route = createFileRoute("/pricing")({
         content:
           "Trackdub pricing: Free desktop app with a watermark and 5-minute export cap, Pro at $149 one-time with no subscription, Studio in development. No recurring fees.",
       },
-      { property: "og:title", content: "Pricing · Trackdub" },
+      { property: "og:title", content: "Trackdub pricing · Free or $149 one-time Pro" },
       {
         property: "og:description",
         content:
-          "Free, Pro ($149 one-time), and Studio (in development). No subscriptions, no per-minute billing.",
+          "Start free with a watermark and 5-minute export cap, or choose Pro for $149 one-time. Studio is in development. No subscriptions or per-minute billing.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: "/pricing" },
+      { property: "og:url", content: "https://trackdub.com/pricing" },
       { name: "twitter:card", content: "summary" },
       { name: "robots", content: "index,follow" },
     ],
-    links: [{ rel: "canonical", href: "/pricing" }],
+    links: [{ rel: "canonical", href: "https://trackdub.com/pricing" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -33,14 +33,7 @@ export const Route = createFileRoute("/pricing")({
           "@type": "Product",
           name: "Trackdub",
           description: "Local-first desktop workstation for AI video dubbing.",
-          offers: PRICING_PLANS.filter((p) => p.price.startsWith("$") || p.price === "Free").map(
-            (p) => ({
-              "@type": "Offer",
-              name: p.name,
-              price: p.price === "Free" ? "0" : p.price.replace("$", ""),
-              priceCurrency: "USD",
-            }),
-          ),
+          offers: pricingOffers(PRICING_PLANS),
         }),
       },
     ],

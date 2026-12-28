@@ -1,9 +1,9 @@
-2 findings are failing.
+Both failing findings have been corrected and marked fixed, awaiting scanner verification.
 
 | Finding | Level | State |
 | --- | --- | --- |
-| Homepage sharing copy conflicts with its content | low | failing |
-| Pricing offer markup includes unsupported prices | low | failing |
+| Homepage sharing copy conflicts with its content | low | fixed |
+| Pricing offer markup includes unsupported prices | low | fixed |
 | Public pages explain Trackdub and their purpose | mid | passing |
 | No stronger growth action is supported yet | low | passing |
 | Page metadata is specific and consistent | low | passing |

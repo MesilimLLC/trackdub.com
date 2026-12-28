@@ -1,5 +1,7 @@
 # Current work
 
+- [x] Correct and verify pricing-page social metadata and numeric offer markup.
+
 - [x] Export and inspect the selected Dub loop Windows icon without replacing website branding.
 
 - [x] Create and inspect two distinctly new dubbing app icon concepts in the existing palette without replacing website branding.
