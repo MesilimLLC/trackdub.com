@@ -1,5 +1,8 @@
 # Current work
 
+- [x] Set up the attached design system theme and shared controls while retaining approved website branding.
+- [x] Verify theme application, navigation, and mobile layout.
+
 - [x] Correct and verify pricing-page social metadata and numeric offer markup.
 
 - [x] Export and inspect the selected Dub loop Windows icon without replacing website branding.

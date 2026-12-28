@@ -58,6 +58,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap",
+      },
       { rel: "icon", href: "/favicon.ico?v=dub-loop-wine-flush", type: "image/x-icon" },
       { rel: "icon", href: "/favicon.svg?v=dub-loop-wine-flush", type: "image/svg+xml" },
       { rel: "icon", href: "/favicon.png?v=dub-loop-wine-flush", type: "image/png" },

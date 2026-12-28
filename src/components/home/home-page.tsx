@@ -14,6 +14,7 @@ import nvidiaInceptionBadge from "@/assets/nvidia-inception-program-badge.png.as
 import { Container, SectionNumber } from "@/components/home/shared";
 import { DeferredDemo, Walkthrough, ResumableJob } from "@/components/home/deferred-demo";
 import { CompanyAttribution, CompanyReturnBar } from "@/components/company-identity";
+import { Button } from "@/design-system/design-system-studio-95f532";
 
 const GITHUB_REPO = "https://github.com/mesalimllc/Trackdub";
 
@@ -861,16 +862,10 @@ function InkButton({
   children: React.ReactNode;
   variant?: "primary" | "ghost";
 }) {
-  const base =
-    "btn-sheen inline-flex items-center gap-2 px-6 py-3 text-[14px] font-medium focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background";
-  const styles =
-    variant === "primary"
-      ? "border border-[var(--burgundy)] bg-[var(--burgundy)] text-[var(--cream)] hover:border-[var(--rust)] hover:bg-[var(--rust)]"
-      : "border border-[var(--rust)] text-[var(--burgundy)] hover:bg-[var(--rust)] hover:text-[var(--cream)]";
   return (
-    <a href={href} className={`${base} ${styles}`}>
-      {children}
-    </a>
+    <Button asChild variant={variant === "primary" ? "default" : "secondary"}>
+      <a href={href}>{children}</a>
+    </Button>
   );
 }
 
@@ -1729,13 +1724,13 @@ function PipelineFeature() {
       <div className="mx-auto w-full max-w-[1600px] px-6 sm:px-10">
         <div className="grid border-b border-border lg:grid-cols-[220px_320px_1fr]">
           <div className="flex items-center border-b border-border py-8 lg:border-b-0 lg:border-r lg:py-10">
-            <span className="font-serif text-[112px] leading-[0.75] tracking-[-0.06em] text-[var(--burgundy)] sm:text-[150px]">
+            <span className="font-serif text-[112px] leading-[0.75] tracking-[-0.06em] text-foreground sm:text-[150px]">
               01
             </span>
           </div>
           <div className="border-b border-border py-8 lg:border-b-0 lg:border-r lg:px-9 lg:py-10">
             <HeroPulseRail />
-            <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-[var(--rust)]">
+            <div className="font-mono text-[10px] uppercase tracking-[0.18em] text-muted-foreground">
               <T>The pipeline</T>
             </div>
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-muted-foreground">

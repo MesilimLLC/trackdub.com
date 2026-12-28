@@ -26,6 +26,8 @@ TanStack Start / Vite / Bun / Cloudflare. Local: `bun install`, then `bun run de
 
 ## Website reliability
 
+- Use Design System Studio from `src/design-system/design-system-studio-95f532` for new UI and tokens; import its source theme after Tailwind in `src/styles.css`, with only token-referencing compatibility aliases, so library updates stay authoritative. Preserve the separately approved editorial website wordmark and transparent favicon unless the user requests a branding change.
+
 - Keep boot monitoring as an inline, dependency-free head script with bounded offline delivery directly to an insert-only Cloud table; it must run when the application bundle fails, collect no visitor identifiers or free-text errors, and never block rendering.
 - Reliability event rows and daily aggregates have no public read policy; review trends through the project's Backend, not a public dashboard.
 - Keep server-rendered content readable without JavaScript, delay the splash on fast loads, and load waitlist verification near its viewport; optional work must not block the first screen.

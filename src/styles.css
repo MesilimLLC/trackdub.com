@@ -1,5 +1,5 @@
 @import "tailwindcss" source(none);
-@import "tw-animate-css";
+@import "./design-system/design-system-studio-95f532/styles.css";
 @source "../src";
 
 @custom-variant dark (&:is(.dark *));
@@ -75,157 +75,25 @@
   src: url("/fonts/jetbrains-mono-500.woff2") format("woff2");
 }
 
-/*
- * Design system definition.
- *
- * The @theme inline block maps CSS custom properties to Tailwind utility
- * classes (e.g. --color-primary -> bg-primary, text-primary).
- *
- * The :root and .dark blocks define the actual color values using oklch.
- * All colors MUST use oklch format.
- *
- * To add a new semantic color:
- * 1. Add the variable to :root (light value) and .dark (dark value)
- * 2. Register it in @theme inline as --color-<name>: var(--<name>)
- */
-
+/* The attached library owns core colors, type, spacing, corners, and motion.
+ * These aliases keep existing marketing layouts compatible without a second palette.
+ * Editorial serif typography is retained from the user's approved website branding. */
 @theme inline {
-  --radius-sm: calc(var(--radius) - 4px);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
-  --radius-2xl: calc(var(--radius) + 8px);
-  --radius-3xl: calc(var(--radius) + 12px);
-  --radius-4xl: calc(var(--radius) + 16px);
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --color-card: var(--card);
-  --color-card-foreground: var(--card-foreground);
-  --color-popover: var(--popover);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-secondary: var(--secondary);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-muted: var(--muted);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-accent: var(--accent);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-destructive: var(--destructive);
-  --color-destructive-foreground: var(--destructive-foreground);
-  --color-border: var(--border);
-  --color-input: var(--input);
-  --color-ring: var(--ring);
-  --color-ring-offset-background: var(--background);
-  --color-chart-1: var(--chart-1);
-  --color-chart-2: var(--chart-2);
-  --color-chart-3: var(--chart-3);
-  --color-chart-4: var(--chart-4);
-  --color-chart-5: var(--chart-5);
-  --color-sidebar: var(--sidebar);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-surface: var(--surface);
-  --color-surface-2: var(--surface-2);
-  --color-ink: var(--ink);
-  --color-hairline: var(--hairline);
-  --font-serif: "Instrument Serif", "IBM Plex Serif", Georgia, ui-serif, serif;
-  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --color-surface: var(--card);
+  --color-surface-2: var(--secondary);
+  --color-ink: var(--foreground);
+  --color-hairline: var(--border);
+  --font-serif: "Instrument Serif", Georgia, ui-serif, serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 :root {
-  --radius: 0.25rem;
-  /* Trackdub — Autumn Harvest: warm cream paper, charred ink, amber/gold accents */
-
-  /* Palette anchors (raw brand colors, reused by chapter themes) */
-  --paper: oklch(0.955 0.024 78); /* #f5ede0 warm cream */
-  --paper-2: oklch(0.915 0.032 74); /* deeper cream */
-  --ink-raw: oklch(0.14 0.028 45); /* charred brown-black — deeper for contrast */
-  --ash: oklch(0.215 0.028 46); /* warm graphite — slightly deeper */
-  --burgundy: oklch(0.32 0.115 32); /* deep wine — darker for text contrast */
-  --rust: oklch(0.44 0.14 42); /* mid rust — darker so cream sits above 4.5:1 */
-  --amber: oklch(0.74 0.17 62); /* warm amber accent */
-  --gold: oklch(0.86 0.15 82); /* soft gold accent */
-  --cream: oklch(0.965 0.024 78); /* text on dark chapters — brighter */
-
-  /* Default (paper) chapter — used by the page shell and any un-themed section */
-  --background: var(--paper);
-  --surface: var(--paper-2);
-  --surface-2: var(--ash);
-  --foreground: var(--ink-raw);
-  --ink: var(--ink-raw);
-  --card: color-mix(in oklch, var(--paper) 92%, var(--ink-raw) 8%);
-  --card-foreground: var(--ink-raw);
-  --popover: var(--paper);
-  --popover-foreground: var(--ink-raw);
-  --primary: var(--ink-raw);
-  --primary-foreground: var(--paper);
-  --secondary: var(--paper-2);
-  --secondary-foreground: var(--ink-raw);
-  --muted: var(--paper-2);
-  --muted-foreground: color-mix(in oklch, var(--ink-raw) 72%, var(--paper) 28%);
-  --accent: var(--amber);
-  --accent-foreground: var(--ink-raw);
-  --destructive: oklch(0.55 0.2 27);
-  --destructive-foreground: var(--paper);
-  --border: color-mix(in oklch, var(--ink-raw) 28%, var(--paper) 72%);
-  --hairline: color-mix(in oklch, var(--ink-raw) 28%, var(--paper) 72%);
-  --input: color-mix(in oklch, var(--ink-raw) 22%, var(--paper) 78%);
-  --ring: var(--amber);
-  --chart-1: oklch(0.646 0.222 41.116);
-  --chart-2: oklch(0.6 0.118 184.704);
-  --chart-3: oklch(0.398 0.07 227.392);
-  --chart-4: oklch(0.828 0.189 84.429);
-  --chart-5: oklch(0.769 0.188 70.08);
-  --sidebar: oklch(0.945 0.012 78);
-  --sidebar-foreground: oklch(0.22 0.005 60);
-  --sidebar-primary: oklch(0.22 0.005 60);
-  --sidebar-primary-foreground: oklch(0.975 0.008 80);
-  --sidebar-accent: oklch(0.9 0.012 75);
-  --sidebar-accent-foreground: oklch(0.22 0.005 60);
-  --sidebar-border: oklch(0.86 0.012 75);
-  --sidebar-ring: oklch(0.58 0.14 50);
-}
-
-.dark {
-  --background: oklch(0.129 0.042 264.695);
-  --foreground: oklch(0.984 0.003 247.858);
-  --card: oklch(0.208 0.042 265.755);
-  --card-foreground: oklch(0.984 0.003 247.858);
-  --popover: oklch(0.208 0.042 265.755);
-  --popover-foreground: oklch(0.984 0.003 247.858);
-  --primary: oklch(0.929 0.013 255.508);
-  --primary-foreground: oklch(0.208 0.042 265.755);
-  --secondary: oklch(0.279 0.041 260.031);
-  --secondary-foreground: oklch(0.984 0.003 247.858);
-  --muted: oklch(0.279 0.041 260.031);
-  --muted-foreground: oklch(0.704 0.04 256.788);
-  --accent: oklch(0.279 0.041 260.031);
-  --accent-foreground: oklch(0.984 0.003 247.858);
-  --destructive: oklch(0.704 0.191 22.216);
-  --destructive-foreground: oklch(0.984 0.003 247.858);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.551 0.027 264.364);
-  --chart-1: oklch(0.488 0.243 264.376);
-  --chart-2: oklch(0.696 0.17 162.48);
-  --chart-3: oklch(0.769 0.188 70.08);
-  --chart-4: oklch(0.627 0.265 303.9);
-  --chart-5: oklch(0.645 0.246 16.439);
-  --sidebar: oklch(0.208 0.042 265.755);
-  --sidebar-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-accent: oklch(0.279 0.041 260.031);
-  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.551 0.027 264.364);
+  --surface: var(--card);
+  --surface-2: var(--secondary);
+  --ink: var(--foreground);
+  --hairline: var(--border);
+  --font-serif: "Instrument Serif", Georgia, ui-serif, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 @layer base {
@@ -409,7 +277,7 @@ html:not(.td-reveals-enabled) [data-reveal-child] {
 }
 @utility band-dark {
   background-color: var(--surface-2);
-  color: var(--background);
+  color: var(--foreground);
 }
 
 /* chapter accent tick — anchors each revealed section to the page's grid */
@@ -677,140 +545,41 @@ html.reduce-motion .btn-press:active {
    the top-left of each section (::before is already the reveal tick).
 */
 
-/* Reusable chapter recipes */
+/* Chapter identity now comes from composition, not competing local palettes. */
 @utility chapter-paper {
-  --background: var(--paper);
-  --surface: var(--paper-2);
-  --surface-2: var(--ash);
-  --foreground: var(--ink-raw);
-  --card: color-mix(in oklch, var(--paper) 90%, var(--ink-raw) 10%);
-  --card-foreground: var(--ink-raw);
-  --popover: var(--paper);
-  --popover-foreground: var(--ink-raw);
-  --muted: var(--paper-2);
-  --muted-foreground: color-mix(in oklch, var(--ink-raw) 72%, var(--paper) 28%);
-  --accent: var(--amber);
-  --accent-foreground: var(--ink-raw);
-  --border: color-mix(in oklch, var(--ink-raw) 28%, var(--paper) 72%);
-  --hairline: color-mix(in oklch, var(--ink-raw) 28%, var(--paper) 72%);
   background-color: var(--background);
   color: var(--foreground);
 }
 @utility chapter-cream {
-  --background: color-mix(in oklch, var(--paper) 88%, var(--gold) 12%);
-  --surface: color-mix(in oklch, var(--paper) 80%, var(--gold) 20%);
-  --surface-2: var(--burgundy);
-  --foreground: var(--ink-raw);
-  --card: color-mix(in oklch, var(--paper) 84%, var(--gold) 16%);
-  --card-foreground: var(--ink-raw);
-  --muted: color-mix(in oklch, var(--paper) 82%, var(--gold) 18%);
-  --muted-foreground: color-mix(in oklch, var(--ink-raw) 72%, var(--paper) 28%);
-  --accent: var(--burgundy);
-  --accent-foreground: var(--paper);
-  --border: color-mix(in oklch, var(--ink-raw) 32%, var(--paper) 68%);
-  --hairline: color-mix(in oklch, var(--ink-raw) 32%, var(--paper) 68%);
-  background-color: var(--background);
+  background-color: var(--card);
   color: var(--foreground);
 }
 @utility chapter-ash {
-  --background: var(--ash);
-  --surface: color-mix(in oklch, var(--ash) 78%, var(--ink-raw) 22%);
-  --surface-2: var(--ink-raw);
-  --foreground: var(--cream);
-  --card: color-mix(in oklch, var(--ash) 84%, var(--cream) 16%);
-  --card-foreground: var(--cream);
-  --muted: color-mix(in oklch, var(--ash) 80%, var(--cream) 20%);
-  --muted-foreground: color-mix(in oklch, var(--cream) 82%, var(--ash) 18%);
-  --accent: var(--gold);
-  --accent-foreground: var(--ink-raw);
-  --border: color-mix(in oklch, var(--cream) 32%, var(--ash) 68%);
-  --hairline: color-mix(in oklch, var(--cream) 32%, var(--ash) 68%);
-  background-color: var(--background);
+  background-color: var(--secondary);
   color: var(--foreground);
 }
 @utility chapter-ink {
-  --background: var(--ink-raw);
-  --surface: color-mix(in oklch, var(--ink-raw) 84%, var(--cream) 16%);
-  --surface-2: color-mix(in oklch, var(--ink-raw) 70%, var(--gold) 30%);
-  --foreground: var(--cream);
-  --card: color-mix(in oklch, var(--ink-raw) 86%, var(--cream) 14%);
-  --card-foreground: var(--cream);
-  --muted: color-mix(in oklch, var(--ink-raw) 82%, var(--cream) 18%);
-  --muted-foreground: color-mix(in oklch, var(--cream) 82%, var(--ink-raw) 18%);
-  --accent: var(--gold);
-  --accent-foreground: var(--ink-raw);
-  --border: color-mix(in oklch, var(--cream) 30%, var(--ink-raw) 70%);
-  --hairline: color-mix(in oklch, var(--cream) 30%, var(--ink-raw) 70%);
   background-color: var(--background);
   color: var(--foreground);
 }
 @utility chapter-burgundy {
-  --background: var(--burgundy);
-  --surface: color-mix(in oklch, var(--burgundy) 84%, var(--ink-raw) 16%);
-  --surface-2: var(--ink-raw);
-  --foreground: var(--cream);
-  --card: color-mix(in oklch, var(--burgundy) 86%, var(--cream) 14%);
-  --card-foreground: var(--cream);
-  --muted: color-mix(in oklch, var(--burgundy) 82%, var(--cream) 18%);
-  --muted-foreground: color-mix(in oklch, var(--cream) 85%, var(--burgundy) 15%);
-  --accent: var(--gold);
-  --accent-foreground: var(--ink-raw);
-  --border: color-mix(in oklch, var(--cream) 34%, var(--burgundy) 66%);
-  --hairline: color-mix(in oklch, var(--cream) 34%, var(--burgundy) 66%);
-  background-color: var(--background);
+  background-color: var(--card);
   color: var(--foreground);
 }
 @utility chapter-rust {
-  --background: color-mix(in oklch, var(--ash) 78%, var(--rust) 22%);
-  --surface: color-mix(in oklch, var(--ash) 86%, var(--rust) 14%);
-  --surface-2: var(--ink-raw);
-  --foreground: var(--cream);
-  --card: color-mix(in oklch, var(--ash) 82%, var(--rust) 18%);
-  --card-foreground: var(--cream);
-  --muted: color-mix(in oklch, var(--ash) 82%, var(--rust) 18%);
-  --muted-foreground: color-mix(in oklch, var(--cream) 84%, var(--rust) 16%);
-  --accent: var(--gold);
-  --accent-foreground: var(--ink-raw);
-  --border: color-mix(in oklch, var(--cream) 34%, var(--rust) 66%);
-  --hairline: color-mix(in oklch, var(--cream) 34%, var(--rust) 66%);
-  background-color: var(--background);
+  background-color: var(--secondary);
   color: var(--foreground);
 }
 
-/* Assign chapters to existing section ids — no index.tsx changes required.
-   Rotation ordered so adjacent sections always contrast strongly. */
-section#top {
-  @apply chapter-paper;
-}
-section#pipeline {
-  @apply chapter-paper;
-}
-section#walkthrough {
+section#top, section#pipeline, section#walkthrough, section#performance,
+section#architecture, section#faq {
   @apply chapter-ink;
 }
-section#resume {
-  @apply chapter-burgundy;
-}
-section#control {
+section#resume, section#control, #privacy, section#pricing {
   @apply chapter-cream;
-}
-section#performance {
-  @apply chapter-ink;
-}
-section#architecture {
-  @apply chapter-paper;
-}
-#privacy {
-  @apply chapter-burgundy;
 }
 #requirements {
   @apply chapter-rust;
-}
-section#pricing {
-  @apply chapter-cream;
-}
-section#faq {
-  @apply chapter-ink;
 }
 
 /* Sections without a dedicated id (ProductPlate, TrustStrip, StageChapters,
