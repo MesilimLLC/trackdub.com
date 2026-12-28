@@ -14,7 +14,7 @@ import { GTProvider } from "gt-tanstack-start";
 import { useEffect, type ReactNode } from "react";
 
 import { reportLovableError } from "../lib/lovable-error-reporting";
-import { Toaster, trackdubTokens } from "@/design-system/design-system-studio-95f532";
+import { Toaster } from "@/components/ui/sonner";
 import { WebMcpProvider } from "@/components/webmcp-provider";
 import { TrackdubLogo } from "@/components/trackdub-logo";
 import {
@@ -24,23 +24,23 @@ import {
 } from "@/lib/boot-monitoring";
 
 const bootSplashCss = `
-#td-boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:${trackdubTokens.space.margin}px;background:${trackdubTokens.color.background.value};color:${trackdubTokens.color.foreground.value};font-family:${trackdubTokens.font.body.family},${trackdubTokens.font.body.fallback};visibility:hidden;animation:td-boot-show 0s .8s forwards}
+#td-boot{position:fixed;inset:0;z-index:9999;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#faf6ef;color:#231c15;font-family:"IBM Plex Sans",system-ui,sans-serif;visibility:hidden;animation:td-boot-show 0s .8s forwards}
 @keyframes td-boot-show{to{visibility:visible}}
 #td-boot.td-boot-slow{visibility:visible;animation:none}
 #td-boot.td-boot-done{display:none;animation:none}
 #td-boot img{width:44px;height:auto;display:block}
 #td-boot .td-word{font-family:"Instrument Serif",Georgia,serif;font-size:34px;line-height:1;letter-spacing:-0.01em}
-#td-boot .td-word em{font-style:normal;color:${trackdubTokens.color.accent.value}}
-#td-boot .td-status{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:${trackdubTokens.color.mutedForeground.value}}
-#td-boot .td-bar{width:180px;height:2px;background:${trackdubTokens.color.secondary.value};overflow:hidden;border-radius:1px}
-#td-boot .td-bar i{display:block;height:100%;width:40%;background:${trackdubTokens.color.accent.value};animation:td-boot-slide 1.1s ease-in-out infinite}
+#td-boot .td-word em{font-style:normal;color:#b3641f}
+#td-boot .td-status{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#8a7c6c}
+#td-boot .td-bar{width:180px;height:2px;background:#e6dccb;overflow:hidden;border-radius:1px}
+#td-boot .td-bar i{display:block;height:100%;width:40%;background:#b3641f;animation:td-boot-slide 1.1s ease-in-out infinite}
 @keyframes td-boot-slide{0%{transform:translateX(-100%)}100%{transform:translateX(450%)}}
 #td-boot .td-retry{display:none;flex-direction:column;align-items:center;gap:12px;text-align:center;max-width:320px}
 #td-boot.td-boot-slow .td-bar,#td-boot.td-boot-slow .td-status-loading{display:none}
 #td-boot.td-boot-slow .td-retry{display:flex}
-#td-boot .td-retry p{margin:0;font-size:14px;line-height:1.5;color:${trackdubTokens.color.mutedForeground.value}}
-#td-boot .td-retry button{font:inherit;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:10px 22px;background:${trackdubTokens.color.primary.value};color:${trackdubTokens.color.primaryForeground.value};border:0;border-radius:2px;cursor:pointer}
-#td-boot .td-retry button:hover{background:${trackdubTokens.color.secondary.value}}
+#td-boot .td-retry p{margin:0;font-size:14px;line-height:1.5;color:#5c5142}
+#td-boot .td-retry button{font:inherit;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:10px 22px;background:#7a2e12;color:#faf6ef;border:0;border-radius:2px;cursor:pointer}
+#td-boot .td-retry button:hover{background:#8f3a1a}
 @media (prefers-reduced-motion:reduce){#td-boot .td-bar i{animation:none;width:100%}}
 `;
 
