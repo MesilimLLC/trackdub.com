@@ -58,9 +58,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.svg?v=editorial-refined", type: "image/svg+xml" },
-      { rel: "icon", href: "/favicon.png?v=editorial-refined", type: "image/png" },
-      { rel: "apple-touch-icon", href: "/icon-512.png?v=editorial-refined" },
+      { rel: "icon", href: "/favicon.svg?v=dub-loop-clean", type: "image/svg+xml" },
+      { rel: "icon", href: "/favicon.png?v=dub-loop-clean", type: "image/png" },
+      { rel: "apple-touch-icon", href: "/icon-512.png?v=dub-loop-clean" },
       {
         rel: "preload",
         as: "font",
