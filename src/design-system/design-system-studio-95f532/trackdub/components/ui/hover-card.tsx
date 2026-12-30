@@ -27,5 +27,11 @@ HoverCardContent.displayName = HoverCardPrimitive.Content.displayName;
 
 export { HoverCard, HoverCardTrigger, HoverCardContent };
 
-const HoverCardPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof HoverCardPrimitive.Content>, React.ComponentPropsWithoutRef<typeof HoverCardPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <HoverCardPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const HoverCardPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof HoverCardPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof HoverCardPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <HoverCardPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 HoverCardPrimitiveContentSurface.displayName = "HoverCardPrimitiveContentSurface";

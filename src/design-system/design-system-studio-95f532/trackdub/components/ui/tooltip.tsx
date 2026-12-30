@@ -1,5 +1,5 @@
 import { useSurfaceAttributes } from "../../surface";
-"use client";
+("use client");
 
 import * as React from "react";
 import * as TooltipPrimitive from "@radix-ui/react-tooltip";
@@ -32,5 +32,11 @@ TooltipContent.displayName = TooltipPrimitive.Content.displayName;
 
 export { Tooltip, TooltipTrigger, TooltipContent, TooltipProvider };
 
-const TooltipPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof TooltipPrimitive.Content>, React.ComponentPropsWithoutRef<typeof TooltipPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <TooltipPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const TooltipPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof TooltipPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof TooltipPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <TooltipPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 TooltipPrimitiveContentSurface.displayName = "TooltipPrimitiveContentSurface";

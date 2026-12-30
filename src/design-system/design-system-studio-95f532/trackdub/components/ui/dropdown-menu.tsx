@@ -1,5 +1,5 @@
 import { useSurfaceAttributes } from "../../surface";
-"use client";
+("use client");
 
 import * as React from "react";
 import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu";
@@ -144,7 +144,11 @@ const DropdownMenuLabel = React.forwardRef<
 >(({ className, inset, ...props }, ref) => (
   <DropdownMenuPrimitive.Label
     ref={ref}
-    className={cn("px-stack py-stack text-(length:--text-secondary) font-semibold", inset && "pl-group", className)}
+    className={cn(
+      "px-stack py-stack text-(length:--text-secondary) font-semibold",
+      inset && "pl-group",
+      className,
+    )}
     {...props}
   />
 ));
@@ -187,8 +191,20 @@ export {
   DropdownMenuRadioGroup,
 };
 
-const DropdownMenuPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof DropdownMenuPrimitive.Content>, React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <DropdownMenuPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const DropdownMenuPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof DropdownMenuPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <DropdownMenuPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 DropdownMenuPrimitiveContentSurface.displayName = "DropdownMenuPrimitiveContentSurface";
 
-const DropdownMenuPrimitiveSubContentSurface = React.forwardRef<React.ElementRef<typeof DropdownMenuPrimitive.SubContent>, React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.SubContent>>((props, ref) => { const attributes = useSurfaceAttributes(); return <DropdownMenuPrimitive.SubContent {...attributes} {...props} ref={ref} />; });
+const DropdownMenuPrimitiveSubContentSurface = React.forwardRef<
+  React.ElementRef<typeof DropdownMenuPrimitive.SubContent>,
+  React.ComponentPropsWithoutRef<typeof DropdownMenuPrimitive.SubContent>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <DropdownMenuPrimitive.SubContent {...attributes} {...props} ref={ref} />;
+});
 DropdownMenuPrimitiveSubContentSurface.displayName = "DropdownMenuPrimitiveSubContentSurface";

@@ -27,7 +27,10 @@ const NavigationMenuList = React.forwardRef<
 >(({ className, ...props }, ref) => (
   <NavigationMenuPrimitive.List
     ref={ref}
-    className={cn("group flex flex-1 list-none items-center justify-center space-x-inline", className)}
+    className={cn(
+      "group flex flex-1 list-none items-center justify-center space-x-inline",
+      className,
+    )}
     {...props}
   />
 ));
@@ -120,8 +123,20 @@ export {
   NavigationMenuViewport,
 };
 
-const NavigationMenuPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof NavigationMenuPrimitive.Content>, React.ComponentPropsWithoutRef<typeof NavigationMenuPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <NavigationMenuPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const NavigationMenuPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof NavigationMenuPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof NavigationMenuPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <NavigationMenuPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 NavigationMenuPrimitiveContentSurface.displayName = "NavigationMenuPrimitiveContentSurface";
 
-const NavigationMenuPrimitiveViewportSurface = React.forwardRef<React.ElementRef<typeof NavigationMenuPrimitive.Viewport>, React.ComponentPropsWithoutRef<typeof NavigationMenuPrimitive.Viewport>>((props, ref) => { const attributes = useSurfaceAttributes(); return <NavigationMenuPrimitive.Viewport {...attributes} {...props} ref={ref} />; });
+const NavigationMenuPrimitiveViewportSurface = React.forwardRef<
+  React.ElementRef<typeof NavigationMenuPrimitive.Viewport>,
+  React.ComponentPropsWithoutRef<typeof NavigationMenuPrimitive.Viewport>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <NavigationMenuPrimitive.Viewport {...attributes} {...props} ref={ref} />;
+});
 NavigationMenuPrimitiveViewportSurface.displayName = "NavigationMenuPrimitiveViewportSurface";

@@ -1,5 +1,5 @@
 import { useSurfaceAttributes } from "../../surface";
-"use client";
+("use client");
 
 import * as React from "react";
 import * as SelectPrimitive from "@radix-ui/react-select";
@@ -153,8 +153,20 @@ export {
   SelectScrollDownButton,
 };
 
-const SelectPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof SelectPrimitive.Content>, React.ComponentPropsWithoutRef<typeof SelectPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <SelectPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const SelectPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof SelectPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof SelectPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <SelectPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 SelectPrimitiveContentSurface.displayName = "SelectPrimitiveContentSurface";
 
-const SelectPrimitiveViewportSurface = React.forwardRef<React.ElementRef<typeof SelectPrimitive.Viewport>, React.ComponentPropsWithoutRef<typeof SelectPrimitive.Viewport>>((props, ref) => { const attributes = useSurfaceAttributes(); return <SelectPrimitive.Viewport {...attributes} {...props} ref={ref} />; });
+const SelectPrimitiveViewportSurface = React.forwardRef<
+  React.ElementRef<typeof SelectPrimitive.Viewport>,
+  React.ComponentPropsWithoutRef<typeof SelectPrimitive.Viewport>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <SelectPrimitive.Viewport {...attributes} {...props} ref={ref} />;
+});
 SelectPrimitiveViewportSurface.displayName = "SelectPrimitiveViewportSurface";

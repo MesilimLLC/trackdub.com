@@ -18,7 +18,13 @@ export function TrackdubLogo({ display = false }: { display?: boolean }) {
         aria-hidden="true"
       />
       <span className={display ? "header-wordmark" : undefined}>
-        {display ? "TRACKDUB" : <>Trackdub<span className="text-accent">.</span></>}
+        {display ? (
+          "TRACKDUB"
+        ) : (
+          <>
+            Trackdub<span className="text-accent">.</span>
+          </>
+        )}
       </span>
     </span>
   );

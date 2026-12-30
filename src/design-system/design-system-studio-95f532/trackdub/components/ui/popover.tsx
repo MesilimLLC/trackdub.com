@@ -31,5 +31,11 @@ PopoverContent.displayName = PopoverPrimitive.Content.displayName;
 
 export { Popover, PopoverTrigger, PopoverContent, PopoverAnchor };
 
-const PopoverPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof PopoverPrimitive.Content>, React.ComponentPropsWithoutRef<typeof PopoverPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <PopoverPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const PopoverPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof PopoverPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof PopoverPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <PopoverPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 PopoverPrimitiveContentSurface.displayName = "PopoverPrimitiveContentSurface";

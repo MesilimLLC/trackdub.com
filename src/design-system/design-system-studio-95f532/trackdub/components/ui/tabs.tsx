@@ -53,5 +53,11 @@ TabsContent.displayName = TabsPrimitive.Content.displayName;
 
 export { Tabs, TabsList, TabsTrigger, TabsContent };
 
-const TabsPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof TabsPrimitive.Content>, React.ComponentPropsWithoutRef<typeof TabsPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <TabsPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const TabsPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof TabsPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof TabsPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <TabsPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 TabsPrimitiveContentSurface.displayName = "TabsPrimitiveContentSurface";

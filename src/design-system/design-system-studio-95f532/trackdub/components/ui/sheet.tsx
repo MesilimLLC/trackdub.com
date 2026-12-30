@@ -1,5 +1,5 @@
 import { useSurfaceAttributes } from "../../surface";
-"use client";
+("use client");
 
 import * as React from "react";
 import * as SheetPrimitive from "@radix-ui/react-dialog";
@@ -61,7 +61,11 @@ const SheetContent = React.forwardRef<
 >(({ side = "right", className, children, ...props }, ref) => (
   <SheetPortal>
     <SheetOverlay />
-    <SheetPrimitiveContentSurface ref={ref} className={cn(sheetVariants({ side }), className)} {...props}>
+    <SheetPrimitiveContentSurface
+      ref={ref}
+      className={cn(sheetVariants({ side }), className)}
+      {...props}
+    >
       <SheetPrimitive.Close className="absolute right-inset top-inset size-target flex items-center justify-center rounded-control opacity-70 ring-offset-background cursor-pointer transition-opacity hover:opacity-100 focus:outline-hidden focus:ring-2 focus:ring-ring focus:ring-offset-2 disabled:pointer-events-none data-[state=open]:bg-secondary">
         <X className="h-inset w-inset" />
         <span className="sr-only">Close</span>
@@ -73,7 +77,10 @@ const SheetContent = React.forwardRef<
 SheetContent.displayName = SheetPrimitive.Content.displayName;
 
 const SheetHeader = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div className={cn("flex flex-col space-y-stack text-center sm:text-left", className)} {...props} />
+  <div
+    className={cn("flex flex-col space-y-stack text-center sm:text-left", className)}
+    {...props}
+  />
 );
 SheetHeader.displayName = "SheetHeader";
 
@@ -122,5 +129,11 @@ export {
   SheetDescription,
 };
 
-const SheetPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof SheetPrimitive.Content>, React.ComponentPropsWithoutRef<typeof SheetPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <SheetPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const SheetPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof SheetPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof SheetPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <SheetPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 SheetPrimitiveContentSurface.displayName = "SheetPrimitiveContentSurface";

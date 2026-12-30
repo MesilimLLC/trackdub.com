@@ -8,7 +8,17 @@ const RadioGroup = React.forwardRef<
   React.ElementRef<typeof RadioGroupPrimitive.Root>,
   React.ComponentPropsWithoutRef<typeof RadioGroupPrimitive.Root>
 >(({ className, ...props }, ref) => {
-  return <RadioGroupPrimitive.Root className={cn("before:absolute before:inset-0 before:min-h-target before:min-w-target relative","grid gap-stack", className)} {...props} ref={ref} />;
+  return (
+    <RadioGroupPrimitive.Root
+      className={cn(
+        "before:absolute before:inset-0 before:min-h-target before:min-w-target relative",
+        "grid gap-stack",
+        className,
+      )}
+      {...props}
+      ref={ref}
+    />
+  );
 });
 RadioGroup.displayName = RadioGroupPrimitive.Root.displayName;
 

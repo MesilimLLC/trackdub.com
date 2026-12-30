@@ -181,7 +181,11 @@ const MenubarLabel = React.forwardRef<
 >(({ className, inset, ...props }, ref) => (
   <MenubarPrimitive.Label
     ref={ref}
-    className={cn("px-stack py-stack text-(length:--text-secondary) font-semibold", inset && "pl-group", className)}
+    className={cn(
+      "px-stack py-stack text-(length:--text-secondary) font-semibold",
+      inset && "pl-group",
+      className,
+    )}
     {...props}
   />
 ));
@@ -228,8 +232,20 @@ export {
   MenubarShortcut,
 };
 
-const MenubarPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof MenubarPrimitive.Content>, React.ComponentPropsWithoutRef<typeof MenubarPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <MenubarPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const MenubarPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof MenubarPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof MenubarPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <MenubarPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 MenubarPrimitiveContentSurface.displayName = "MenubarPrimitiveContentSurface";
 
-const MenubarPrimitiveSubContentSurface = React.forwardRef<React.ElementRef<typeof MenubarPrimitive.SubContent>, React.ComponentPropsWithoutRef<typeof MenubarPrimitive.SubContent>>((props, ref) => { const attributes = useSurfaceAttributes(); return <MenubarPrimitive.SubContent {...attributes} {...props} ref={ref} />; });
+const MenubarPrimitiveSubContentSurface = React.forwardRef<
+  React.ElementRef<typeof MenubarPrimitive.SubContent>,
+  React.ComponentPropsWithoutRef<typeof MenubarPrimitive.SubContent>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <MenubarPrimitive.SubContent {...attributes} {...props} ref={ref} />;
+});
 MenubarPrimitiveSubContentSurface.displayName = "MenubarPrimitiveSubContentSurface";

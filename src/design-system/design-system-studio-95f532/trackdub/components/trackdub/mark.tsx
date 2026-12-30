@@ -2,7 +2,10 @@ import { type ImgHTMLAttributes, type Ref } from "react";
 import logo from "../../../assets/logos/trackdub-app-logo.svg";
 import { cn } from "../../lib/utils";
 
-export interface MarkProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, "src" | "width" | "height"> {
+export interface MarkProps extends Omit<
+  ImgHTMLAttributes<HTMLImageElement>,
+  "src" | "width" | "height"
+> {
   /** Fixed display sizes; the original artwork is never altered. */
   size?: 44 | 64 | 96;
   ref?: Ref<HTMLImageElement>;

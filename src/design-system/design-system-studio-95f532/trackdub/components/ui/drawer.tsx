@@ -98,5 +98,11 @@ export {
   DrawerDescription,
 };
 
-const DrawerPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof DrawerPrimitive.Content>, React.ComponentPropsWithoutRef<typeof DrawerPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <DrawerPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const DrawerPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof DrawerPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof DrawerPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <DrawerPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 DrawerPrimitiveContentSurface.displayName = "DrawerPrimitiveContentSurface";

@@ -71,7 +71,11 @@ const CommandEmpty = React.forwardRef<
   React.ElementRef<typeof CommandPrimitive.Empty>,
   React.ComponentPropsWithoutRef<typeof CommandPrimitive.Empty>
 >((props, ref) => (
-  <CommandPrimitive.Empty ref={ref} className="py-inset text-center text-(length:--text-secondary)" {...props} />
+  <CommandPrimitive.Empty
+    ref={ref}
+    className="py-inset text-center text-(length:--text-secondary)"
+    {...props}
+  />
 ));
 
 CommandEmpty.displayName = CommandPrimitive.Empty.displayName;

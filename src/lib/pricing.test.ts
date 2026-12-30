@@ -11,7 +11,15 @@ test("displayed Free and $149 Pro plans emit numeric USD offers, excluding Studi
 
 test("unconfirmed or malformed display prices never emit offers", () => {
   const base = PRICING_PLANS[0]!;
-  for (const price of ["In development", "Pricing at launch", "$149 one-time", "$", "$-1", "$1,499", "$NaN"]) {
+  for (const price of [
+    "In development",
+    "Pricing at launch",
+    "$149 one-time",
+    "$",
+    "$-1",
+    "$1,499",
+    "$NaN",
+  ]) {
     assert.deepEqual(pricingOffers([{ ...base, price }]), []);
   }
   assert.equal(pricingOffers([{ ...base, price: "$149.50" }])[0]?.price, 149.5);

@@ -140,7 +140,11 @@ const ContextMenuLabel = React.forwardRef<
 >(({ className, inset, ...props }, ref) => (
   <ContextMenuPrimitive.Label
     ref={ref}
-    className={cn("px-stack py-stack text-(length:--text-secondary) font-semibold text-foreground", inset && "pl-group", className)}
+    className={cn(
+      "px-stack py-stack text-(length:--text-secondary) font-semibold text-foreground",
+      inset && "pl-group",
+      className,
+    )}
     {...props}
   />
 ));
@@ -186,8 +190,20 @@ export {
   ContextMenuRadioGroup,
 };
 
-const ContextMenuPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof ContextMenuPrimitive.Content>, React.ComponentPropsWithoutRef<typeof ContextMenuPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <ContextMenuPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const ContextMenuPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof ContextMenuPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof ContextMenuPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <ContextMenuPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 ContextMenuPrimitiveContentSurface.displayName = "ContextMenuPrimitiveContentSurface";
 
-const ContextMenuPrimitiveSubContentSurface = React.forwardRef<React.ElementRef<typeof ContextMenuPrimitive.SubContent>, React.ComponentPropsWithoutRef<typeof ContextMenuPrimitive.SubContent>>((props, ref) => { const attributes = useSurfaceAttributes(); return <ContextMenuPrimitive.SubContent {...attributes} {...props} ref={ref} />; });
+const ContextMenuPrimitiveSubContentSurface = React.forwardRef<
+  React.ElementRef<typeof ContextMenuPrimitive.SubContent>,
+  React.ComponentPropsWithoutRef<typeof ContextMenuPrimitive.SubContent>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <ContextMenuPrimitive.SubContent {...attributes} {...props} ref={ref} />;
+});
 ContextMenuPrimitiveSubContentSurface.displayName = "ContextMenuPrimitiveSubContentSurface";

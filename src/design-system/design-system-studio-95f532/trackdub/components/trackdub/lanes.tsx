@@ -1,7 +1,13 @@
 import { type HTMLAttributes, type Ref } from "react";
 import { FileText, Languages, Mic, SlidersHorizontal, type LucideIcon } from "lucide-react";
 
-import { LANES, LANE_STATES, type LaneName, type LaneState, type LaneStates } from "../../lib/lanes";
+import {
+  LANES,
+  LANE_STATES,
+  type LaneName,
+  type LaneState,
+  type LaneStates,
+} from "../../lib/lanes";
 import { cn } from "../../lib/utils";
 
 const LANE_ICONS: Record<LaneName, LucideIcon> = {
@@ -16,12 +22,12 @@ function stateAt(states: LaneStates, index: number): LaneState {
 }
 
 /** Four bars side by side, optionally with small labels beneath. */
-export interface LaneStripProps extends HTMLAttributes<HTMLUListElement> { states: LaneStates; labels?: boolean; ref?: Ref<HTMLUListElement>; }
-export function LaneStrip({
-  states,
-  labels = false,
-  className, ref, ...props
-}: LaneStripProps) {
+export interface LaneStripProps extends HTMLAttributes<HTMLUListElement> {
+  states: LaneStates;
+  labels?: boolean;
+  ref?: Ref<HTMLUListElement>;
+}
+export function LaneStrip({ states, labels = false, className, ref, ...props }: LaneStripProps) {
   return (
     <ul {...props} ref={ref} className={cn("grid grid-cols-4 gap-inline", className)}>
       {LANES.map((lane, i) => {
@@ -51,12 +57,12 @@ export function LaneStrip({
 }
 
 /** One row per lane: icon, lane name, bar, state in words. Rows become buttons when onLanePress is set. */
-export interface LaneSheetProps extends HTMLAttributes<HTMLUListElement> { states: LaneStates; onLanePress?: (index: number) => void; ref?: Ref<HTMLUListElement>; }
-export function LaneSheet({
-  states,
-  onLanePress,
-  className, ref, ...props
-}: LaneSheetProps) {
+export interface LaneSheetProps extends HTMLAttributes<HTMLUListElement> {
+  states: LaneStates;
+  onLanePress?: (index: number) => void;
+  ref?: Ref<HTMLUListElement>;
+}
+export function LaneSheet({ states, onLanePress, className, ref, ...props }: LaneSheetProps) {
   return (
     <ul {...props} ref={ref} className={cn("divide-y divide-border", className)}>
       {LANES.map((lane, i) => {
