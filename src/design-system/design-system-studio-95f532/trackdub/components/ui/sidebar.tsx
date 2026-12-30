@@ -8,13 +8,7 @@ import { cn } from "../../lib/utils";
 import { Button } from "./button";
 import { Input } from "./input";
 import { Separator } from "./separator";
-import {
-  Sheet,
-  SheetContent,
-  SheetDescription,
-  SheetHeader,
-  SheetTitle,
-} from "./sheet";
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from "./sheet";
 import { Skeleton } from "./skeleton";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "./tooltip";
 
@@ -648,7 +642,9 @@ const SidebarMenuSkeleton = React.forwardRef<
       className={cn("flex h-group items-center gap-stack rounded-control px-stack", className)}
       {...props}
     >
-      {showIcon && <Skeleton className="size-inset rounded-control" data-sidebar="menu-skeleton-icon" />}
+      {showIcon && (
+        <Skeleton className="size-inset rounded-control" data-sidebar="menu-skeleton-icon" />
+      )}
       <Skeleton
         className="h-inset max-w-(--skeleton-width) flex-1"
         data-sidebar="menu-skeleton-text"

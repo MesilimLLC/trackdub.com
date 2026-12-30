@@ -44,5 +44,11 @@ ScrollBar.displayName = ScrollAreaPrimitive.ScrollAreaScrollbar.displayName;
 
 export { ScrollArea, ScrollBar };
 
-const ScrollAreaPrimitiveViewportSurface = React.forwardRef<React.ElementRef<typeof ScrollAreaPrimitive.Viewport>, React.ComponentPropsWithoutRef<typeof ScrollAreaPrimitive.Viewport>>((props, ref) => { const attributes = useSurfaceAttributes(); return <ScrollAreaPrimitive.Viewport {...attributes} {...props} ref={ref} />; });
+const ScrollAreaPrimitiveViewportSurface = React.forwardRef<
+  React.ElementRef<typeof ScrollAreaPrimitive.Viewport>,
+  React.ComponentPropsWithoutRef<typeof ScrollAreaPrimitive.Viewport>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <ScrollAreaPrimitive.Viewport {...attributes} {...props} ref={ref} />;
+});
 ScrollAreaPrimitiveViewportSurface.displayName = "ScrollAreaPrimitiveViewportSurface";

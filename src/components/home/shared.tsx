@@ -7,7 +7,11 @@ export function Container({
   children: React.ReactNode;
   className?: string;
 }) {
-  return <div className={`mx-auto w-full max-w-6xl px-6 sm:px-10 xl:pl-rail-clearance ${className}`}>{children}</div>;
+  return (
+    <div className={`mx-auto w-full max-w-6xl px-6 sm:px-10 xl:pl-rail-clearance ${className}`}>
+      {children}
+    </div>
+  );
 }
 
 export function SectionNumber({ n, label }: { n: string; label: string }) {

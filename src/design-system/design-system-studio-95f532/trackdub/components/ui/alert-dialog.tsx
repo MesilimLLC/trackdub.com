@@ -45,7 +45,10 @@ const AlertDialogContent = React.forwardRef<
 AlertDialogContent.displayName = AlertDialogPrimitive.Content.displayName;
 
 const AlertDialogHeader = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div className={cn("flex flex-col space-y-stack text-center sm:text-left", className)} {...props} />
+  <div
+    className={cn("flex flex-col space-y-stack text-center sm:text-left", className)}
+    {...props}
+  />
 );
 AlertDialogHeader.displayName = "AlertDialogHeader";
 
@@ -115,5 +118,11 @@ export {
   AlertDialogCancel,
 };
 
-const AlertDialogPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof AlertDialogPrimitive.Content>, React.ComponentPropsWithoutRef<typeof AlertDialogPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <AlertDialogPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const AlertDialogPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof AlertDialogPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof AlertDialogPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <AlertDialogPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 AlertDialogPrimitiveContentSurface.displayName = "AlertDialogPrimitiveContentSurface";

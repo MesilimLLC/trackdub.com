@@ -51,5 +51,11 @@ AccordionContent.displayName = AccordionPrimitive.Content.displayName;
 
 export { Accordion, AccordionItem, AccordionTrigger, AccordionContent };
 
-const AccordionPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof AccordionPrimitive.Content>, React.ComponentPropsWithoutRef<typeof AccordionPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <AccordionPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const AccordionPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof AccordionPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof AccordionPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <AccordionPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 AccordionPrimitiveContentSurface.displayName = "AccordionPrimitiveContentSurface";

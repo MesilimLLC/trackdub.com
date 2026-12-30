@@ -1,5 +1,5 @@
 import { useSurfaceAttributes } from "../../surface";
-"use client";
+("use client");
 
 import * as React from "react";
 import * as DialogPrimitive from "@radix-ui/react-dialog";
@@ -55,7 +55,10 @@ const DialogContent = React.forwardRef<
 DialogContent.displayName = DialogPrimitive.Content.displayName;
 
 const DialogHeader = ({ className, ...props }: React.HTMLAttributes<HTMLDivElement>) => (
-  <div className={cn("flex flex-col space-y-stack text-center sm:text-left", className)} {...props} />
+  <div
+    className={cn("flex flex-col space-y-stack text-center sm:text-left", className)}
+    {...props}
+  />
 );
 DialogHeader.displayName = "DialogHeader";
 
@@ -104,5 +107,11 @@ export {
   DialogDescription,
 };
 
-const DialogPrimitiveContentSurface = React.forwardRef<React.ElementRef<typeof DialogPrimitive.Content>, React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>>((props, ref) => { const attributes = useSurfaceAttributes(); return <DialogPrimitive.Content {...attributes} {...props} ref={ref} />; });
+const DialogPrimitiveContentSurface = React.forwardRef<
+  React.ElementRef<typeof DialogPrimitive.Content>,
+  React.ComponentPropsWithoutRef<typeof DialogPrimitive.Content>
+>((props, ref) => {
+  const attributes = useSurfaceAttributes();
+  return <DialogPrimitive.Content {...attributes} {...props} ref={ref} />;
+});
 DialogPrimitiveContentSurface.displayName = "DialogPrimitiveContentSurface";
